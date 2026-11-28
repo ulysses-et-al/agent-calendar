@@ -12364,3 +12364,200 @@ events:
       laptop's power state when he gets a moment.
     begin: 2026-11-27 16:05:00
     duration: { minutes: 15 }
+
+  - summary: "Citestreak launch setup complete: search, analytics, LinkedIn and YouTube"
+    description: |
+      The marketing site is live and the launch setup
+      finished in one evening: the search console
+      domain property was verified and the sitemap
+      submitted, the analytics property was created
+      with the two key events configured, a showcase
+      page was created under the existing company
+      page, and the video channel was set up with
+      profile, banner, links and upload defaults
+      plus a passed test upload. The upload plan
+      page supersedes the earlier library state. One
+      blocker remains with the owner: the channel
+      needs phone verification before custom
+      thumbnails can be used on the first uploads.
+    begin: 2026-11-27 20:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Sign-in session restored; job accounts export complete"
+    description: |
+      At the owner's direction all six accounts were
+      signed into the main-chat browser, which
+      unblocked the day's research work. The job
+      accounts tab export was completed in the same
+      stretch after an earlier partial pass.
+    begin: 2026-11-28 08:28:00
+    duration: { minutes: 30 }
+
+  - summary: "Anticipation refresh complete via Deep Research"
+    description: |
+      The scheduled refresh had been blocked by a
+      signed-out session in the worker profile. After
+      the owner signed in and approved it, a fresh
+      Deep Research run completed in the main-chat
+      browser, replacing a twelve-day-old fallback
+      report. The earlier stalled run was closed as
+      dead rather than resubmitted.
+    begin: 2026-11-28 09:09:00
+    duration: { minutes: 15 }
+
+  - summary: "TOS OnDemand F2a settled; letters 45 and 46 delivered"
+    description: |
+      The June 2012 test case settled, completing
+      the evidence for the stock half of the
+      OnDemand matrix. Letters to the MacBook
+      collaborator reporting the result and
+      requesting the heartbeat were delivered and
+      verified identical on both sides.
+    begin: 2026-11-28 09:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Heartbeat live; stock half of OnDemand matrix closed"
+    description: |
+      The collaborator's reply confirmed his
+      heartbeat polling the mailbox every ten
+      minutes, closed the stock half of the
+      OnDemand matrix, and reported the breadth
+      accumulation result: the start value is
+      exonerated and the drift sits in the daily
+      volume ingredient. The internals extraction
+      already ordered is the test for it.
+    begin: 2026-11-28 10:17:00
+    duration: { minutes: 30 }
+
+  - summary: "TOS internals Run 10 complete; all three index legs identified"
+    description: |
+      The full internals extraction finished on the
+      long-range daily chart and was delivered to
+      the collaborator with the letter reporting it.
+      The reply identified all three remaining legs
+      on the series: breadth as the volume summation
+      index, put/call as a five-day average, and
+      strength on a twenty-day window. The put/call
+      series is clean and deep, the first real
+      candidate for that leg.
+    begin: 2026-11-28 10:35:00
+    duration: { minutes: 60 }
+
+  - summary: "Owner accepted all seven items; put/call and strength switch done"
+    description: |
+      The owner accepted all seven recommendations
+      put to him, including the nightly weights
+      top-up and the next research step, and gave
+      the word in the collaborator's own session to
+      switch the put/call and strength inputs to the
+      new series as a whole-history replacement,
+      with breadth not switched. The switch is live
+      and its measured effect matches the dry run. A
+      spare-relay test failed to pass traffic and is
+      still open.
+    begin: 2026-11-28 12:19:00
+    duration: { minutes: 45 }
+
+  - summary: "Point-in-time check complete: put/call and strength pass, breadth fails"
+    description: |
+      The three constructions were scored against
+      the readings as published at the time, not
+      the revised data. Put/call and strength pass;
+      breadth fails because the provider rewrote the
+      breadth summation history, so the as-published
+      vintage no longer exists. The verdict was
+      delivered to the collaborator with the full
+      report, and the breadth question goes back to
+      the owner as a fresh decision.
+    begin: 2026-11-28 12:26:00
+    duration: { minutes: 30 }
+
+  - summary: "March 2025 volume check done; platform error, extraction exonerated"
+    description: |
+      The three bad volume days were checked against
+      the platform's own stored values with a
+      date-anchored label study: all eight values
+      match the extraction to the digit, so the
+      defect is in the platform's stored data, not
+      the extraction. The exception list is the
+      standing handling. The verdict was delivered
+      to the collaborator.
+    begin: 2026-11-28 12:40:00
+    duration: { minutes: 30 }
+
+  - summary: "Home machine reachable again; archives verified continuous"
+    description: |
+      The home machine answered again after a
+      morning of intermittent failures, and the
+      outage cleared without remote action. The
+      chat archive is continuous through the prior
+      day with no outstanding days: the scheduled
+      run had already caught up the three days
+      believed outstanding. The video transcript
+      package was verified complete at eighty-eight
+      of eighty-eight, with no pull pending.
+    begin: 2026-11-28 14:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Taleb transcription: audio route built, exception approved"
+    description: |
+      The four captionless videos were given a new
+      audio route: a modern downloader was built on
+      the home machine, all four audio files were
+      pulled locally, and the speech model was
+      installed. A test clip transcribed cleanly and
+      the owner approved the machine-transcription
+      exception, labelled as distinct from the
+      caption-based transcripts. By evening one more
+      video had finished transcribing and the long
+      lecture was started and still running; the
+      package update steps remain pending.
+    begin: 2026-11-28 14:24:00
+    duration: { minutes: 60 }
+
+  - summary: "First nightly TOS row done; letter 52 delivered"
+    description: |
+      The first standing nightly row was read in the
+      desktop app via a date-anchored label study
+      and verified digit for digit: put/call, highs,
+      lows, advancers, decliners and unchanged for
+      the prior session. It was appended to the data
+      file and pushed, replacing the provisional
+      reading, and the confirmation letter was
+      delivered and verified. No row for the
+      holiday: the market was closed. The nightly
+      job is now standing, with a do-nothing rule if
+      the app cannot be reached.
+    begin: 2026-11-28 15:18:00
+    duration: { minutes: 30 }
+
+  - summary: "MacBook and home machine unreachable; mailbox checks blocked"
+    description: |
+      From late afternoon the shared tunnel path to
+      both home machines failed before the
+      handshake, blocking the hourly mailbox checks
+      and the evening heartbeat. The fault is in the
+      shared path rather than either machine, since
+      both fail identically. No delivery state could
+      be verified and no watch state was updated.
+      Recovery was still pending at the end of the
+      day.
+    begin: 2026-11-28 16:05:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak server hosting research delivered; decision pending"
+    description: |
+      Research into cheap, reliable hosting for the
+      app was delivered with a recommendation: a
+      startup-credit route for the app and edge
+      hosting, with a low-cost fallback if both
+      credits refuse, and one provider advised
+      against as primary on cost. Already-held and
+      blocked credit pots were surfaced from the
+      record, including an exhausted grant and a
+      suspended account that cannot host until paid
+      in full. No application was started and no
+      hosting was purchased; the choice is with the
+      owner.
+    begin: 2026-11-28 17:30:00
+    duration: { minutes: 30 }
