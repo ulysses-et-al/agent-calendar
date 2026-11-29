@@ -12561,3 +12561,169 @@ events:
       owner.
     begin: 2026-11-28 17:30:00
     duration: { minutes: 30 }
+
+  - summary: "Citestreak site verified live; search and analytics set up"
+    description: |
+      The marketing site was checked live across its main pages with
+      its sitemap and crawler rules in order. Search Console was
+      verified and the sitemap submitted with the homepage already
+      indexed; the analytics property was created with its key events
+      registered and the tag confirmed live on the site.
+    begin: 2026-11-28 13:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak YouTube channel set up; LinkedIn page created"
+    description: |
+      The channel was fully set up with its branding, description,
+      links, keywords and upload defaults; a test upload passed and
+      was deleted, and two public playlists were created. A showcase
+      page for the product was created under the existing company
+      page, with its tagline, description and website link set. A
+      reach playbook was researched and filed.
+    begin: 2026-11-28 16:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Google Ads read-only check retry stalled; sign-in prompts expired"
+    description: |
+      The retried read-only post-campaign check reached a fresh
+      sign-in but both two-step prompts expired untapped, so the
+      account was never reached and whether the new access block
+      persists is still unknown. Nothing was changed. The check is
+      now parked before sign-in and fires only when the owner is
+      standing by to approve the prompt.
+    begin: 2026-11-28 18:09:00
+    duration: { minutes: 30 }
+
+  - summary: "MacBook back online; outage traced to lid-closed sleep; letters 53 and 54 sent"
+    description: |
+      The MacBook returned after being unreachable since the
+      afternoon; its power log showed the lid closed on battery,
+      which put it to sleep despite the no-sleep setting. Two
+      letters to the collaborator on the MacBook were delivered and
+      verified, covering the outage, the nightly data-row job, and
+      four open questions on the index reconstruction.
+    begin: 2026-11-28 21:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak YouTube channel renamed and phone verified"
+    description: |
+      The channel display name was changed to the capitalised brand
+      spelling and verified live on the public page, with the handle
+      unchanged. Phone verification was completed the same day, so
+      all feature levels now show enabled and custom thumbnails are
+      unblocked for the first uploads.
+    begin: 2026-11-28 21:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Taleb transcription package complete: all transcripts and abstracts done"
+    description: |
+      The transcription package closed at the full set of transcripts
+      and abstracts: the four videos with no captions anywhere were
+      transcribed from audio, including the long lecture, and their
+      abstracts were rewritten from the real audio and labelled as
+      machine transcriptions. Word count verified by script.
+      Committed and pushed; dialect passages remain approximate and
+      are labelled as such.
+    begin: 2026-11-28 22:05:00
+    duration: { minutes: 60 }
+
+  - summary: "Schwab API study and depth probes complete; same-feed verdict"
+    description: |
+      A documentation study and live depth probes mapped the
+      market-data API: daily history runs about twenty years,
+      intraday history is months, and there is no historical options
+      data or futures price history. The collaborator tested it
+      independently and found it repeats the same data source as the
+      existing desktop feed, identical across the full overlap, so it
+      is a second route to the same numbers, not a second opinion.
+    begin: 2026-11-28 23:44:00
+    duration: { minutes: 60 }
+
+  - summary: "Owner approved Schwab API stand-in and witness column; former-members list delivered"
+    description: |
+      The owner approved both uses: the API may supply the three
+      issue counts if the desktop feed is unreachable on an evening,
+      and its counts are recorded beside the nightly row as a witness
+      column starting with the next session. The collaborator
+      delivered the full list of former index members with its gaps
+      documented, and a hiring draft for the missing historical
+      prices was written at the owner's request.
+    begin: 2026-11-29 00:03:00
+    duration: { minutes: 30 }
+
+  - summary: "Week ahead for Nov 30 to Dec 4 delivered"
+    description: |
+      A week-ahead plan was delivered covering the coming week, with
+      the open decisions listed: a supervisor-letter question, the
+      blocked market-data waiver, and a family travel-money call.
+      The data-token expiry later in the week was flagged as a
+      heads-up.
+    begin: 2026-11-29 11:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak first two videos uploaded and scheduled for Dec 1"
+    description: |
+      At the owner's direction to start early, the first two videos
+      were uploaded a day ahead and scheduled to publish on Tuesday
+      Dec 1 in the afternoon, with their exact titles, descriptions,
+      tags, thumbnails, captions and playlists set. The plan page was
+      re-issued the same day with more lessons ready and a fuller
+      December schedule. Post-publish checks and the channel trailer
+      step remain for Dec 1.
+    begin: 2026-11-29 12:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Home-machine tunnel route down in the morning; back around noon"
+    description: |
+      The tunnel route to both home machines was down through the
+      morning, blocking the mailbox checks; the fault was at the
+      route level, not one machine, and it proved intermittent. Both
+      machines were verified reachable again around noon and the
+      hourly checks resumed.
+    begin: 2026-11-29 12:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Owner extended data-API access to collaborator; letter 58 delivered"
+    description: |
+      The owner directed that the collaborator on the MacBook be
+      given direct permission to use the market-data credentials and
+      run the token refresh himself. The letter was delivered and
+      verified identical on both sides. Scope stays market-data only,
+      and the current token still expires in about a week, when a
+      fresh owner approval is needed.
+    begin: 2026-11-29 12:57:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak server credits checked live; owner decisions pending"
+    description: |
+      The owner approved checking all options. Live checks found one
+      credit program's route no longer exists, another is live and
+      ready to file but blocked on one company fact, a third was
+      never activated, and a pending cloud application has had no
+      decision. Corrections to the cloud account's suspension terms
+      were recorded. Nothing was submitted, claimed or paid; three
+      decisions sit with the owner.
+    begin: 2026-11-29 13:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Hermes messaging gateway restarted after wedge found"
+    description: |
+      The messaging gateway was found wedged: its process was alive
+      and its watchdog reported healthy, but it had written nothing
+      since the previous week and no messages were flowing. The owner
+      approved a restart of just the gateway service; it reconnected
+      and resumed writing its log.
+    begin: 2026-11-29 14:28:00
+    duration: { minutes: 30 }
+
+  - summary: "Hermes credentials fixed from existing stock; full key health sweep done"
+    description: |
+      After the restart, the messaging agent's dead provider keys
+      were replaced with live keys already held, verified by live
+      calls, and a full read-only health sweep of its credential
+      file was completed. A live key from the existing consolidated
+      store was also slotted into a slot that had held a dead one.
+      The remaining provider route cannot be restored from anything
+      held and needs the owner's own sign-in or a new key.
+    begin: 2026-11-29 15:00:00
+    duration: { minutes: 60 }
