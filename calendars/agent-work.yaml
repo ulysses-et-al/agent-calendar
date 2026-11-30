@@ -12727,3 +12727,260 @@ events:
       held and needs the owner's own sign-in or a new key.
     begin: 2026-11-29 15:00:00
     duration: { minutes: 60 }
+
+  # --- 2026-11-30 ---
+  - summary: "Level 1/2/3 data research delivered"
+    description: |
+      Research answering which of the three market-data sources hold
+      Level 1, 2 and 3 data and how to reach it, so trades can be
+      signed buyer- or seller-driven from quote and book data instead
+      of inferred from price and volume. Finding: only one source
+      holds history (trades and top-of-book quotes back to 2003, no
+      depth); the others are live-only or on-screen only. No feed
+      flags a trade as a short sale, so signing splits buyer- vs
+      seller-driven only. Delivered to the research collaborator;
+      two owner decisions remain open (streamer scope, data tier).
+    begin: 2026-11-30 01:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Nightly archive failed: Nov 29 sessions unarchived"
+    description: |
+      The nightly chat archive for Nov 29 failed on all three
+      attempts: the route to the archive machine was down. No archive
+      file was produced, so the archive still ends at Nov 28 and the
+      Nov 29 sessions remain on the source machine. An explicit
+      catch-up run is owed once the route recovers.
+    begin: 2026-11-30 01:14:00
+    duration: { minutes: 15 }
+
+  - summary: "ES pivots and gap: gate-blocked, fixed, posted and verified"
+    description: |
+      The morning pivots and market-open gap runs were both blocked
+      at the verification gate by one check: the fixed bar-count
+      minimum cannot be met on a shortened holiday session. The
+      owner chose fix over waiver. A redesigned structural
+      completeness check was built with an AI consult, both
+      productions re-verified clean (pivots 19 passed, gap 38
+      passed, zero failed), and both were posted on the owner's
+      standalone approval and verified live on every channel.
+      One follow-up remains open: the code emitting two new
+      diagnostic fields is committed locally but not yet pushed to
+      the production repo.
+    begin: 2026-11-30 06:00:00
+    duration: { hours: 6 }
+
+  - summary: "Stock of the Day APO posted on all four channels"
+    description: |
+      Morning prep picked Apollo Global Management from the
+      point-and-figure wall (two fresh up-breaks, verified close).
+      Posted on the owner's approval to all four channels and read
+      back verbatim; the plus-five and plus-ten minute verification
+      checks passed on the photo and social channels.
+    begin: 2026-11-30 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Weekly rotation review missed, sixth consecutive Monday"
+    description: |
+      The Monday rotation review did not run for a sixth straight
+      Monday: the review service holds no runs, so no brief, no
+      paper swaps and nothing to approve were produced. The review
+      service's Monday schedule and its logging project still need
+      a dashboard check.
+    begin: 2026-11-30 07:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Job sweep: one strong match found, no application made"
+    description: |
+      The daily sweep found one strong match: a university research
+      coordinator role in health equity research, closing Dec 4.
+      No application was made and no employer was contacted; that
+      is the owner's call.
+    begin: 2026-11-30 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Research source access ends after today"
+    description: |
+      The owner shared that access to the research library used for
+      Stock of the Day hooks ends after today. From Dec 1 the
+      replacement source is the ratings feed via the market-data API.
+    begin: 2026-11-30 09:00:00
+    duration: { minutes: 15 }
+
+  - summary: "TOS minute-depth test complete; archive stays the single route"
+    description: |
+      Tested how far back the desktop platform's 1-minute and
+      5-minute bars reach for two symbols. 1-minute bars stop at
+      30 trading days, the same wall as the API, so the desktop
+      cannot backfill 1-minute data beyond the archive. 5-minute
+      bars reach further and export cleanly through the strategy
+      report route, but the API already reaches the same depth
+      programmatically. A follow-up probe showed the export can
+      also carry per-bar bid and ask, except overnight, where the
+      platform holds no quotes at all.
+    begin: 2026-11-30 10:34:00
+    duration: { minutes: 60 }
+
+  - summary: "Minute-bar archive complete and verified on shared drive"
+    description: |
+      The first pull finished and was verified file by file on the
+      shared drive: 1-minute bars covering 33 days and 5-minute
+      bars covering 180 days, over twelve million rows in total,
+      across the full member list. The 5-minute layer gives the
+      short-interest model roughly seventeen report windows now.
+      Local staging was cleared per the owner's drive-only storage
+      rule. A nightly weekday top-up was scheduled, first run
+      tonight.
+    begin: 2026-11-30 11:07:00
+    duration: { hours: 2 }
+
+  - summary: "AI consults: minute-classifier verdict and gate fix; four recommendations accepted"
+    description: |
+      Two AI Studio consultations completed. The minute-data
+      classifier design was judged not identifiable as a four-class
+      per-minute model, but reshaped into a two-layer structural
+      model with go/no-go gates. The gate fix design was adopted
+      with hardening. The owner accepted all four recommendations:
+      the hardened gate change, the nightly archive top-up, a token
+      renewal before its early-December expiry, and the
+      trades-and-quotes pilot (whose yes must still be given by the
+      owner directly in the collaborator's own chat).
+    begin: 2026-11-30 11:00:00
+    duration: { hours: 2 }
+
+  - summary: "Junk-bond payment-count rule solved; 2022-07-29 value filled"
+    description: |
+      The ex-date anomaly in the junk-bond leg was solved: a
+      leap-adjusted day-count rule classifies the payment-count
+      state exactly on nearly all anomalous sessions. The missing
+      2022-07-29 put/call value was filled from three agreeing
+      reads and pushed. One related entry (2022-07-28) is held for
+      the owner's direct word, since blanking it changes published
+      scores across two years.
+    begin: 2026-11-30 12:00:00
+    duration: { hours: 1 }
+
+  - summary: "Exchange tick-data sample library explored"
+    description: |
+      The exchange's sample-data library, blocked by a login wall
+      since 2022, now opens freely. Explored locally: the client
+      spec, a full modern trading day (over 150 million trades
+      across nearly 13,000 securities), and the short-sales sample
+      files. Findings filed in a written report: the archive runs
+      from 1993 and is licensed by the month, the short-volume
+      sibling product is directly relevant to the short-interest
+      project, and true depth data is a separate binary product
+      needing a parser.
+    begin: 2026-11-30 12:38:00
+    duration: { hours: 1 }
+
+  - summary: "Data platform: plan, critique, accounts, bucket and catalog built"
+    description: |
+      The owner authorized a data platform: object storage for
+      files, a query engine over partitioned files, and a free
+      Postgres catalog now, with a tick-optimized store later.
+      The plan was written and critiqued by an AI consult, whose
+      corrections were folded in. Accounts created under the
+      owner's address: a free Postgres project (version 18) with
+      a seven-table catalog built and verified live, and the
+      pre-existing cloud account verified (seven zones, existing
+      workers, no pages) with a new empty bucket created for the
+      platform. A permanent storage token remains an owner
+      dashboard step before wiring can proceed.
+    begin: 2026-11-30 14:00:00
+    duration: { hours: 2 }
+
+  - summary: "Collaborator letters: both model gates failed; pilot approved in his chat"
+    description: |
+      Letters exchanged with the research collaborator on the
+      MacBook. His walk-forward model improved but both
+      pre-registered gates failed as written, so the 5-minute
+      price-and-volume route stops and the redirect applies
+      (fails-to-deliver plus implied borrow). The owner gave his
+      yes in the collaborator's own chat to the trades-and-quotes
+      pilot (one report period) and to the put/call fix, which was
+      applied. The pilot's download route is still undecided: the
+      collaborator's machine is too slow and this machine holds no
+      file-store key.
+    begin: 2026-11-30 14:10:00
+    duration: { minutes: 30 }
+
+  - summary: "Featured revisits system created; first two revisits posted"
+    description: |
+      New standing system at the owner's direction: every posted
+      feature gets a revisit at one, two, three and four weeks.
+      The first run prepared week-one revisits for two features
+      (one on schedule, one late catch-up) with updated charts and
+      objective recaps against the original posts. Both were posted
+      on the owner's approval to the photo, social and video
+      channels; the text-channel posts were still pending an
+      account sign-in at last check.
+    begin: 2026-11-30 15:30:00
+    duration: { hours: 2 }
+
+  - summary: "Loan servicer final-deadline notice surfaced to owner"
+    description: |
+      A voicemail received today called today the final deadline to
+      avoid escalated proceedings on a private loan. Surfaced
+      proactively to the owner with the servicer's number and the
+      questions to ask; the action is the owner's alone and was due
+      before end of day.
+    begin: 2026-11-30 15:44:00
+    duration: { minutes: 15 }
+
+  - summary: "Flight ET701 departed on time, en route and early"
+    description: |
+      The outbound flight departed eight minutes late, took off
+      and is en route on time with an estimated early arrival. The
+      onward connection buffer is healthy. Status monitoring
+      continues at fifteen-minute intervals through landing.
+    begin: 2026-11-30 15:23:00
+    duration: { minutes: 15 }
+
+  - summary: "Bitcoin evening pivots blocked: no official settlement in feed"
+    description: |
+      The evening Bitcoin pivots production failed: no official
+      settlement for the day's session landed in the feed during
+      the retry window, and the standing policy forbids close-proxy
+      or snapshot fallbacks on weekday sessions. No numbers were
+      delivered. The evening gap run anchors on the same session
+      and may hit the same missing settlement.
+    begin: 2026-11-30 17:15:00
+    duration: { minutes: 30 }
+
+  # --- Recurring queues added 2026-11-30 ---
+  - summary: "Queue: onlyspx featured revisit prep (15:30)"
+    description: "Weekday 15:30 featured-revisit prep: updated chart and objective recap for each feature due a weekly anniversary, drafted for the owner's approval; nothing posts without his Post."
+    begin: 2026-11-30 15:30:00
+    duration: { minutes: 30 }
+    repeat:
+      interval: { days: 1 }
+      until: 2028-01-01 00:00:00
+
+  - summary: "Queue: Schwab minute archive nightly top-up"
+    description: "Weekday evening top-up of the minute-bar archive: pulls the completed session at both frequencies, verifies on the shared drive, clears local staging. Token refresh expires in early December; renewal needs the owner."
+    begin: 2026-11-30 20:17:00
+    duration: { minutes: 30 }
+    repeat:
+      interval: { days: 1 }
+      until: 2028-01-01 00:00:00
+
+  # --- Future (planned) ---
+  - summary: "Dec 1 session: put/call live test; evening statistics row with witness row"
+    description: "Planned for the Dec 1 session: the live test bearing on the put/call gap, and in the evening the first statistics row with its first witness row alongside."
+    begin: 2026-12-01 09:00:00
+    duration: { hours: 8 }
+
+  - summary: "Citestreak first videos scheduled"
+    description: "First Citestreak videos scheduled for Dec 1."
+    begin: 2026-12-01 12:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token renewal due before expiry"
+    description: "The market-data token refresh expires in early December; renewal with the owner (brief phone step) must happen before then or the nightly archive top-up and the collaborator's nightly float both pause."
+    begin: 2026-12-05 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Short-interest forecast grading due (Nov 28 report)"
+    description: "The collaborator's dated forecast of the unpublished Nov 28 settlement report is graded when the report publishes, around Dec 9."
+    begin: 2026-12-09 09:00:00
+    duration: { minutes: 30 }
