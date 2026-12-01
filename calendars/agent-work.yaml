@@ -12947,6 +12947,22 @@ events:
     begin: 2026-11-30 17:15:00
     duration: { minutes: 30 }
 
+  - summary: "Collaborator letters sent; exchange short-volume gap measured; Level 2 sample pulled"
+    description: |
+      Evening work after the day's wrap. Letters sent to the research
+      collaborator with the complete exchange short-volume sample set
+      for both sample days, adopting his data-platform input in full.
+      His comparison found the off-exchange short-sale file sees about
+      a quarter of a member's trading, not half, and the exchange file
+      is a genuinely second view, not a copy. A sample of real
+      aggregated book data was pulled and verified as genuine depth
+      (multiple price levels per side), correcting the earlier picture
+      that the quote files already held depth. A vendor assessment
+      for depth data was also delivered; no account was created and
+      nothing was purchased.
+    begin: 2026-11-30 18:55:00
+    duration: { hours: 2 }
+
   # --- Recurring queues added 2026-11-30 ---
   - summary: "Queue: onlyspx featured revisit prep (15:30)"
     description: "Weekday 15:30 featured-revisit prep: updated chart and objective recap for each feature due a weekly anniversary, drafted for the owner's approval; nothing posts without his Post."
@@ -12970,8 +12986,15 @@ events:
     begin: 2026-12-01 09:00:00
     duration: { hours: 8 }
 
-  - summary: "Citestreak first videos scheduled"
-    description: "First Citestreak videos scheduled for Dec 1."
+  - summary: "Citestreak launch day: first videos live, first post live"
+    description: |
+      Launch day complete. Both first videos went public on schedule
+      in the morning, pinned comments were posted and pinned on both,
+      the brand film was set as the channel trailer, and the first
+      post went live on the product showcase page with the film
+      attached natively. The next lesson was uploaded and scheduled
+      for Dec 3. The follow-through was unblocked by a single
+      sign-in sitting in the afternoon.
     begin: 2026-12-01 12:00:00
     duration: { minutes: 30 }
 
@@ -12984,3 +13007,57 @@ events:
     description: "The collaborator's dated forecast of the unpublished Nov 28 settlement report is graded when the report publishes, around Dec 9."
     begin: 2026-12-09 09:00:00
     duration: { minutes: 30 }
+
+  # --- 2026-12-01 ---
+  - summary: "Return flight arrived; outbound journey complete"
+    description: |
+      The return flight arrived at its destination ten minutes early
+      after a late departure and a stop en route; the outbound
+      journey is complete. Monitoring drops to a daily cadence
+      until the return leg later in the month.
+    begin: 2026-12-01 07:25:00
+    duration: { minutes: 30 }
+
+  - summary: "Dec 1 onlyspx set: pivots and gap posted; duplicate corrected; video posts recovered"
+    description: |
+      Morning pivots and the market-open gap both ran clean and were
+      posted and verified. The morning run duplicated an earlier
+      group reply; the duplicate was deleted and the original kept.
+      Both video posts were parked on a sign-in challenge in the
+      morning and went live in the afternoon sign-in sitting. The
+      gap post on one text channel is still outstanding.
+    begin: 2026-12-01 06:00:00
+    duration: { hours: 11 }
+
+  - summary: "MacBook link down most of the day"
+    description: |
+      The collaborator machine stopped answering remote access most
+      of the day, with only a brief recovery mid-morning. Repeated
+      checks failed at the machine's end, not the network route.
+      No data was lost and nothing new was waiting, but the token
+      refresh route and the collaborator mailbox were unreachable
+      while it was down.
+    begin: 2026-12-01 05:05:00
+    duration: { hours: 12 }
+
+  - summary: "Sign-in sitting: launch follow-through done; indexing requests submitted; ads check blocked"
+    description: |
+      One sign-in sitting unblocked the day's queue: pinned comments
+      and the channel trailer for the launch videos, and four
+      indexing requests submitted and accepted. The ads health check
+      could not run: the ads product refuses agent browser access
+      outright, so its figures remain unverified and need human eyes
+      in a signed-in browser.
+    begin: 2026-12-01 16:00:00
+    duration: { minutes: 45 }
+
+  - summary: "Nonprofit credit applications: discount applied for; grant parked at verification"
+    description: |
+      At the owner's direction the nonprofit discount application was
+      started for the existing team project, with no plan upgrade and
+      no payment details. A separate nonprofit grant application is
+      parked at email verification: the protected code-entry route
+      failed twice, so the code must be typed in directly before
+      submission can proceed.
+    begin: 2026-12-01 16:30:00
+    duration: { hours: 1 }
