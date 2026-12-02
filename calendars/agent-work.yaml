@@ -13061,3 +13061,161 @@ events:
       submission can proceed.
     begin: 2026-12-01 16:30:00
     duration: { hours: 1 }
+
+  # --- 2026-12-01 (evening, after the 17:47 wrap) ---
+  - summary: "Featured on Bitcoin: Stock of the Day posted on all four channels"
+    description: |
+      Owner-directed Bitcoin feature for the Stock of the Day series:
+      posted to the video platform, the photo platform and the social
+      platform, and the text platform leg landed in the evening via
+      the owner's phone browser after the cloud routes were blocked.
+      All four posts verified at posting and at five and ten minutes.
+    begin: 2026-12-01 21:00:00
+    duration: { minutes: 30 }
+
+  - summary: "TOS evening rows landed; collaborator letter sent"
+    description: |
+      The missing evening market-internals rows for the two latest
+      sessions are in the shared chart data and pushed. The earlier
+      day's witness row matched the market-data provider's figures
+      exactly on all three breadth figures; the latest day's witness
+      row is still pending because that provider's daily candle had
+      not published yet, and is left for backfill. A letter to the
+      collaborator covers the miss, the rows and the open items.
+    begin: 2026-12-01 20:00:00
+    duration: { hours: 1 }
+
+  - summary: "Security alert flagged: unusual cloud login attempt blocked"
+    description: |
+      Two alert emails from a cloud provider about a control-panel
+      connection and a login from an unusual location that was
+      blocked were flagged to the owner. There is no record of the
+      owner using that provider; he was asked whether the login was
+      his, possibly via VPN, and has not yet answered.
+    begin: 2026-12-01 14:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab minute archive landed in the cloud bucket; first dataset verified"
+    description: |
+      The full minute-bar archive landed in the cloud object bucket
+      and was verified: hundreds of day-files across both
+      frequencies, over thirteen million rows, with a manifest in
+      the bucket and a zero-difference check against the source.
+      The shared drive was untouched and remains the permanent home.
+    begin: 2026-12-01 23:00:00
+    duration: { hours: 1 }
+
+  # --- 2026-12-02 ---
+  - summary: "Tick-data test complete: four-source verdicts settled"
+    description: |
+      The owner's four-source tick-data question is now settled with
+      evidence. The market-data vendor provides true ticks with
+      nanosecond timestamps. The desktop platform's regular session
+      yields per-trade rows in small slices only, and its replay
+      mode exports synthesized prints, not the tape, so it is not a
+      tick source. The brokerage API has a one-minute floor and no
+      trades resource. Full records filed for both platform tests.
+    begin: 2026-12-02 00:01:00
+    duration: { hours: 1 }
+
+  - summary: "Dec 2 market set: pivots, gap and Honeywell feature posted; text platform blocked"
+    description: |
+      Morning pivots and the market-open gap both ran clean, were
+      posted to the trading group and verified, and went live on the
+      social, photo and video platforms with exact captions. The
+      Honeywell Stock of the Day feature was posted the same way on
+      the owner's approval. All three text-platform legs stayed
+      blocked: the cloud routes were unreachable, then the account
+      showed a temporary login limit. The prior day's gap text post
+      is still outstanding.
+    begin: 2026-12-02 06:00:00
+    duration: { hours: 5 }
+
+  - summary: "Mutwiri pathway meeting: time verified against the invite; brief delivered"
+    description: |
+      The pathway meeting ran at 11:30 a.m. to noon Toronto, verified
+      against the calendar invite itself rather than carried from
+      memory, after the owner invoked the earlier missed meeting.
+      A refreshed meeting brief was delivered ahead of it, noting
+      which supervisors have since declined and which are now
+      primary asks.
+    begin: 2026-12-02 11:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Hootsuite account check and nonprofit discount routes"
+    description: |
+      The scheduling-platform account exists but is suspended and
+      carries no nonprofit designation. All nonprofit discount
+      routes converge on the same vendor giving program; no seasonal
+      sale exists. The decisive comparison: the suspended legacy
+      annual plan still beats the nonprofit monthly rate, so
+      reactivating it is the cheapest route if the legacy price
+      holds. No application, purchase or reactivation was made;
+      the decision sits with the owner.
+    begin: 2026-12-02 11:00:00
+    duration: { hours: 1 }
+
+  - summary: "Citestreak daily promotion: first scheduled run delivered"
+    description: |
+      First run of the new daily promotion schedule. Both launch
+      videos verified public with their pinned comments present and
+      exact; the next lesson is scheduled for Dec 3 and the first
+      vertical short is confirmed and scheduled for Dec 5. The
+      first showcase-page post is live. Flag: the brand film is set
+      as the channel trailer but does not show on the public home
+      page, likely because the home-tab switch is on; the owner was
+      offered the fix and has not answered yet.
+    begin: 2026-12-02 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak social accounts: Facebook Page created; X, Reddit, Instagram blocked"
+    description: |
+      The product's Facebook Page was created and verified live from
+      the owner's existing account. The text platform sign-up was
+      blocked by a bot wall before any details were submitted; the
+      forum sign-up looped through bot checks, then rate-limited,
+      and never sent a verification code; the photo-platform
+      sign-up expired at the password step and awaits the owner
+      being ready to enter it promptly. The preferred sign-up email
+      is now the owner's main address where it is not a blocker.
+    begin: 2026-12-02 12:00:00
+    duration: { hours: 2 }
+
+  - summary: "Citestreak tax research: complete picture delivered"
+    description: |
+      Full tax picture built for the paid plans: no flat rate, prices
+      stay before tax, tax is per buyer. The payment provider's
+      checkout does not calculate tax, corrected after the owner
+      challenged it; the backend must compute it. City lease tax,
+      no-threshold consumer VAT in Europe and the UK, and the
+      Canadian threshold are all covered, with a dev-agent brief
+      and a buyer-pays calculator delivered. The postal address
+      for promotional-email footers was also answered.
+    begin: 2026-12-02 14:00:00
+    duration: { hours: 1 }
+
+  - summary: "Nonprofit credits: Resend submitted, TechAction chase sent, Azure at Step 3"
+    description: |
+      The email-service nonprofit discount application was submitted
+      through the owner's own browser after repeated cloud-browser
+      submits failed on the vendor's backend; the vendor verifies
+      and replies by email. The cloud-credit chase email was sent
+      on the owner's standalone approval. The cloud grant
+      application cleared email verification, completed its
+      organization step, and reached account creation, with the
+      account name approved by the owner; the flow is being
+      rebuilt in the owner's browser. The for-profit startup
+      credit route was dropped at the owner's direction.
+    begin: 2026-12-02 16:00:00
+    duration: { hours: 2 }
+
+  - summary: "MacBook link flapping again overnight into the morning"
+    description: |
+      The collaborator machine stopped answering remote access
+      overnight and through the morning, with only a brief recovery
+      mid-morning; reachable again from around midday. No data was
+      lost and nothing new was waiting while it was down, but the
+      mailbox watches could not check for new entries in that
+      window.
+    begin: 2026-12-02 00:06:00
+    duration: { hours: 12 }
