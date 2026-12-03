@@ -13313,3 +13313,23 @@ events:
       nothing new waiting. No data was lost.
     begin: 2026-12-03 00:00:00
     duration: { hours: 17 }
+
+  - summary: "Data platform migration: database made the primary store"
+    description: |
+      The research data platform was migrated so the database
+      system (object storage plus the catalog database) is now the
+      primary home for the datasets, with the code host and the
+      file drive kept as updated backups. Five catalog tables were
+      added, completing the twelve-table catalog, and the report
+      calendar and forecast register were seeded. Four datasets
+      were loaded into the primary store with per-dataset
+      manifests and verified file-for-file: the sentiment corpus,
+      the short-interest panels, the exchange tape samples and
+      the order-book sample; the minute-bar archive was brought
+      current. The nightly archive job now writes to the database
+      first and mirrors to the drive. One multi-gigabyte tape file
+      would not survive the drive's single-shot upload, so its
+      backup copy went up in numbered parts next to a checksum
+      note.
+    begin: 2026-12-03 17:15:00
+    duration: { hours: 7 }
