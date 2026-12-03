@@ -13190,7 +13190,11 @@ events:
       no-threshold consumer VAT in Europe and the UK, and the
       Canadian threshold are all covered, with a dev-agent brief
       and a buyer-pays calculator delivered. The postal address
-      for promotional-email footers was also answered.
+      for promotional-email footers was also answered. The owner
+      then decided the product sells to everyone, including
+      consumers in Europe, the UK and India, so the registration
+      work for those regions is now a launch task rather than an
+      optional later step.
     begin: 2026-12-02 14:00:00
     duration: { hours: 1 }
 
@@ -13219,3 +13223,93 @@ events:
       window.
     begin: 2026-12-02 00:06:00
     duration: { hours: 12 }
+
+  # --- 2026-12-02 (late addition: delivered after the Dec 2 evening wrap) ---
+  - summary: "Proactive alerts delivered: unconfirmed cloud server order, payment failure, domain expiry, email discount"
+    description: |
+      Four items surfaced to the owner in one evening delivery. A
+      cloud server order on his account could not be confirmed as
+      his, and he was asked to confirm or deny it, with the next
+      step depending on his answer. A subscription payment failed
+      again on the same card; the fix is to replace that card.
+      Two domains expire mid-December and cannot auto-renew while
+      the hosting account is suspended. An email-service nonprofit
+      discount was approved, halving the paid plan, but only an
+      upgrade lifts the sending cap. No owner answers recorded yet;
+      no payment or change was made.
+    begin: 2026-12-02 20:30:00
+    duration: { minutes: 30 }
+
+  # --- 2026-12-03 ---
+  - summary: "Dec 3 market set: pivots and gap posted and verified"
+    description: |
+      Morning pivots and the market-open gap both ran clean, were
+      posted to the trading group and verified at five and ten
+      minutes, and their text-platform legs went out with the
+      backlog clearance later in the day. The gap was a full gap
+      down. The production file carried no overnight snapshot, so
+      no overnight price read was reported. Third consecutive fully
+      verified pivots run.
+    begin: 2026-12-03 06:00:00
+    duration: { hours: 4 }
+
+  - summary: "Ads platform reachable again; morning investigation complete"
+    description: |
+      The ads platform's agent-access wall from Dec 1 did not recur,
+      and a full morning investigation completed: account identity
+      resolved, weekly spend and clicks tracked, the brand-keyword
+      count verified at eight, and the notification bell down by
+      one item, with a persistent keyword-count discrepancy left
+      unapplied. The content-marking decision owed since Dec 2 is
+      still open, and the weekly rotation review is now eight
+      Mondays overdue.
+    begin: 2026-12-03 06:30:00
+    duration: { hours: 2 }
+
+  - summary: "Job matches closing Dec 4 flagged to owner; decision pending"
+    description: |
+      Two previously reported strong job matches close tomorrow with
+      no application started: a university research coordinator
+      role and a hospital clinical research coordinator role. Both
+      were presented to the owner with options; no decision recorded
+      yet. Four further roles also close tomorrow, noted as context
+      only.
+    begin: 2026-12-03 11:20:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak daily promotion: lesson 1.5 live; LinkedIn options awaiting owner pick"
+    description: |
+      The new lesson on why the same question gets different answers
+      is public with its pinned comment exact, and the weekend
+      vertical short now points to it. Views remain in single digits
+      across the channel and the first showcase-page post is
+      unchanged. The consultation thread is reachable again and
+      supplied post options for two lessons; the owner was asked to
+      pick, and nothing is posted until he does. The channel-trailer
+      flag is still open.
+    begin: 2026-12-03 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "Stock of the Day IQV posted on all channels; text-platform backlog cleared"
+    description: |
+      The IQVIA feature was posted on the owner's approval to all
+      four channels and verified. Seven backlogged text-platform
+      posts from Dec 1 to Dec 3 were published from the owner's
+      phone and verified from his own app screenshots, after agent
+      routes hit the platform's bot wall. The video-platform post
+      went out through the desktop browser after the phone route
+      failed. One video-platform leg from the prior day's feature
+      is still outstanding.
+    begin: 2026-12-03 13:28:00
+    duration: { hours: 1 }
+
+  - summary: "Collaborator machines: laptop link down all day, recovered in the evening"
+    description: |
+      The collaborator laptop stopped answering remote access
+      overnight and stayed unreachable through every check of the
+      day, so the mailbox watches could not check for new entries.
+      The desktop machine recovered in the afternoon, unblocking a
+      connection test, and the laptop came back in the evening with
+      nothing new waiting. No data was lost.
+    begin: 2026-12-03 00:00:00
+    duration: { hours: 17 }
