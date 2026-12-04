@@ -13333,3 +13333,19 @@ events:
       note.
     begin: 2026-12-03 17:15:00
     duration: { hours: 7 }
+
+  - summary: "OnlySpx daily index levels: morning levels posted to the social channels"
+    description: |
+      The day's index pivot levels feature, approved by the owner
+      in chat, was published to the social channels from the
+      verified production bundle: the text post on the page
+      channel and the chart card with its caption on the image
+      channel. Both were read back from the live posts and
+      re-verified five and ten minutes later with every figure
+      and tag line exact. The short-text channel post went out
+      through the owner's own app browser, and the video-platform
+      community post through the main agent's browser. One
+      channel was skipped under its standing restriction, and
+      the forum reply had already been posted by the morning run.
+    begin: 2026-12-04 08:46:00
+    duration: { minutes: 15 }
