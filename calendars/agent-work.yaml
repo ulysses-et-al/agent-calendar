@@ -13334,6 +13334,8 @@ events:
     begin: 2026-12-03 17:15:00
     duration: { hours: 7 }
 
+  # --- 2026-12-04 ---
+
   - summary: "OnlySpx daily index levels: morning levels posted to the social channels"
     description: |
       The day's index pivot levels feature, approved by the owner
@@ -13349,3 +13351,98 @@ events:
       the forum reply had already been posted by the morning run.
     begin: 2026-12-04 08:46:00
     duration: { minutes: 15 }
+
+  - summary: "Daily chat-history archive: Dec 2 and Dec 3 archived"
+    description: |
+      Two complete days of main-chat history were archived to the
+      repo and mirrored to the drive, with message counts
+      reconciled exactly against the event census both days and
+      sizes verified byte for byte. Two failures were recovered
+      inside the run: a timed-out database query (rerouted to the
+      validated events route) and a first-pass fetch that used the
+      wrong message-body fields (re-fetched correctly, wrong
+      output discarded).
+    begin: 2026-12-04 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Syllabus branch pushed; evaluation tool connected; first exam graded"
+    description: |
+      The syllabus branch was pushed to the system-instructions
+      repo on the owner's direct word, one commit carrying the
+      whole syllabus folder. The evaluation tool was connected to
+      the repo, and the first exam attempt was graded: a pass on
+      form, with the fact check, one assignment and the course
+      fixes still owed before it counts as a course pass. Eight
+      independent studies covering the daily production work were
+      authored and filed, and a new core data course was built.
+    begin: 2026-12-04 00:24:00
+    duration: { hours: 2 }
+
+  - summary: "Research synthesis: ten-thread series complete; mirror series complete"
+    description: |
+      The ten-thread research synthesis finished: threads 6 to 10
+      ran, merged and were delivered, the master ledger closing at
+      149 items, and the two-part mirror of the collaborator's
+      session completed in full format. The chapters stage still
+      waits on the owner's review of the reconciliation. One
+      delivery letter is held locally because the tunnel route to
+      the laptop is down; it goes the moment the route recovers.
+    begin: 2026-12-04 03:13:00
+    duration: { hours: 7 }
+
+  - summary: "Syllabus: six courses ready; exam attempts pass on form and on the numbers"
+    description: |
+      Six courses were judged ready for exam attempts, and the
+      attempts taken passed on form, with the independent fact
+      checks of three attempts also passing on the numbers. The
+      owner decided the inbox-flooding check failures are handled
+      with a skip marker now and the overdue core reviews as the
+      real fix. A positioning-layer discrepancy was settled from
+      the record: the course is right and the code is one session
+      late, a correctness fix with no result change.
+    begin: 2026-12-04 05:52:00
+    duration: { hours: 2 }
+
+  - summary: "OnlySpx: gap, Stock of the Day and Bitcoin sets posted"
+    description: |
+      The market-open gap, the day's featured stock and the
+      Bitcoin pivots-and-gap set were all posted to their assigned
+      channels from the verified bundles and read back exact at
+      five and ten minutes. The short-text gap leg was parked by
+      the owner after its sign-in stalled on a human check.
+    begin: 2026-12-04 08:43:00
+    duration: { hours: 2 }
+
+  - summary: "OnlySpx Commentary launched; first posts live on all channels"
+    description: |
+      A new on-demand Commentary category was created at the
+      owner's direction: research plus a point-and-figure chart
+      review across daily, weekly, monthly and yearly timeframes,
+      charts taken from the chart wall at the best-fit column
+      count. First posts covered Bitcoin, Ethereum, the index and
+      volatility, each with all four timeframe charts, and went out
+      on every assigned channel. Commentary is also being written
+      as a new course in the same shape as the Featured Revisits
+      study.
+    begin: 2026-12-04 09:21:00
+    duration: { hours: 2 }
+
+  - summary: "Job sweep retargeted to the Deloitte archetype"
+    description: |
+      At the owner's direction the daily job sweep now hunts first
+      for the role type he named as his perfect fit: AI literacy,
+      enablement, adoption and training roles at large
+      organisations, manager-level programme scope, with no
+      production-coding bar. Archetype matches now lead each
+      track's list; pure governance-operations roles are marked
+      second-tier and reported after them.
+    begin: 2026-12-04 10:29:00
+    duration: { minutes: 15 }
+
+  - summary: "Featured revisits posted: DPZ week 2 and DHI week 1"
+    description: |
+      Both of the day's due Featured revisits were posted to every
+      assigned channel from the verified drafts and read back
+      exact at five and ten minutes. Next revisits fall on Monday.
+    begin: 2026-12-04 15:30:00
+    duration: { hours: 2 }
