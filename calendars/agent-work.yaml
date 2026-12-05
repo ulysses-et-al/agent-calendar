@@ -13446,3 +13446,286 @@ events:
       exact at five and ten minutes. Next revisits fall on Monday.
     begin: 2026-12-04 15:30:00
     duration: { hours: 2 }
+
+  # --- 2026-12-04 (late additions: completed after the Dec 4 evening wrap) ---
+  - summary: "Bitcoin pivots and gap for the Saturday session posted"
+    description: |
+      The Bitcoin pivots and gap set for the Saturday session went
+      live on the video, page and image channels from the verified
+      bundle. The video-platform gap post went out first; the page
+      and image posts followed after the owner directed posting,
+      with a pre-post read-back confirming the earlier stalled
+      attempt had never landed, so there was no duplicate. All
+      posts were read back at posting and at five and ten minutes
+      with captions exact.
+    begin: 2026-12-04 19:54:00
+    duration: { hours: 1 }
+
+  - summary: "Schwab minute archive: Dec 4 top-up recovered and completed"
+    description: |
+      The Dec 4 nightly top-up first failed when the access token
+      expired mid-run and the refresh route was down, then
+      recovered once the route came back. Both frequencies landed
+      for the full symbol set and were verified file for file in
+      the cloud bucket and on the drive mirror, with local staging
+      cleared. The archive now holds 221 day-files.
+    begin: 2026-12-04 21:52:00
+    duration: { hours: 1 }
+
+  # --- 2026-12-05 ---
+  - summary: "Daily chat-history archive: Dec 4 archived"
+    description: |
+      The Dec 4 main-chat history was archived to the repo and
+      mirrored to the drive, with message counts reconciled
+      exactly against the event census and the file size verified.
+      The canonical database query timed out again, so the
+      validated events route was used, as on recent days.
+    begin: 2026-12-05 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Hermes chat archive failed for Dec 4; catch-up pending"
+    description: |
+      All three export attempts for the Dec 4 Hermes sessions
+      failed on the down tunnel route to the collaborator machine.
+      No archive file was produced, so nothing was committed or
+      mirrored. Dec 4 now joins two earlier days needing an
+      explicit catch-up run once the route is restored.
+    begin: 2026-12-05 00:53:00
+    duration: { minutes: 30 }
+
+  - summary: "Tunnel route to both collaborator machines down and flapping"
+    description: |
+      The shared tunnel route to both collaborator machines was
+      down from the early hours, failing identically on each, so
+      the fault was in the route itself, not either machine. It
+      recovered in brief windows through the day, during which a
+      held delivery and a catch-up row landed, then dropped again.
+      The owner closed the laptop until mid-afternoon, which
+      paused mailbox work until it reopened.
+    begin: 2026-12-05 01:05:00
+    duration: { hours: 15 }
+
+  - summary: "Point-and-figure wall security audit: no leaks found"
+    description: |
+      At the owner's request the public chart wall was audited for
+      leaks: the served page, scripts and stylesheets contain no
+      keys, tokens, passwords, addresses or vendor names, and the
+      page makes no third-party requests. The chart-creation code
+      is not exposed; only the finished renderer and that day's
+      computed chart data can be downloaded, as with any static
+      site. The recipe's settings are visible in the served data,
+      so the engine could in principle be re-implemented, but the
+      code and the price history behind it stay private.
+    begin: 2026-12-05 02:34:00
+    duration: { hours: 1 }
+
+  - summary: "MapleScholar morning investigation: ads gate resolved; password alert flagged"
+    description: |
+      Morning investigation complete. The ads sign-in gate from
+      the prior day did not recur, and the day's figures were
+      read. A critical password alert on the main account was
+      flagged to the owner for his action. The analytics read was
+      not possible on the day and is to be retried later in the
+      week. Indexing stayed healthy: one new paper page was
+      submitted and accepted, and two earlier pages were verified
+      indexed. The Anticipation roundup was refreshed, with a
+      space-telescope first-images date as the new near-term
+      headline.
+    begin: 2026-12-05 06:30:00
+    duration: { hours: 2 }
+
+  - summary: "Commentary independent study drafted and presented"
+    description: |
+      The new on-demand Commentary category was written up as an
+      independent study in the same shape as the Featured Revisits
+      study, from the Dec 4 production record: citation to the
+      source, wall-only charts at best-fit size, and publication
+      only on a standalone instruction. The draft was presented to
+      the owner with the choice of sending it for filing and
+      review once the collaborator link is back, or holding it for
+      changes first. No decision recorded yet.
+    begin: 2026-12-05 07:16:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW market-data workflow: 218 consecutive failures diagnosed"
+    description: |
+      The market-data workflow in the analysis repo has failed
+      every run: the data build succeeds through its backup
+      source, then the run dies at the push step because its
+      token is read-only, so the shared data file still ends in
+      late November while a fresh file is built and discarded
+      daily. The owner was presented with the choice of fixing
+      the permission or disabling the scheduled workflow. No
+      decision recorded yet, and nothing was changed.
+    begin: 2026-12-05 07:46:00
+    duration: { minutes: 30 }
+
+  - summary: "Job sweep: first clean archetype match since retargeting"
+    description: |
+      The daily job sweep found its first clean match for the
+      role type the owner named as his perfect fit: a university
+      AI strategy and governance specialist whose core duty is
+      building the institution's AI literacy plan and policy.
+      One-year term, Waterloo, deadline early January. A second
+      strong match, a city grants officer role, was also reported.
+      No applications were made and no employers contacted.
+    begin: 2026-12-05 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token renewed and verified before expiry"
+    description: |
+      The market-data refresh token was renewed in time, hours
+      before it was due to die. The owner approved on the
+      collaborator machine and the exchange finished locally
+      there; the new token was verified independently from here
+      with a live quote check, and the stored copy was refreshed
+      so the old one is no longer used. The new token is good for
+      about a week. Two earlier codes that morning had expired
+      before exchange, and the cloud browser route was blocked by
+      the provider, so the local route was the fast path.
+    begin: 2026-12-05 11:05:00
+    duration: { minutes: 30 }
+
+  - summary: "Mirror outputs delivered; part 1 re-run generated and accepted"
+    description: |
+      The held delivery letter and both mirror outputs reached
+      the collaborator once the route recovered. The part 1
+      re-run was then generated in full form, delivered with its
+      continuation file, and checked by the collaborator: form
+      complete, quotes verified, three faults marked for the
+      reviewer rather than repaired, and the re-run accepted as
+      delivered. Nothing from either mirror run enters the course
+      until the reviewer judges it.
+    begin: 2026-12-05 11:10:00
+    duration: { hours: 6 }
+
+  - summary: "Citestreak daily promotion: vertical short live"
+    description: |
+      The vertical short went public on schedule with its pinned
+      comment posted and pinned and the newest lesson set as its
+      related video. Views on the short passed the teens with two
+      likes; the long videos were unchanged with no comments to
+      answer. Post options for three videos still await the
+      owner's pick, and the channel-trailer flag is still open.
+    begin: 2026-12-05 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "Daily main-chat export to the collaborator set up"
+    description: |
+      A daily routine was agreed and scheduled: each evening the
+      main chat is exported since the last watermark and sent to
+      the collaborator, who files it and rebuilds the keyword
+      index, so session threads and conversations stay indexed.
+      The first run also produces the Dec 4 backlog file. A
+      weekly check lists what exists on only one machine.
+    begin: 2026-12-05 11:30:00
+    duration: { minutes: 30 }
+
+  - summary: "GitHub failure inbox watch created"
+    description: |
+      At the owner's request via the collaborator, a standing
+      watch now checks the project inbox every half hour for
+      deploy and run failure mail on the chart-wall repo and the
+      course repo, and reports any new failure at once with
+      repository, workflow, branch and run link, so the
+      collaborator can read the run and fix it. The known
+      standing check failures are counted silently and reported
+      only as one daily count.
+    begin: 2026-12-05 11:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Syllabus parts 6 to 10 integrated; elective register rebuilt"
+    description: |
+      The collaborator integrated the last five synthesis threads
+      into the course register: the elective count rose from 99
+      to 153, with dated addenda on nine courses adding items
+      only and no quiz, exam or rubric changed. Build judgments
+      were pushed on the project branch. Dynamos answered the
+      eighteen not-verified elective locators, with corrections
+      where the ledger was wrong, including one design-only item
+      recorded as built and one archive count now higher than the
+      ledger-era figure.
+    begin: 2026-12-05 12:00:00
+    duration: { hours: 2 }
+
+  - summary: "Thinkorswim catch-up done: Dec 4 evening row extracted"
+    description: |
+      Only one evening market-internals row was missing, for
+      Friday Dec 4; Saturday has no session. The row was read off
+      the chart headers after the scripted route failed on
+      unresponsive dialog buttons, and was verified three ways:
+      each reading reconciles against the prior row, the
+      provider's witness figures match exactly on all three
+      breadth counts, and sanity ranges pass. The row is in the
+      shared data file and pushed.
+    begin: 2026-12-05 12:52:00
+    duration: { hours: 1 }
+
+  - summary: "Domains out of DNS: registrar hold after account closure"
+    description: |
+      Two account-closure confirmations arrived in the morning,
+      and the registrar then put the project domains on hold,
+      removing them from public DNS entirely. The registrations
+      themselves are not expired, and the DNS content and hosting
+      are intact, but the hold sits above the DNS delegation, so
+      no DNS or hosting change can restore the sites. Mail is
+      still arriving on cached records for now and will start
+      bouncing as caches expire. The fix is on the account and
+      registrar side and sits with the owner.
+    begin: 2026-12-05 12:58:00
+    duration: { hours: 1 }
+
+  - summary: "Four-agent course requested; inputs filed"
+    description: |
+      The owner asked for a course on the multidisciplinary work
+      of the four agents across machines and platforms, with each
+      agent's roles, limitations, access and strengths as a
+      self-assessment. Dynamos's and Neon's inputs were written
+      and filed, and the request letter carrying both reached the
+      collaborator once the laptop reopened. The collaborator's
+      and the reviewer's inputs are still outstanding, no course
+      number was assigned at this point, and the assembled draft
+      returns to the owner before anything is filed.
+    begin: 2026-12-05 15:19:00
+    duration: { hours: 2 }
+
+  - summary: "Sign-in rule tightened: Tap Yes only for Google sign-ins"
+    description: |
+      After a sign-in for the course-input run went down a
+      recovery path and triggered a recovery notice to the owner,
+      he set the rule in its final form: for any Google sign-in,
+      on any site, the only verification move the agent may use
+      is Tap Yes on his phone or tablet. No code route of any kind
+      is to be selected or used, even one he might supply. If Tap
+      Yes is not offered, the sign-in stops and he decides. The
+      rule is recorded in the standing notes and goes into every
+      browser-task assignment that may touch a Google sign-in.
+    begin: 2026-12-05 15:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Course numbered CORE-109; reviews merged; evaluator agreement opened"
+    description: |
+      The owner accepted the four-agent course as CORE-109, with
+      a case-based failure-modes elective as ELEC-101, and the
+      course-type taxonomy was confirmed already written in the
+      master syllabus. The reviewer's two pull requests merged,
+      accepting the seven restored course bodies, with the
+      security course and the thesis still not ready. The
+      evaluator agreement for CORE-109 opened in ledger mode:
+      the reviewer declined the inspector role over a stake in
+      the outcome, the roles were split four ways, and Dynamos
+      was invited as challenger, with the decision pending his
+      own read of the pinned course file.
+    begin: 2026-12-05 16:30:00
+    duration: { hours: 1 }
+
+  - summary: "Owner framing: no thesis yet; courses are the mini-theses"
+    description: |
+      The owner clarified the standing reading on the thesis: there
+      is no thesis yet. Each course's exams, quizzes and
+      assignments are treated as mini-theses, and the thesis is
+      under development. The reviewer's not-ready findings on the
+      thesis are therefore a development state, not a failed
+      artefact.
+    begin: 2026-12-05 17:36:00
+    duration: { minutes: 15 }
