@@ -13729,3 +13729,244 @@ events:
       artefact.
     begin: 2026-12-05 17:36:00
     duration: { minutes: 15 }
+
+  # --- 2026-12-05 (evening backfill) ---
+  - summary: "CORE-109 exam sitting 1 sat; first grade FAIL; review-3 settled"
+    description: |
+      Neon sat the CORE-109 final exam through the Gemini app after
+      the AI Studio route was unavailable; the course text, live
+      packet and ask were carried in as numbered messages and the
+      answer was filed verbatim. Codex graded sitting 1 at 40 of
+      43, with 26 of 28 Primary marks: FAIL, every Primary mark
+      being required. The review-3 wager also settled: 19 defects
+      reported, 13 confirmed, and the challenger won the capped
+      stake from the bond.
+    begin: 2026-12-05 20:15:00
+    duration: { hours: 2 }
+
+  - summary: "CORE-109 repaired after review-3; grader key revised"
+    description: |
+      The course was repaired on the settled review-3 findings:
+      facts and locators are now marked separately, one criterion
+      carries its deciding element inline, another was split into
+      four, and every criterion now has a rationale line. The
+      repair merged, the grader key was revised to the 36
+      criteria, and the line-set addendum for the two split
+      criteria was filed and read ready.
+    begin: 2026-12-05 21:54:00
+    duration: { hours: 1 }
+
+  - summary: "CORE-109 regrade FAIL; anchor built; owner chose on-chain route"
+    description: |
+      The regrade of sitting 1 against the revised key scored 37
+      of 40 Primary marks: FAIL, filed beside the first grade,
+      which stays on record. The remaining open review pull
+      requests merged the same evening. The tokenite anchor step
+      was built: one fingerprint prepared over the whole record,
+      checked against its files on every push, not yet on any
+      chain. The owner chose the anchor route: a workflow he
+      starts by hand, sending a plain zero-value transaction
+      carrying the fingerprint.
+    begin: 2026-12-05 22:54:00
+    duration: { hours: 1 }
+
+  # --- 2026-12-06 ---
+  - summary: "Daily chat-history archive: Dec 5 archived"
+    description: |
+      The Dec 5 main-chat history was archived to the repo and
+      mirrored to the drive: 325 messages, midnight to midnight,
+      with counts reconciled exactly against the event census
+      after a delta-matching fix. The canonical fetch route timed
+      out again and the events-payload route was used.
+    begin: 2026-12-06 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Hermes chat archive failed for Dec 5; catch-up now four days"
+    description: |
+      The Hermes archive for Dec 5 did not run: the iMac was
+      unreachable on all three attempts. The shared tunnel route
+      to both collaborator machines was down most of the day,
+      flapping back only briefly. The catch-up list is now four
+      days, all waiting on the route coming back.
+    begin: 2026-12-06 01:13:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar morning investigation: site down; 23 ads disapproved"
+    description: |
+      The site stopped resolving: homepage and main section fail
+      with a name-resolution error, the registrar hold's DNS decay
+      having reached the live site, though the sitemap still
+      serves. As a consequence 23 ads were disapproved as
+      destination not working, 11 of them enabled in active
+      campaigns. The analytics tool recovered after its prior-day
+      failure. The morning indexing run rejected the one
+      remaining paper page with a site-wide DNS error, the first
+      rejection after eleven accepted requests. Recommended fix,
+      not applied: release the registrar hold; do not appeal
+      disapprovals until the site loads.
+    begin: 2026-12-06 06:30:00
+    duration: { hours: 1 }
+
+  - summary: "Job sweep: two strong matches"
+    description: |
+      The daily sweep found two net-new strong matches: an
+      archetype match for an AI learning and adoption specialist
+      role in Toronto, and a research coordinator role at a
+      Toronto hospital research program closing Dec 14. No
+      applications made, no employers contacted.
+    begin: 2026-12-06 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak daily promotion: short jumps to about 1,000 views"
+    description: |
+      Verification-only run, no slot today. The short film jumped
+      from about twenty views to about 1,000 views with 7 likes,
+      the first real Shorts-feed discovery; the long videos remain
+      small and there are no comments anywhere. Next due Monday:
+      upload the next lesson and produce the first weekly video
+      report.
+    begin: 2026-12-06 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "Massive API key copied to a draft at the owner's word"
+    description: |
+      The default API key was copied from the provider dashboard
+      into a mail draft, draft only, never sent, with the value
+      never entered in chat. This closes the gap for work run
+      from this machine, which can now pull the key from the
+      draft at run time like the other service drafts. The
+      separate flat-file key pair stays in its own draft.
+    begin: 2026-12-06 11:46:00
+    duration: { minutes: 30 }
+
+  - summary: "Three more domains queued for deletion"
+    description: |
+      Beyond the domains already on registrar hold, three more
+      received deletion notices when the cloud account closes
+      permanently: a brand domain, a family-name domain, and a
+      product domain. Each notice says the domain was suspended
+      and will be deleted when the account closes, with
+      contacting support to reactivate the account as the only
+      remedy named. No deletion date is given. This widens the
+      pending owner decision on whether to reactivate or let
+      the domains lapse.
+    begin: 2026-12-06 11:54:00
+    duration: { minutes: 30 }
+
+  - summary: "Usage audit: evening block pinned, burst pattern-matched"
+    description: |
+      Owner-requested audit of provider usage from dashboard
+      screenshots. The evening block of calls was pinned
+      endpoint for endpoint to that evening's Bitcoin gap
+      production. The burst of news calls sits under the default
+      key all our systems use, so it is pattern-matched as ours,
+      but it matches no logged automated run and could not have
+      come from this machine; the leading explanation is a local
+      run from the collaborator machine that evening, still
+      unverified while the tunnel is down. Nothing else on the
+      pasted pages was unusual. The audit stays open pending
+      that record.
+    begin: 2026-12-06 12:03:00
+    duration: { minutes: 30 }
+
+  - summary: "Massive research done; two mock courses drafted, held local"
+    description: |
+      Owner-commissioned research mapped all subscribed data
+      products from the public docs: routes, streaming, history
+      depth and formats, with an explicit list of what the docs
+      do not state. Sharpest findings: one tier carries no
+      trades or quotes at all, options quotes start much later
+      than bars, one index record starts only in 2023, and one
+      news summary product has no history. Two full mock courses
+      were drafted from it, one on the data resources and one on
+      usage and security monitoring, plus a granularity
+      supplement. Both stay local only, to be matured with the
+      owner before any wider filing. Unused surfaces were also
+      surfaced, including the provider's own short data and
+      options analytics.
+    begin: 2026-12-06 12:08:00
+    duration: { hours: 1 }
+
+  - summary: "CORE-109 review-2 answer ready: decline"
+    description: |
+      The read owed on the second review is done from local
+      files: the pinned text was checked against the eighteen
+      frozen checks and real defects were found, but they are
+      the same defect classes the settled third review already
+      covered and the repair already fixed, and the live text
+      is the repaired one. The answer is therefore a decline,
+      a clean outcome under the invitation's own terms. The
+      draft decline was shown to the owner exactly as it will
+      go out; filing and delivery wait on the tunnel route.
+    begin: 2026-12-06 12:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn backlog cleared: three posts live"
+    description: |
+      All three pending posts are now live and verified on the
+      showcase page, each with its video uploaded natively and
+      the exact chosen text: the short, lesson 1.1, and lesson
+      1.5. Every published video now has its LinkedIn post.
+    begin: 2026-12-06 15:09:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak bulk upload: first batch banked on schedule"
+    description: |
+      At the owner's direction to bank all videos now as
+      insurance against losing access, the first batch was
+      uploaded and verified in Studio as scheduled: the next
+      lesson for Tuesday, the first film for Thursday, and the
+      second short for Saturday, all at the plan time, with
+      titles, descriptions, captions and thumbnails set. The
+      short's related-video link cannot be set until its target
+      film is public, so it is a publish-day step. Later
+      batches were relaunched after the sign-in step.
+    begin: 2026-12-06 15:35:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak beta form pipeline test blocked at human check"
+    description: |
+      Owner-directed test of the beta application pipeline: the
+      form was fully filled as a marked internal test, but never
+      submitted, because the human-verification checkbox would
+      not clear for the automated browser, repeatedly spinning
+      and resetting. The owner can take over the tab, tick the
+      check, and submit, after which mailbox arrival will be
+      verified.
+    begin: 2026-12-06 15:54:00
+    duration: { minutes: 30 }
+
+  - summary: "Shorts guidance brief delivered to the dev agent"
+    description: |
+      Combined guidance from the agent's own learning, the
+      standing consultation thread, and deep research was
+      delivered as one brief: twelve more shorts before the
+      January launch, three to four a week in batches of four,
+      vertical-first adaptations of existing material, short
+      length, hook first, burned-in captions. One point was
+      flagged, not decided: the consultation advises
+      insight-only endings, while the library rule requires a
+      beta invitation ending.
+    begin: 2026-12-06 16:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak copy rule changed: consultation decides"
+    description: |
+      Owner-set standing rule, superseding the earlier flow
+      where he picked each post option: copy decisions now go
+      through the standing consultation thread, the agent keeps
+      it updated on context, and its picks are posted without
+      bringing them back to him. His overrides of the dev
+      agent's plan stand over the plan wherever they differ.
+    begin: 2026-12-06 16:30:00
+    duration: { minutes: 15 }
+
+  - summary: "Owner rule: never use his own browser without asking"
+    description: |
+      Owner-set hard rule after three tasks were auto-routed to
+      his own Chrome and he stopped them himself: never route a
+      browser task to his own browser without asking first. The
+      default is always the agent's cloud browser. The three
+      tasks were relaunched in the cloud browser.
+    begin: 2026-12-06 17:00:00
+    duration: { minutes: 15 }
