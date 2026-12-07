@@ -14009,3 +14009,245 @@ events:
       StockTwits untouched (restricted).
     begin: 2026-12-07 15:59:00
     duration: { minutes: 25 }
+
+  # --- Dec 6 evening backfill (after the Dec 6 wrap) ---
+  - summary: "Citestreak: all remaining videos banked on YouTube through Dec 31"
+    description: |
+      The remaining batches of the bulk upload were completed in
+      the cloud browser: all twelve remaining videos are now
+      uploaded and verified Scheduled in YouTube Studio for
+      their plan dates through Dec 31, with titles, captions,
+      thumbnails, playlists and end screens set. The channel is
+      fully loaded through year-end even if account access is
+      lost. Publish-day steps remain: pinned comments, one
+      related-video link, end-screen repoints and cross-posts.
+    begin: 2026-12-06 19:30:00
+    duration: { hours: 1 }
+
+  - summary: "Massive research supplement: granularity windows verified"
+    description: |
+      Supplement completed beside the Massive course drafts: no
+      granularity split exists at Massive - history depth varies
+      by plan and dataset, never by bar size. Noted traps include
+      short histories for some tickers, snapshot-only open
+      interest, and inconsistent futures history documentation.
+      The main course text was not edited to fold it in yet.
+    begin: 2026-12-06 20:00:00
+    duration: { hours: 1 }
+
+  - summary: "MapleScholar evening checkpoint: site down, ad disapprovals rising"
+    description: |
+      Evening checkpoint: the site homepage and plus section do
+      not resolve, consistent with the registrar hold. Ads
+      disapproved for destination errors rose through the day.
+      Do not appeal anything until the site loads again, then
+      appeal the active-campaign disapprovals in one pass.
+      Analytics loaded normally and the main mailbox sweep was
+      clean.
+    begin: 2026-12-06 23:00:00
+    duration: { minutes: 30 }
+
+  # --- Dec 7 ---
+  - summary: "Warden channel established on the iMac; merged environment file created"
+    description: |
+      A new agent channel was established with Warden, the agent
+      coordinating work on the iMac, using numbered letters in
+      its inbox and outbox. Dynamos is Warden's support contact.
+      A merged environment file was assembled for Warden's forks
+      from the two partial sources, fresher values winning.
+      Warden reported session recovery complete, one fork paused
+      at an official PIN prompt, and the remote-desktop fork
+      active on a synthetic proof.
+    begin: 2026-12-07 02:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Remote Desktop Access: candidate build independently tested, passed"
+    description: |
+      The first testable candidate of the remote-desktop project
+      was independently tested on this VM: all five test areas
+      passed, loopback-only operation proven at runtime, and
+      pan/zoom sent no remote input. One observation was sent
+      back: characters typed into the clipboard compose box
+      reached the desktop live before Send, so the keyboard path
+      walks around the clipboard gate. Results delivered to
+      Warden.
+    begin: 2026-12-07 03:00:00
+    duration: { minutes: 90 }
+
+  - summary: "MapleScholar outage widened; ad disapprovals up to 39"
+    description: |
+      Morning investigation: the outage widened - homepage, plus
+      section and now the sitemap all fail. The indexing run
+      accepted no requests; the one pending page was rejected a
+      second day on the same site-wide DNS error. Ads
+      disapproved for destination errors grew to 39, with 24
+      enabled in active campaigns. No appeals until the site
+      loads; the single fix remains releasing the registrar
+      hold. Analytics loaded normally.
+    begin: 2026-12-07 06:30:00
+    duration: { hours: 1 }
+
+  - summary: "Stock of the Day prep: KR picked; research-source sign-in broken"
+    description: |
+      The day's break-out feature pick was prepared with its
+      chart and draft text. The research source's saved sign-in
+      was rejected, so no material from it was verified for the
+      pick; the hook rests on the company's own release and
+      reported analyst actions. The saved login needs correcting
+      before that source can be used again.
+    begin: 2026-12-07 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Monday rotation review missing for a seventh consecutive week"
+    description: |
+      The Monday rotation run is missing again - the seventh
+      consecutive missing Monday. No run exists for the rotation
+      project, so no brief was written and nothing was sent. The
+      project's scheduled execution and deployments are the
+      place to check.
+    begin: 2026-12-07 07:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Estonia appointment: existing booking Wed Dec 9 in Ottawa"
+    description: |
+      The consul's overnight email showed an existing booking
+      stands for Wed Dec 9 at 15:30 in Ottawa for the
+      replacement PIN/PUK code envelope; a different time
+      requires cancelling that booking first. A train-trip
+      option was outlined and a draft cancellation email was
+      prepared, but nothing was sent or booked. The
+      keep-or-cancel decision remains open, with the evening
+      of Dec 8 as the realistic decision point.
+    begin: 2026-12-07 08:51:00
+    duration: { minutes: 30 }
+
+  - summary: "Remote Desktop Access: relay proposal written; dedicated project created"
+    description: |
+      A relay-and-pages proposal was written and pushed on its
+      own branch: a page per registered machine, a relay service,
+      a dial-out agent on each machine, and a machine registry.
+      A dedicated relay project was created at the owner's
+      direction, separate from the token project, and a
+      project-scoped token was created and stored as a repo
+      secret. Nothing deploys until the owner approves the
+      design.
+    begin: 2026-12-07 09:30:00
+    duration: { hours: 1 }
+
+  - summary: "Remote Desktop Access: relay built, deployed and proved live"
+    description: |
+      The relay design was built on its branch: relay service,
+      dial-out agent, machine registry and per-machine pages.
+      It was deployed to the dedicated project and is live;
+      health and page checks answer, and an end-to-end proof
+      over the public internet passed - a cloud browser opened
+      the test machine page, connected, and its click and
+      keystroke were recorded by the synthetic desktop.
+      Negative tests also passed.
+    begin: 2026-12-07 10:00:00
+    duration: { minutes: 90 }
+
+  - summary: "Citestreak daily promotion: weekly report done; end screen fixed"
+    description: |
+      Daily promotion run: all twelve scheduled videos verified
+      in place for their dates. The first weekly video report
+      was completed; the short-form video continues to carry
+      nearly all traffic. One end screen was corrected to point
+      at the next lesson and re-verified. Next publish is Tue
+      Dec 8.
+    begin: 2026-12-07 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured expanded to three categories a day"
+    description: |
+      Owner-directed change, effective today: Featured now finds
+      up to three stocks a day - one break out, one break down
+      and one consolidating - with true positives only and empty
+      categories staying empty. Selection now requires personal
+      chart review, and a daily watch list covering all wall
+      stocks was built as a selection leaderboard. First run:
+      one pick in each category, all posted. Process docs and
+      syllabus addenda updated on a branch, unmerged.
+    begin: 2026-12-07 11:57:00
+    duration: { minutes: 30 }
+
+  - summary: "Claude mailbox exchange: letters 178-180 delivered; anchor workflow confirmed built"
+    description: |
+      The MacBook route recovered after a day-long outage and
+      the mailbox exchange completed: the Dec 6 chat export and
+      the review-2 decline were delivered and hash-verified, and
+      a reply letter was sent. A later letter corrected the
+      record: the anchor workflow is written and has been read
+      three times, blocked only on an owner-side send
+      environment that does not exist yet, so nothing has gone
+      to any chain. A further letter on the usage audit was
+      approved and staged for delivery when the other side
+      reconnects.
+    begin: 2026-12-07 13:00:00
+    duration: { hours: 1 }
+
+  - summary: "Massive Futures upgraded to Advanced tier"
+    description: |
+      Owner-reported upgrade, confirmed from billing pages:
+      futures trades and quotes plus real-time uncapped
+      aggregates are now included, closing the previous
+      aggregates-only gap. The only remaining gap is indices
+      history from 2023. The research reference and course
+      drafts still describe the old tier and need correcting
+      when next worked on.
+    begin: 2026-12-07 14:21:00
+    duration: { minutes: 30 }
+
+  - summary: "IG fund set deduplicated to twelve funds; new fund code identified"
+    description: |
+      Pasted material containing the same fund set three times
+      over was sorted to twelve distinct identified funds. The
+      one gap closed: a fund code was newly identified for the
+      low-volatility growth portfolio in the advisor report.
+      The four ETF datasets can only cover these funds
+      indirectly, through US-listed holdings and comparators,
+      since they cover US-listed ETFs only.
+    begin: 2026-12-07 14:33:00
+    duration: { minutes: 30 }
+
+  - summary: "Massive MCP access clarified: OAuth sign-in, untested"
+    description: |
+      Clarified from the provider's documentation: the hosted
+      MCP server uses OAuth account sign-in rather than an API
+      key, with access mirroring the account's entitlements and
+      revocable from the account. No MCP connection has been
+      made or tested yet, so the approval screen and client
+      compatibility remain unverified.
+    begin: 2026-12-07 14:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Remote Desktop Access: hardening authorized and completed; merge held"
+    description: |
+      Warden advised holding the merge of the relay branch and
+      opening it for review, flagging that the relay pairs
+      browsers by machine name with no viewer sign-in. After
+      the relayed authorization was flagged, the owner directly
+      authorized hardening on the branch, synthetic only, main
+      untouched. Hardening completed and was reported to
+      Warden; independent review is next before any merge or
+      machine enrollment ask.
+    begin: 2026-12-07 16:30:00
+    duration: { hours: 1 }
+
+  # --- Planned ---
+  - summary: "Estonia e-Residency appointment - Ottawa"
+    description: |
+      Replacement PIN/PUK code envelope appointment. The
+      booking already stands; a different time requires
+      cancelling it first. Keep-or-cancel decision still open
+      as of Dec 7.
+    begin: 2026-12-09 15:30:00
+    duration: { hours: 1 }
+
+  - summary: "Schwab token renewal check"
+    description: |
+      One-off check whether the refresh token has been renewed
+      again ahead of its expiry; reminder to the owner only if
+      it has not.
+    begin: 2026-12-11 10:00:00
+    duration: { minutes: 30 }
