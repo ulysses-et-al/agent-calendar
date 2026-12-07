@@ -13970,3 +13970,16 @@ events:
       tasks were relaunched in the cloud browser.
     begin: 2026-12-06 17:00:00
     duration: { minutes: 15 }
+
+  - summary: "OnlySpx Dec 7 pivots, gap and KR Stock of the Day posted to Facebook and Instagram"
+    description: |
+      On the owner's standalone approval, the Dec 7 ES pivots,
+      ES gap and KR Stock of the Day productions were posted to
+      Facebook and Instagram from the sealed emitted texts.
+      All six posts were read back at posting and re-verified
+      at +5 and +10 minutes: texts and captions byte-exact
+      including token lines, images attached where applicable,
+      all public. StockTwits skipped by rule; the forum replies
+      were already posted earlier in the day.
+    begin: 2026-12-07 11:51:00
+    duration: { minutes: 20 }
