@@ -13996,3 +13996,16 @@ events:
       YouTube legs were handled separately.
     begin: 2026-12-07 12:06:00
     duration: { minutes: 20 }
+
+  - summary: "OnlySpx Dec 7 LUV and APO Featured revisits posted to all four channels"
+    description: |
+      On the owner's standalone approval, the Dec 7 Featured
+      revisit drafts - LUV week 2 and APO week 1 - were posted
+      to Facebook, Instagram, X and YouTube with their updated
+      chart images and the approved texts. All eight posts were
+      read back at posting: captions byte-exact including token
+      lines, images attached, all public. The X posts are live
+      under the account signed in on the posting browser.
+      StockTwits untouched (restricted).
+    begin: 2026-12-07 15:59:00
+    duration: { minutes: 25 }
