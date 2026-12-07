@@ -13983,3 +13983,16 @@ events:
       were already posted earlier in the day.
     begin: 2026-12-07 11:51:00
     duration: { minutes: 20 }
+
+  - summary: "OnlySpx Dec 7 ORCL and DHR Featured posts to Facebook and Instagram"
+    description: |
+      On the owner's standalone approval, the Dec 7 Featured
+      category-expansion posts - ORCL (break down) and DHR
+      (consolidating) - were posted to Facebook and Instagram
+      with their chart images and the approved texts. All four
+      posts were read back at posting and re-verified at +5
+      and +10 minutes: texts and captions byte-exact including
+      token lines, images attached, all public. The X and
+      YouTube legs were handled separately.
+    begin: 2026-12-07 12:06:00
+    duration: { minutes: 20 }
