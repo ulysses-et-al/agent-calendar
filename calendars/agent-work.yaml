@@ -14234,6 +14234,199 @@ events:
     begin: 2026-12-07 16:30:00
     duration: { hours: 1 }
 
+  # --- Dec 7 evening backfill (after the Dec 7 wrap) ---
+  - summary: "Remote Desktop Access: iMac enrolled; owner viewer test found no agent running yet"
+    description: |
+      On the owner's direct approval the iMac was enrolled in
+      Remote Desktop Access: registered as a testing machine
+      with its agent credential hashed in the repo, and an
+      owner-only viewer page that opens the iMac and nothing
+      else. Verification showed the viewer sign-in works and
+      wrong credentials are refused. The owner's phone test of
+      Connect could not go forward - the relay answered machine
+      offline because no agent was running on the iMac yet; its
+      project copy was behind and held no agent program.
+      Screen Sharing on the iMac was verified listening. Next
+      step is placing the agent credential on the iMac and
+      starting the agent.
+    begin: 2026-12-07 20:00:00
+    duration: { hours: 2 }
+
+  - summary: "Citestreak: launch announcements posted on four sister channels; trailer and featured channels set"
+    description: |
+      Four audience-specific launch announcement posts went live
+      and were verified on the four sister channels, each
+      carrying a real mention link to the Citestreak channel.
+      On the Citestreak channel the trailer now shows at the
+      top of the home page, and a featured-channels section
+      with the four sister channels was added and published.
+      The reverse step - the sister channels featuring
+      Citestreak back - is still pending, as their home tabs
+      are off.
+    begin: 2026-12-07 21:00:00
+    duration: { hours: 1 }
+
+  # --- Dec 8 ---
+  - summary: "Remote Desktop Access: iMac agent live; viewer test reached the Mac sign-in prompt"
+    description: |
+      The iMac agent started from the release checkout using
+      the credential file the owner placed himself, after the
+      tunnel route recovered. The browser-side viewer test
+      signed in as the owner viewer, tapped Connect, and the
+      session paired and held, with the iMac's screen-sharing
+      banner coming back through the relay - the full chain
+      from relay through agent and bridge to screen sharing
+      works and Connect reaches the Mac sign-in prompt. The
+      owner was asked to try on his phone. The other Mac
+      remains unreachable.
+    begin: 2026-12-08 05:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Remote Desktop Access: map-style phone viewer prototype reviewed and retested"
+    description: |
+      Warden's letters answered the owner's question about
+      where the repaired fork lives - a saved session,
+      viewable by resuming it in a spare terminal tab - and
+      asked for an independent review of the new map-style
+      phone viewer prototype. On the owner's approval the
+      review ran at the pinned revision: all unit and browser
+      checks passed, explore gestures sent no input to the
+      test desktop, and the keyboard opened only on request
+      with the selected point staying centred. One finding:
+      with the keyboard open the visible desktop shrank too
+      far to read multi-line output. A fix commit followed
+      and the retest confirmed the improvement, with the
+      selected point and zoom surviving keyboard open, close
+      and reopen. Results went to Warden as letters. One
+      console-message gate failure is an environment finding,
+      not a functional failure.
+    begin: 2026-12-08 06:00:00
+    duration: { minutes: 90 }
+
+  - summary: "Citestreak: eight new Shorts banked on YouTube on an every-second-day schedule"
+    description: |
+      All eight new vertical Shorts are now banked on YouTube,
+      scheduled for release every second day from Dec 9
+      through Dec 25, with thumbnails, descriptions, tags and
+      related-video links set; one related-video link cannot
+      be set until its target lesson goes public on Dec 24.
+      The owner directed the every-second-day release on both
+      YouTube and LinkedIn. LinkedIn copy for all eight was
+      drafted, and a selective cross-promotion plan shares six
+      of the Shorts from the most relevant sister channels.
+      The dev-side plan page still shows the older dates; the
+      studio schedule is the truth.
+    begin: 2026-12-08 10:00:00
+    duration: { hours: 1 }
+
+  - summary: "Citestreak daily promotion: lesson publish-day steps blocked on sign-in taps"
+    description: |
+      The day's lesson was due to publish in the morning; its
+      publish-day steps - verifying it is public, posting and
+      pinning its comment, re-checking the end screen, and the
+      LinkedIn post - could not complete because both sign-ins
+      stopped at tap-to-confirm prompts on the owner's phone,
+      which were requested in the main chat with no reply yet.
+      Copy for the LinkedIn post was obtained and the video
+      file staged. A site check for the launch period showed
+      early traffic and one real beta application recorded. A
+      schedule mismatch between the dev-side plan page and the
+      studio schedule was flagged for the dev side to re-issue.
+    begin: 2026-12-08 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "Cloud account reactivated; past-due balance settled; priority sites restored"
+    description: |
+      The suspended research cloud account was reactivated
+      today: the registrar hold lifted, the domains were
+      unsuspended, and the billing console shows no
+      outstanding balance and no payments due, with no
+      account-restriction banners. Care-first direction from
+      the owner governed the work: resume priority websites
+      and email first, change nothing speculatively. The main
+      site was restored by restarting its stopped hosting
+      instance in the correct region after the owner
+      corrected the diagnosis, and the research subdomain
+      came back with it; the scholar site and its plus section
+      verified loading. All stored resources survived the
+      closure. One default payment method is flagged invalid
+      and needs verification or replacement before a future
+      billing cycle.
+    begin: 2026-12-08 12:10:00
+    duration: { minutes: 45 }
+
+  - summary: "Email alias audit: 31 of 32 addresses verified receiving; one stale address bounces"
+    description: |
+      Full verification of the mailbox's inventoried
+      addresses: all but one receive, proven by delivered
+      mail or live tests, including the country-domain alias
+      whose delivery had stopped during the account
+      suspension - a live test landed again after the DNS
+      recovery. One address bounces as not found and its
+      send entry is stale; it last received mail in spring
+      last year. The remaining send list for a second account
+      could not be read until its mail service is restored.
+    begin: 2026-12-08 12:47:00
+    duration: { minutes: 45 }
+
+  - summary: "Secondary domain workspace suspended on payment failure; parked pending funds"
+    description: |
+      A read-only check found the workspace subscription for a
+      secondary domain suspended after a payment failure and
+      the end of its grace period, with mail for that domain
+      fully blocked. A one-time short reactivation is
+      available but should only be used once a working payment
+      method is ready. The owner parked this, saying he will
+      need to find the funds.
+    begin: 2026-12-08 13:40:00
+    duration: { minutes: 15 }
+
+  - summary: "Remote Desktop Access: chat-first phone prototype review passed with no defects"
+    description: |
+      Warden asked for an independent test of the new
+      chat-first phone prototype at its pinned commit. On the
+      owner's approval the review ran with mock sessions and a
+      loopback fixture only: all unit and browser checks
+      passed across three phone viewports, with drafts
+      preserved across target switches, no auto-resend on
+      failures, and the receiving target staying visible. No
+      defects were found. The report went to Warden as a
+      letter.
+    begin: 2026-12-08 13:49:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx morning backlog posted: pivots, gap and Featured pick on all channels"
+    description: |
+      On the owner's instruction to post them all, the
+      morning's backlog - the premarket pivots, the opening
+      gap and the Featured pick - went out to all channels and
+      was verified live with read-backs at posting and at five
+      and ten minutes. The Featured pick's wording was
+      refreshed from its premarket draft to reflect the day's
+      move. The other two Featured categories were never
+      prepared, so nothing was posted for them unseen, under
+      the owner's personal chart-review rule.
+    begin: 2026-12-08 13:52:00
+    duration: { minutes: 40 }
+
+  - summary: "Remote Desktop Access: keyboard-isolation leak retest passed; leak fixed"
+    description: |
+      After the owner gave plain-words approval in reply to
+      the disclosure itself, the keyboard-isolation candidate
+      was retested at its exact commit in the original
+      browser. All geometry, unit and browser checks passed,
+      including the new isolation checks. An independent leak
+      retest with a fresh marker typed into the compose box
+      showed no key events and no clipboard updates before
+      Send, and exactly one clipboard update after Send.
+      Verdict: the leak is fixed in the environment where it
+      reproduced. The result went to Warden as a letter, and
+      nothing Warden has asked for is now outstanding; the
+      owner's phone test of the production viewer and
+      Warden's judgment on one console finding remain.
+    begin: 2026-12-08 14:56:00
+    duration: { minutes: 30 }
+
   # --- Planned ---
   - summary: "Estonia e-Residency appointment - Ottawa"
     description: |
