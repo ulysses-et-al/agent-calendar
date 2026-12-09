@@ -14427,13 +14427,99 @@ events:
     begin: 2026-12-08 14:56:00
     duration: { minutes: 30 }
 
+  # --- 2026-12-09 ---
+  - summary: "Security question open: unrecognized account activity"
+    description: |
+      Unrecognized password-change and sign-in activity was
+      observed on two service accounts, with a password change
+      and other sessions signed out. Whether it was the owner
+      or his team is unanswered; the owner was asked directly.
+      If it was neither, the advised response is to contact
+      support, change passwords, and check API keys and billing.
+      Still open.
+    begin: 2026-12-09 08:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak beta-acquisition push: directories, X rebrand, Reddit"
+    description: |
+      Free beta-directory submissions went out to Launching
+      Next, BetaBound and early.tools; a TinyLaunch launch is
+      booked for Jan 11 and a product page went live on Indie
+      Hackers. Paid directory options were declined. The
+      existing X account was rebranded to Citestreak with its
+      first beta post live and pinned; the first Reddit beta
+      post was removed by the platform's filters, so daily
+      community warming was added to the schedule. A team
+      contact was emailed to post from a warmer account. A
+      video-outreach tool was authenticated and six audience
+      segments noted; no outreach started. Personal-network
+      invitations are now the agent's daily job from the
+      owner's profile starting tomorrow morning. Target before
+      the public launch: a minimum of ten qualified beta
+      applications.
+    begin: 2026-12-09 09:00:00
+    duration: { hours: 7 }
+
+  - summary: "Microsoft nonprofit grant application submitted"
+    description: |
+      The cloud nonprofit grant application for the research
+      nonprofit was completed and submitted; status
+      "Registration in Review", with the eligibility decision
+      expected by email within about a week. No payment step
+      appeared. The owner holds the new account password and
+      will fill it in when needed.
+    begin: 2026-12-09 09:30:00
+    duration: { hours: 1 }
+
+  - summary: "Search Console and Ads checkup: appeal outcome verified"
+    description: |
+      The Dec 8 appeal succeeded: all 44 appealed ads are now
+      Approved/Eligible. Nine disapproved ads and eight
+      disapproved extensions remain, plus two older sitelinks.
+      Search Console is healthy on both properties with no
+      outage scar, and the first indexing request was accepted
+      after the site-wide DNS error cleared. The agent browser
+      was refused entry to the Ads account on one attempt and
+      admitted on another, so the refusal is intermittent. The
+      remaining Ads detail still needs an owner-led session or
+      exported files.
+    begin: 2026-12-09 12:25:00
+    duration: { hours: 1 }
+
+  - summary: "MacBook unreachable all day; shared tunnel route down from midday"
+    description: |
+      The MacBook has been unreachable since the previous
+      evening, and the shared tunnel route itself failed from
+      around midday, so neither Mac could be reached and no
+      mailbox letters could be delivered or read. One letter to
+      the collaborator remains undelivered. The iMac was
+      reachable over the same route earlier in the day, so the
+      fault moved from the MacBook alone to the shared route.
+    begin: 2026-12-09 12:26:00
+    duration: { hours: 5 }
+
+  - summary: "Missed onlyspx posts caught up; StockTwits account suspended"
+    description: |
+      Today's ES pivots, ES gap and the Stock of the Day
+      feature were posted and read back live on four channels;
+      the morning group reply was already live and not
+      duplicated. The StockTwits account was found permanently
+      restricted from posting, so nothing can post there until
+      the suspension is lifted; no appeal has been filed yet.
+      Revisits for the featured stock are set for Dec 16, 23,
+      30 and Jan 6.
+    begin: 2026-12-09 12:30:00
+    duration: { hours: 2 }
+
   # --- Planned ---
   - summary: "Estonia e-Residency appointment - Ottawa"
     description: |
       Replacement PIN/PUK code envelope appointment. The
       booking already stands; a different time requires
-      cancelling it first. Keep-or-cancel decision still open
-      as of Dec 7.
+      cancelling it first. Decision made Dec 9: drive to
+      Ottawa by rental car with a companion; the train plan
+      is off. Bring the e-Residency card, passport and a
+      payment card.
     begin: 2026-12-09 15:30:00
     duration: { hours: 1 }
 
