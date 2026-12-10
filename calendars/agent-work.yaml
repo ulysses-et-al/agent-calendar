@@ -14511,6 +14511,158 @@ events:
     begin: 2026-12-09 12:30:00
     duration: { hours: 2 }
 
+  # --- 2026-12-10 ---
+  - summary: "GA4 partial Ads check: ads served through outage; giving campaign never served"
+    description: |
+      A read-only analytics check (the Ads account itself
+      still refuses agent-browser entry) found ads kept
+      serving through the late-November outage while key
+      events more than halved as landing pages failed. The
+      year-end giving campaign shows no serving at all in
+      any window checked and missed Giving Tuesday; its
+      cause cannot be proven from analytics alone and a
+      decision is needed before it ends Dec 31. The
+      restoration days become readable Dec 11 and will be
+      checked then. Nothing was changed.
+    begin: 2026-12-09 19:31:00
+    duration: { minutes: 20 }
+
+  - summary: "MacBook unreachable all day, back in the evening"
+    description: |
+      The MacBook was unreachable in every hourly mailbox
+      check from just after midnight through the afternoon,
+      so no collaborator letters could be read or delivered
+      and both watermarks stayed unchanged. The shared
+      tunnel route flapped at times, but at most checks the
+      iMac answered over the same route, making the fault
+      MacBook-specific. It came back online in the evening,
+      restoring the normal evening routes. A market-data
+      token expiring Dec 12 was flagged during the outage,
+      with a fallback prepared; its renewal check already
+      stands for Dec 11.
+    begin: 2026-12-10 00:24:00
+    duration: { hours: 17 }
+
+  - summary: "Public-health monitoring map: Maps setup completed"
+    description: |
+      At the owner's direction the mapping setup for the new
+      public-health monitoring project was done directly:
+      a restricted API key (Maps JavaScript only, limited
+      referrers), a vector Map ID, a daily map-load cap and
+      budget alerts were created, and the key and Map ID
+      were placed in the project repo's secret and variable
+      store and verified by name, never pasted into chat.
+      One flag: the nonprofit mapping credit on record
+      could not be live-confirmed in the billing console.
+    begin: 2026-12-10 03:50:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx full set posted: pivots, gap, three Featured categories, IQV revisit"
+    description: |
+      The complete day's set went out and was verified live:
+      premarket pivots and the opening gap, all three
+      Featured categories (TDG breakout, MSFT breakdown,
+      INCY consolidating) and the IQV week-1 revisit, on
+      X, Facebook, Instagram and YouTube, with the group
+      replies verified at posting and at five and ten
+      minutes. StockTwits remains out while its account is
+      suspended. One Facebook leg failed with a server
+      error of unknown outcome; a duplicate check confirmed
+      it never landed before the owner-approved retry
+      posted cleanly. Revisits for all four featured names
+      are set for Dec 17, 24 and 31 and Jan 7.
+    begin: 2026-12-10 06:00:00
+    duration: { hours: 11 }
+
+  - summary: "Public-health map live with monochrome style; mobile defects diagnosed"
+    description: |
+      The monitoring site is live with 14 outbreak records
+      and a May-to-December time lapse, kept out of search
+      engines. The minimalist monochrome map style was
+      created, published and attached to the Map ID, and
+      the repo was enabled to let its daily ingest workflow
+      open human-review pull requests once its extraction
+      key is supplied; that key choice is still the owner's.
+      A phone-size review found the records panel can trap
+      the user with its toggle off-screen, plus small touch
+      targets and overlapping cards; no fix was made yet,
+      pending the owner's choice of who fixes it.
+    begin: 2026-12-10 06:10:00
+    duration: { minutes: 30 }
+
+  - summary: "Morning Google runs blocked at sign-in confirmation"
+    description: |
+      Both 06:30 runs - the morning investigation and the
+      Search Console indexing requests - stopped at the
+      phone tap-to-confirm step, per the owner's standing
+      rule that no other verification route is ever used.
+      The mail sweep completed with nothing new; the
+      in-product sweep, the Ads deep dive and the indexing
+      requests did not run, so the open items from Dec 9
+      stand unre-verified.
+    begin: 2026-12-10 06:30:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak: Ad Grants boundary advised; zero-budget sprint built"
+    description: |
+      Research advised against using the nonprofit ad grant
+      to publicize Citestreak through a subdomain, blog or
+      powered-by section: the grant tests mission purpose,
+      not URL placement, and a violation risks the whole
+      grant account. With no money available for ads, a
+      14-day zero-budget sprint was built instead, running
+      Dec 11-24: 200 target accounts, 20 quality touches a
+      day, three public teardowns, partner outreach in week
+      two and Product Hunt prep, with reply, call and beta
+      targets and a change-the-hook rule if replies run
+      under five percent.
+    begin: 2026-12-10 07:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Job sweep: one archetype match found"
+    description: |
+      The daily sweep found one strong match in the
+      AI adoption and enablement archetype at a large
+      institution, closing at the end of January, and no
+      strong matches in the other tracks. Nothing was
+      applied to and no one was contacted.
+    begin: 2026-12-10 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak: LinkedIn daily live, film public, Reddit warming day 1"
+    description: |
+      The first personal LinkedIn daily run published a
+      post and a showcase share and left substantive feed
+      comments with no pitch. The day's film is public on
+      YouTube and its LinkedIn cross-post is live, but the
+      pinned-comment and end-screen steps blocked at the
+      phone sign-in confirmation, and X remains unreachable
+      from scheduled runs. Reddit warming day 1 joined
+      eleven communities and landed one genuine link-free
+      comment that survived; a second attempt rate-limited
+      and the run stopped per its rules. A pacing change
+      and an X/Reddit routing fix were proposed and await
+      the owner's word.
+    begin: 2026-12-10 09:09:00
+    duration: { hours: 3 }
+
+  - summary: "Remote Desktop Access: preview milestone approved; synthetic proof passed"
+    description: |
+      The owner confirmed he had spoken directly to Warden
+      and approved the first chat-preview milestone, and
+      directed both follow-ups. The authenticated preview
+      candidate passed its local synthetic proof in full,
+      but there is still no hosted link: a read-only check
+      found the hosting project holds only its production
+      environment and relay service, with no preview
+      environment or service yet, and nothing was created
+      or modified. A letter to Warden reported this and
+      asked for the planned preview names and deployment
+      spec so creation can come to the owner as one named
+      action.
+    begin: 2026-12-10 16:00:00
+    duration: { hours: 1 }
+
   # --- Planned ---
   - summary: "Estonia e-Residency appointment - Ottawa"
     description: |
@@ -14529,4 +14681,38 @@ events:
       again ahead of its expiry; reminder to the owner only if
       it has not.
     begin: 2026-12-11 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak zero-budget sprint begins (runs to Dec 24)"
+    description: |
+      First day of the 14-day zero-budget sprint built
+      Dec 10: target-account touches, public teardowns,
+      directory follow-ups and Product Hunt prep, pausing
+      for the holidays after Dec 24.
+    begin: 2026-12-11 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "GA4 restoration-days read: did the giving campaign start serving?"
+    description: |
+      Read the settled Dec 8-9 analytics to see whether
+      the year-end giving campaign began serving after the
+      restoration and the successful ads appeal.
+    begin: 2026-12-11 11:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit warming checkpoint report"
+    description: |
+      Day-4 checkpoint for the Reddit warming trial: karma
+      before and after, comments posted versus surviving,
+      and a week-two recommendation including when a first
+      name-only mention is safe.
+    begin: 2026-12-13 11:08:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured week-1 revisits: TDG, MSFT, INCY, IQV"
+    description: |
+      Week-1 revisit prep for the four names featured
+      Dec 10 and Dec 3; drafts return for the owner's
+      standalone approval before posting.
+    begin: 2026-12-17 15:30:00
     duration: { minutes: 30 }
