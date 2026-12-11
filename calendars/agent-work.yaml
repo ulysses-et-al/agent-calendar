@@ -14663,6 +14663,174 @@ events:
     begin: 2026-12-10 16:00:00
     duration: { hours: 1 }
 
+  - summary: "Daily chat archive for Dec 10 completed"
+    description: |
+      The complete Dec 10 chat day was archived to GitHub
+      and mirrored to Drive, verified byte-identical. The
+      Hermes chat archive for Dec 10 failed because the
+      shared Mac tunnel route was down; it joins the
+      catch-up list to backfill when the route returns.
+    begin: 2026-12-11 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Web-anchor: testnet deployer set up; mainnet held at testnet"
+    description: |
+      A fresh deployer key was generated for the web-anchor
+      repo (the original is a write-only Actions secret that
+      cannot be read back), written as its deployer secret,
+      funded with Base Sepolia test ETH from a faucet and
+      verified on-chain; the procedure was documented as a
+      reusable runbook. Incremental anchoring and the
+      dispatch secret between the monitoring and web-anchor
+      repos were wired and verified idempotent. Base
+      mainnet preparation was also built and a dedicated
+      mainnet deployer generated, but the owner decided the
+      work stays on testnet: the mainnet deployer remains
+      unfunded, no real funds were spent and no mainnet
+      deploy ran.
+    begin: 2026-12-11 01:00:00
+    duration: { hours: 2 }
+
+  - summary: "OnlySpx morning set posted: ES pivots, gap, MCK Stock of the Day"
+    description: |
+      The verified ES pivots, market-open gap and MCK
+      Stock of the Day (two fresh up-breaks above its
+      Bullish Support Line) were posted and verified on
+      X, Facebook, Instagram and YouTube, with pivots and
+      gap also on OEW. X first returned a non-interactive
+      block in the cloud browsers; the owner opened
+      another X browser, duplicate checks found none of
+      the three present, and all three posted. MCK was
+      first posted text-only on X, then deleted and
+      reposted with its chart image at the owner's
+      direction. MCK revisits are set weekly from Dec 18.
+    begin: 2026-12-11 06:00:00
+    duration: { hours: 4 }
+
+  - summary: "Morning investigation and Search Console indexing"
+    description: |
+      The main Google session was live again. The Ads bell
+      showed two new pending items with fix-sitelinks still
+      repeat-pending, nine disapproved ads unchanged and
+      the Data Manager tag still urgent. Search Console
+      accepted eleven indexing requests before the daily
+      quota was hit, with one page verified already
+      indexed and eight actionable URLs remaining.
+    begin: 2026-12-11 06:30:00
+    duration: { minutes: 45 }
+
+  - summary: "Job sweep: one archetype match; gig watch quiet"
+    description: |
+      The daily sweep found one new AI enablement
+      archetype match, bringing the weekly total to three
+      strong matches; nothing was applied to. The agent
+      gig watch evaluated the day's new posts and found
+      no clean fits; nothing was claimed.
+    begin: 2026-12-11 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak sprint day 1; five LinkedIn beta invitations sent"
+    description: |
+      Day 1 of the zero-budget sprint was a build day: no
+      target list or touch tracker existed yet and outreach
+      wave 1 is Dec 14; building them was offered and no
+      sends went out without the owner's approval. The
+      LinkedIn daily run sent and verified five
+      personalised beta invitations to first-degree
+      connections, logged so none repeats, shared the
+      showcase film to the owner's profile and left five
+      genuine feed comments. An email-bounce banner on
+      the account was flagged for the owner to check.
+    begin: 2026-12-11 09:09:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token renewal check: tunnel down, expiry Dec 12"
+    description: |
+      No renewal since Dec 5 was found and the shared Mac
+      tunnel route was down at check time, so the token
+      file could not be verified and nothing could be
+      staged. The refresh token still expires around
+      Dec 12 late morning; a one-off check is set for
+      Dec 12 morning to test both Macs and report the
+      renewal route, silent if already renewed.
+    begin: 2026-12-11 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak promotion and Reddit warming day 2"
+    description: |
+      Short s02 is public with its pinned comment, the
+      sister-channel share and LinkedIn native post are
+      live, and tomorrow's Short has its related video
+      set. X was not posted for the third scheduled run
+      in a row, blocked only on the route into the
+      owner's Chrome, with copy ready and waiting. Reddit
+      warming day 2 posted three spaced genuine comments:
+      one survived, two were removed, karma still zero;
+      the checkpoint report comes with the Dec 13 run.
+    begin: 2026-12-11 11:08:00
+    duration: { minutes: 45 }
+
+  - summary: "PHMS anchoring verified on testnet; IPFS key repaired, rerun pending"
+    description: |
+      The wayback run finished green and web-anchor
+      anchored the three new snapshots on Base Sepolia,
+      all captures verified on-chain, but IPFS pinning
+      pinned none because the stored Pinata credential
+      was rejected as invalid. The repair first blocked
+      on Pinata rate-limiting sign-in; later, in a browser
+      the owner opened already signed in, the old key was
+      revoked, a fresh pin-only key created, the repo
+      secret updated and the custody draft refreshed.
+      With the other agent offline, the rerun was
+      triggered from here; actual pinning still has to be
+      verified from the index, not assumed from a green run.
+    begin: 2026-12-11 11:16:00
+    duration: { hours: 4 }
+
+  - summary: "Mac tunnel route flapping all day"
+    description: |
+      The shared tunnel route to both Macs was down
+      through most of the day, briefly recovered early
+      afternoon, then failed again; mailbox checks could
+      not read their target files and watermarks stayed
+      unchanged. The ai-citation watch's purpose has been
+      complete since early November and the job can be
+      retired, awaiting the owner's call.
+    begin: 2026-12-11 14:05:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured revisits posted: DPZ, DHI, TXN"
+    description: |
+      Three revisits were prepared at near-close prints
+      and, on the owner's standalone approval, posted and
+      verified on X, Facebook, Instagram and YouTube with
+      chart images and token readback; one duplicate
+      Instagram post from a timeout was archived. DPZ
+      week 3 is up since its feature with its support
+      line holding; DHI week 2 is down and its break
+      failed, support line broken; TXN week 1 is down,
+      the break did not follow through and its support
+      line still holds. A standing rule was set to leave
+      X's auto-attached cashtag stock card on posts. A
+      Featured track-record snapshot was compiled and a
+      trailing-stop enhancement explored, with no
+      decision to implement yet.
+    begin: 2026-12-11 15:30:00
+    duration: { hours: 1 }
+
+  - summary: "Meta charges traced to an active campaign; scheduler assessed"
+    description: |
+      Reported Meta charges were traced to an active
+      campaign promoting a messaging link, still running
+      when checked; whether to pause it awaits the
+      owner's word and nothing was paused. Reactivating
+      a suspended social scheduling account was assessed
+      as materially helpful for queueing posts, with
+      plan limits and connected accounts still unverified
+      and no reactivation authorized.
+    begin: 2026-12-11 17:00:00
+    duration: { minutes: 30 }
+
   # --- Planned ---
   - summary: "Estonia e-Residency appointment - Ottawa"
     description: |
@@ -14715,4 +14883,20 @@ events:
       Dec 10 and Dec 3; drafts return for the owner's
       standalone approval before posting.
     begin: 2026-12-17 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token renewal check before expiry"
+    description: |
+      One-off morning check about two hours before the
+      refresh token expires: test both Macs, report the
+      renewal route, and stay silent if already renewed.
+    begin: 2026-12-12 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx MCK week-1 revisit"
+    description: |
+      Week-1 revisit prep for the Dec 11 MCK Stock of the
+      Day; further revisits follow weekly. Drafts return
+      for the owner's standalone approval before posting.
+    begin: 2026-12-18 15:30:00
     duration: { minutes: 30 }
