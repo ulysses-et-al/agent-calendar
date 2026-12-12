@@ -14831,6 +14831,156 @@ events:
     begin: 2026-12-11 17:00:00
     duration: { minutes: 30 }
 
+  - summary: "Canada T2 returns for 2023-2025 filed; cover letter pending owner submission"
+    description: |
+      Late Dec 11, after that day's evening wrap: the
+      three Canada T2 returns were filed through CRA
+      Corporation Internet Filing and the confirmation
+      numbers saved. The December cover letter was
+      finalized with those confirmations and copied to
+      the collaborator and to Drive; submitting it
+      through CRA Submit Documents remains the owner's
+      step. The next tax project is the US S corp
+      filing, with strict US/Canada identity separation
+      and the S-election acceptance still to verify.
+    begin: 2026-12-11 23:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Daily chat archive for Dec 11 completed; Hermes archive failed"
+    description: |
+      The complete Dec 11 chat day was archived to
+      GitHub and mirrored to Drive, census reconciled
+      exactly via the events-payload fallback. The
+      Hermes chat archive failed because the iMac was
+      unreachable while the MacBook worked over the
+      same route, so Dec 11 joins the archive catch-up
+      list.
+    begin: 2026-12-12 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlyT2 parity build: replay exact, false positives and negatives to zero"
+    description: |
+      The agentic T2 project ran all day with the local
+      coding agent executing and Dynamos holding the
+      parity plan as Wallfacer. Replay of the three
+      real submitted returns is field/value and
+      byte-identical, independent recalculation matches
+      the GIFI totals, and the confusion matrix reached
+      zero false positives and zero false negatives
+      across 2023-2025. It is still source-fed: fields
+      copied as inputs are being converted to
+      independently derived ones, provincial coverage
+      beyond Ontario (including Quebec and Alberta) is
+      being added, and certification still awaits the
+      CRA developer package. No cracking or patching
+      of the licensed software: clean-room parity only.
+    begin: 2026-12-12 02:00:00
+    duration: { hours: 8 }
+
+  - summary: "Morning investigation and Search Console blocked on Tap Yes"
+    description: |
+      The main Google session was signed out overnight;
+      the password was accepted but the Tap Yes prompt
+      was not answered, so the in-product sweep and
+      the Anticipation research did not run and the
+      Dec 11 classifications stand unre-verified.
+      Search Console indexing was likewise blocked on
+      Tap Yes: no requests made, quota not tested,
+      eight actionable URLs remain from Dec 11.
+    begin: 2026-12-12 06:30:00
+    duration: { minutes: 45 }
+
+  - summary: "Job sweep: one match; gig watch: no clean fits"
+    description: |
+      The daily sweep found one new clinical research
+      coordinator match and no matches in the other
+      tracks; nothing was applied to. The agent gig
+      watch scanned the day's new posts and found no
+      clean fits; nothing was claimed.
+    begin: 2026-12-12 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token check: tunnel down, token lapsed late morning"
+    description: |
+      No renewal since Dec 5 was found and both Macs
+      were unreachable over the shared tunnel route,
+      so the refresh token lapsed late morning as
+      expected; nightly top-ups and the TOS witness
+      pause until renewal, with no archive data lost.
+      By early evening the owner reported the MacBook
+      connected again, with OnlyT2 the priority.
+    begin: 2026-12-12 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn: beta invitee applied; everyday engagement"
+    description: |
+      One of the five Dec 11 beta invitees replied
+      that they had filled out the beta form and are
+      happy to give feedback; a thank-you was sent and
+      approval remains the owner's call. The showcase
+      post was shared to the owner's profile and five
+      genuine feed comments left, with no brand
+      mention. Next invitations are Dec 14.
+    begin: 2026-12-12 09:09:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak promotion and Reddit warming day 3"
+    description: |
+      The film 05 Short is public with its pinned
+      comment, tomorrow's Short is scheduled with its
+      related video set, and the LinkedIn Showcase
+      native post is live. X was not posted again,
+      blocked on the owner's Chrome route, with four
+      posts' copy now outstanding. Reddit warming
+      day 3 posted two genuine comments, both live,
+      karma still zero; the checkpoint report is due
+      Dec 13.
+    begin: 2026-12-12 11:08:00
+    duration: { minutes: 45 }
+
+  - summary: "Pinata correction: IPFS pinning still failing, anchoring unaffected"
+    description: |
+      The Dec 11 'fixed and verified' report was
+      corrected: it rested on the secret being listed,
+      not on a pin landing. Verified today, both a
+      rerun and the scheduled run were rejected with
+      an invalid token and no snapshots pinned; the
+      testnet and timestamp anchoring are unaffected
+      and snapshots will backfill once a valid key
+      lands in a joint sitting.
+    begin: 2026-12-12 14:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlyT2 named, deployed, wizard UI live and browser-tested"
+    description: |
+      The project was named OnlyT2, pushed to a private
+      repo with sensitive material excluded, and
+      deployed on Railway with GitHub Actions deploys.
+      An accountant reasoning layer was added, then the
+      confusing JSON-paste page was replaced with a
+      six-step agent- and human-friendly wizard; 106
+      synthetic tests pass and end-to-end browser tests
+      in both browsers generated the outputs with no
+      CRA submission. Real-filing amounts through the
+      wizard remain untested, live AI reconciliation is
+      unverified, and a fix round for issues found in
+      testing plus the MCP server is running.
+    begin: 2026-12-12 15:00:00
+    duration: { hours: 2 }
+
+  - summary: "Mac tunnel route down most of the day, recovered by evening"
+    description: |
+      The shared tunnel route to both Macs flapped all
+      day: brief morning recoveries, then repeated
+      failures through the afternoon with mailbox
+      watermarks unchanged, until the early-evening
+      check succeeded again. The ai-citation watch's
+      purpose has been complete since early November
+      and the job can be retired, awaiting the owner's
+      call.
+    begin: 2026-12-12 17:05:00
+    duration: { minutes: 30 }
+
   # --- Planned ---
   - summary: "Estonia e-Residency appointment - Ottawa"
     description: |
@@ -14900,3 +15050,14 @@ events:
       for the owner's standalone approval before posting.
     begin: 2026-12-18 15:30:00
     duration: { minutes: 30 }
+  - summary: "CORE-109 review-4 window closes; decline decision pending"
+    description: |
+      The review window closes tonight with no wager
+      or decline on record. A decline draft is ready
+      on conflict grounds; whether to send it for an
+      explicit record or let it lapse silently is the
+      owner's decision, and the exact draft must be
+      shown before any send.
+    begin: 2026-12-12 21:05:00
+    duration: { minutes: 30 }
+
