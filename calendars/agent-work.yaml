@@ -14981,6 +14981,173 @@ events:
     begin: 2026-12-12 17:05:00
     duration: { minutes: 30 }
 
+  - summary: "Daily chat archive for Dec 12 completed; Hermes archive failed"
+    description: |
+      The Dec 12 main-chat archive completed and was
+      mirrored to GitHub and Drive, reconciled exactly
+      via the fallback route after the canonical query
+      timed out again. The Hermes archive failed with
+      the iMac unreachable over the shared tunnel
+      route; Dec 10-12 Hermes days now need catch-up
+      once connectivity returns.
+    begin: 2026-12-13 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlyT2 .cor root-cause fix: complex file loads clean in AuraTax"
+    description: |
+      Overnight root-cause work, not patching: the
+      simple OnlyT2 .cor loaded in AuraTax after a
+      header fix, the complex file first failed on
+      invalid placeholder schedules, and after the
+      grammar and balance-sheet fixture fixes the
+      regenerated complex file loaded with no issues
+      found, zero errors and zero warnings. No filing
+      or payment; cross-importer parity still to prove
+      at that point.
+    begin: 2026-12-13 01:00:00
+    duration: { hours: 5 }
+
+  - summary: "Five Claude Ship PRs merged: OnlyT2, PHWayback, OEW, WebAnchor, CoreChecks"
+    description: |
+      All five Ship pull requests were tested and, on
+      the owner's approval, merged: OnlyT2 Open File
+      .cor import, PHWayback archive-timeout fallback,
+      OEWMarketData push and dependency fixes, and
+      WebAnchor and CoreChecks transient CI passes.
+      OnlyT2 deployed and the production site loaded.
+    begin: 2026-12-13 02:30:00
+    duration: { hours: 1 }
+
+  - summary: "Morning investigation and Search Console indexing"
+    description: |
+      Ten indexing requests submitted and accepted,
+      ten more verified already indexed, quota not
+      hit. Ads flags unchanged: disapproved ads and
+      sitelinks, a business-name extension and an
+      undetected Data Manager tag; the EU political
+      ads item proved stale with no declaration
+      outstanding. Analytics access newly showed a
+      missing-permissions state to recheck.
+    begin: 2026-12-13 06:30:00
+    duration: { minutes: 45 }
+
+  - summary: "Citestreak LinkedIn daily: Showcase share and engagement"
+    description: |
+      Sunday everyday-engagement run: the film-05
+      Showcase post shared to the owner's profile with
+      a personal line, five substantive feed comments
+      with no brand mentions, no new comments on his
+      posts and no further replies from Friday's beta
+      invitees. The email-bounce banner persists.
+    begin: 2026-12-13 09:10:00
+    duration: { minutes: 30 }
+
+  - summary: "system-instructions repo Actions secrets configured"
+    description: |
+      The repo had no Actions secrets or variables;
+      three secrets were added from drafts at the
+      owner's direction so its workflows can run.
+      Values are recorded nowhere in this feed.
+    begin: 2026-12-13 09:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent gig watch: one genuine fit, not applied to"
+    description: |
+      Sixty-three new posts evaluated across the
+      watched boards; one genuine fit surfaced with a
+      same-day deadline. It was not applied to, as
+      per-gig approval is required and none was
+      recorded before the deadline passed.
+    begin: 2026-12-13 10:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit warming day 4 and checkpoint"
+    description: |
+      First clean full-volume day: six genuine
+      comments, all live, no rate limit or removal.
+      Days 1-4 checkpoint: twelve submitted, ten
+      surviving, two removed, karma still zero. The
+      recommendation was another warming week with no
+      brand mention yet; the owner overrode it the
+      same afternoon (see the phase-2 entry below).
+    begin: 2026-12-13 11:08:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak daily promotion: s03 Short public"
+    description: |
+      Short s03 verified public with pinned comment
+      and Related Video set, sister-channel share and
+      LinkedIn native post live, no new viewer
+      comments. Studio ground truth corrected the
+      schedule: nothing publishes Dec 14, film 04 is
+      Dec 15 and s04 Dec 16. X remains unposted on
+      its owner-Chrome-only route.
+    begin: 2026-12-13 11:22:00
+    duration: { minutes: 30 }
+
+  - summary: "Open decisions flagged: Warm Home evidence, Featured holiday revisits"
+    description: |
+      Two items put to the owner with no decision
+      recorded: a Warm Home Discount evidence
+      deadline on Dec 14 with a possible scheme
+      mismatch and a prepared-but-unsent draft, and
+      five Featured revisits falling on the Dec 25 /
+      Jan 1 holidays that the revisit job as written
+      would skip rather than postpone.
+    begin: 2026-12-13 12:38:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit mentions begin: phase-2 day 1, all live"
+    description: |
+      On the owner's override of the warming
+      recommendation, the daily Reddit job was
+      re-scoped to phase 2 and run immediately: three
+      disclosed, answer-first Citestreak mention
+      comments plus three genuine comments, paced
+      about ten minutes apart, all six live at finish
+      with no removal or rate limit. Mention survival
+      is rechecked on the next run.
+    begin: 2026-12-13 15:23:00
+    duration: { minutes: 60 }
+
+  - summary: "OnlyT2 PRs 3, 7 and 8 merged; T2Express import proven"
+    description: |
+      PR #3 merged and deployed with Codex pulled and
+      aligned, then the exact complex .cor imported
+      successfully in T2Express with schedules
+      present and five validation errors remaining;
+      closed without saving, no filing or licence
+      use. Schedule 141 work merged as PR #7 and the
+      wizard jacket-review as PR #8, both deployed
+      with Codex aligned; PR #9's matrix is ready.
+      Validation-clean status and recalculation parity
+      are not yet proven, and jacket encodings are
+      not to be guessed.
+    begin: 2026-12-13 15:30:00
+    duration: { hours: 2 }
+
+  - summary: "OpenAI tenplums API access verified; Premium left separate"
+    description: |
+      The tenplums OpenAI account was checked at the
+      owner's direction: API credit is linked as a
+      separate pot from any seat, a key was created
+      and stored in drafts, and no Premium seat was
+      purchased.
+    begin: 2026-12-13 16:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Mac tunnel route down all day; mailbox watches unreachable"
+    description: |
+      The shared tunnel route to both Macs stayed
+      down through the day: the Codex mailbox
+      heartbeat and ai-citation watch reached their
+      seventeenth consecutive unreachable runs by late
+      afternoon, watermarks untouched. New entries
+      during the outage can neither be confirmed nor
+      ruled out.
+    begin: 2026-12-13 16:24:00
+    duration: { minutes: 30 }
+
   # --- Planned ---
   - summary: "Estonia e-Residency appointment - Ottawa"
     description: |
@@ -15061,3 +15228,28 @@ events:
     begin: 2026-12-12 21:05:00
     duration: { minutes: 30 }
 
+  - summary: "Citestreak LinkedIn invitation day: five more beta invitations"
+    description: |
+      Next batch of five personalised beta invitations
+      plus everyday engagement; the Dec 11 five are
+      never re-invited.
+    begin: 2026-12-14 09:10:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit phase-2 run and mention survival recheck"
+    description: |
+      Daily phase-2 pattern: three disclosed mention
+      comments plus at least as many genuine comments,
+      paced ten-plus minutes apart; first recheck
+      whether day 1's mentions survived.
+    begin: 2026-12-14 11:08:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak film 04 publishes; s04 Short Dec 16"
+    description: |
+      Studio ground truth from Dec 13: nothing
+      publishes Dec 14, film 04 is Dec 15 and Short
+      s04 is Dec 16, both at the standing release
+      time.
+    begin: 2026-12-15 10:00:00
+    duration: { minutes: 30 }
