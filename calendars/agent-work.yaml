@@ -15253,3 +15253,195 @@ events:
       time.
     begin: 2026-12-15 10:00:00
     duration: { minutes: 30 }
+
+  # --- Completed 2026-12-14 (evening wrap) ---
+  - summary: "Dec 13 chat archive complete; Hermes archive failed, Mac route down"
+    description: |
+      The Dec 13 main-chat archive completed and was
+      mirrored to Drive. The Hermes archive failed with
+      both Macs unreachable over the shared tunnel route;
+      catch-up joined the outstanding days.
+    begin: 2026-12-14 01:30:00
+    duration: { minutes: 30 }
+
+  - summary: "ES pivots and gap rolled to March ESH7; roll proven"
+    description: |
+      Owner chose rolling ES pivots and gap to the March
+      contract from today. The roll rule moved to Monday
+      of expiry week, gap comparisons became same-contract
+      only so the contract spread cannot print as a gap,
+      and dry runs passed their gates.
+    begin: 2026-12-14 06:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar morning investigation and Search Console indexing"
+    description: |
+      Read-only morning investigation completed; seven
+      indexing requests were accepted and verified, three
+      rejected on live test, quota not hit. Analytics
+      access still reports missing permissions for a
+      second day, blocking the rotation review read.
+    begin: 2026-12-14 06:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Monday Top 10 Rotation notifier restored; shortfall, no selections"
+    description: |
+      The rotation review run fired again after its
+      outage but selected no papers: every candidate was
+      rejected because its page was missing from the
+      stale topic index. Nothing was written to Ads; the
+      brief email awaited owner approval, delivery
+      unconfirmed.
+    begin: 2026-12-14 07:15:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ESH7 pivots and AVGO Stock of the Day posted everywhere"
+    description: |
+      Both items were posted and read-back verified on
+      X, Facebook, Instagram, YouTube and the trading
+      group; StockTwits excluded. AVGO entered the
+      weekly revisit pipeline. Standing rule recorded:
+      check records and past history for how a thing was
+      done before assuming a route.
+    begin: 2026-12-14 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MacBook reachable again; ai-citation watch purpose complete"
+    description: |
+      After thirty unreachable runs the MacBook answered
+      over the tunnel route again; the watched file was
+      unchanged and its rounds were already surfaced, so
+      that watch can be retired.
+    begin: 2026-12-14 09:05:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak LinkedIn: five more beta invitations sent"
+    description: |
+      Five personalised beta invitations sent and
+      verified, ten cumulative in the tracker; the
+      showcase post was shared to the profile with five
+      feed comments. No new replies; the earlier beta
+      application still awaits the owner's decision.
+    begin: 2026-12-14 09:10:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ESH7 market-open gap posted and verified"
+    description: |
+      The market-open gap ran on the March contract,
+      passed its verification gate, and was posted with
+      the Elliott Wave batch after owner approval.
+    begin: 2026-12-14 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Elliott Wave series launched: SPX and AVGO wave counts posted"
+    description: |
+      New series directed by the owner: wave-count
+      interpretation across daily, weekly and monthly
+      frames, one post per available count, extra zoom so
+      current action is uncluttered. Five SPX and AVGO
+      posts went live and were verified on X, YouTube,
+      Facebook and Instagram.
+    begin: 2026-12-14 10:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak Reddit phase-2 day 2: mentions survived, 3 plus 3 live"
+    description: |
+      Day 1's three disclosed mention comments survived
+      overnight. Today three more disclosed mentions plus
+      three genuine comments all went live at the paced
+      interval, with no rate limit, removal or warning.
+    begin: 2026-12-14 11:08:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak daily promotion: weekly report, nothing published today"
+    description: |
+      Weekly YouTube report delivered; no new comments
+      anywhere and nothing published today, with the
+      next film banked for Dec 15. Reddit mentions
+      survived overnight; X remains blocked on its
+      owner-browser route.
+    begin: 2026-12-14 12:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Elliott Wave 10am batch: 11 posts on YouTube and Facebook, Instagram capped"
+    description: |
+      Bitcoin, VIX, oil, gold and US 10Y wave counts
+      were recaptured at the approved extra zoom and
+      posted: all eleven verified on YouTube and
+      Facebook, seven on Instagram before its daily
+      publishing limit stopped the rest. X held for
+      owner approval of shortened texts within its
+      character limit.
+    begin: 2026-12-14 14:00:00
+    duration: { minutes: 60 }
+
+  - summary: "OnlySpx Featured revisits and Elliott Wave revisits prepped, awaiting approval"
+    description: |
+      Five Featured revisit drafts and ten Elliott Wave
+      revisit drafts with frames were presented to the
+      owner; nothing was posted pending approval.
+    begin: 2026-12-14 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Pivots and gaps overlay prototype built on the genuine ES chart"
+    description: |
+      On its own branch, a toggle now draws pivot lines
+      and a gap box on the real E-mini chart at true
+      levels with no basis adjustment, lines starting
+      when they apply, labels de-collided and axis labels
+      kept; verified headless across timeframes. No
+      merge.
+    begin: 2026-12-14 16:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Warm Home Discount deadline closed by the owner"
+    description: |
+      The owner confirmed he had already handled the
+      evidence-deadline item himself; no email was sent
+      by the agent.
+    begin: 2026-12-14 16:45:00
+    duration: { minutes: 15 }
+
+  - summary: "Open: Damodaran monitor past due unrecorded; Instagram and X Elliott Wave remainders"
+    description: |
+      The daily Damodaran channel monitor has no memory
+      entry or exit interview today and was already past
+      due at midday. Also open: four Instagram Elliott
+      Wave posts stopped by the daily limit, X Elliott
+      Wave posts awaiting shortened-text approval, and
+      the earlier analytics restoration-days read.
+    begin: 2026-12-14 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-14 evening wrap) ---
+  - summary: "OnlySpx AVGO week-1 revisit"
+    description: |
+      Week-1 revisit prep for the Dec 14 AVGO Stock of
+      the Day; drafts return for the owner's standalone
+      approval before posting.
+    begin: 2026-12-21 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx AVGO week-2 revisit"
+    description: |
+      Week-2 revisit prep for the Dec 14 AVGO Stock of
+      the Day; drafts return for the owner's standalone
+      approval before posting.
+    begin: 2026-12-28 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx AVGO week-3 revisit"
+    description: |
+      Week-3 revisit prep for the Dec 14 AVGO Stock of
+      the Day; drafts return for the owner's standalone
+      approval before posting.
+    begin: 2027-01-04 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx AVGO week-4 revisit"
+    description: |
+      Week-4 revisit prep for the Dec 14 AVGO Stock of
+      the Day; drafts return for the owner's standalone
+      approval before posting.
+    begin: 2027-01-11 15:30:00
+    duration: { minutes: 30 }
