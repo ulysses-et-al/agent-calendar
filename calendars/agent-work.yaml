@@ -15445,3 +15445,220 @@ events:
       approval before posting.
     begin: 2027-01-11 15:30:00
     duration: { minutes: 30 }
+
+  # --- Completed 2026-12-15 (evening wrap) ---
+  - summary: "Dec 14 chat archive complete; Hermes archive failed, Mac route down"
+    description: |
+      The Dec 14 main-chat archive completed and was
+      mirrored to Drive. The Hermes archive failed with
+      the shared Mac tunnel route down; catch-up now
+      covers Dec 10-14 plus four older days.
+    begin: 2026-12-15 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW group orientation read-only; channel routing confirmed"
+    description: |
+      Read-only check of the trading group and its most
+      used threads; a read-only brief was prepared for
+      another agent. Owner confirmed routing: Elliott
+      Wave and Featured posts to the four social
+      channels, ES pivots and gap to the group thread.
+    begin: 2026-12-15 02:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW mail archive complete: 19,226 messages, seven yearly repos"
+    description: |
+      Annual folders were created and messages moved
+      with none deleted; the download finished at
+      19,226 unique messages in 1,555 threads with
+      attachments preserved. The archive was then split
+      into seven private yearly repos indexed by date,
+      thread and poster, counts verified.
+    begin: 2026-12-15 05:00:00
+    duration: { minutes: 60 }
+
+  - summary: "OnlySpx ESH7 pivots posted; Instagram daily limit blocked"
+    description: |
+      Dec 15 pivots passed their verification gate and
+      were posted to the trading group, Facebook, X and
+      YouTube after owner approval, read-back verified.
+      Instagram blocked on its daily publishing limit
+      and was not retried.
+    begin: 2026-12-15 06:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar investigation and Search Console indexing"
+    description: |
+      Morning investigation completed; analytics access
+      still reports missing permissions for a third day,
+      blocking the deep dive. Four indexing requests
+      were accepted, none rejected, quota not hit.
+    begin: 2026-12-15 06:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Job sweep and gig watch quiet: no strong matches, no genuine fit"
+    description: |
+      The daily job sweep found no net-new strong
+      matches and the agent gig watch found no genuine
+      fit; both ran and recorded exit interviews.
+    begin: 2026-12-15 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn personal post published; no new replies"
+    description: |
+      A genuine-question personal post was published
+      and verified, with five genuine feed comments.
+      No new replies from the ten beta invitees; the
+      earlier beta application still awaits the owner's
+      decision.
+    begin: 2026-12-15 09:10:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ESH7 market-open gap posted on all four channels"
+    description: |
+      The market-open gap passed its verification gate
+      and, after owner approval, was posted and verified
+      on Facebook, Instagram, X and YouTube.
+    begin: 2026-12-15 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak film 04 public; LinkedIn Showcase post live"
+    description: |
+      Film 04 went public with its pinned comment and
+      end screen verified; the LinkedIn Showcase post
+      went live and the next Short was verified
+      scheduled for Dec 16. No new comments anywhere.
+    begin: 2026-12-15 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx CASY Stock of the Day posted on all four channels"
+    description: |
+      The CASY pick was prepared, shown, and after the
+      owner's approval posted and verified on Facebook,
+      Instagram, X and YouTube.
+    begin: 2026-12-15 10:34:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit phase-2 day 3: 3 mentions plus 3 genuine live"
+    description: |
+      Day 2's mentions survived overnight for a second
+      straight day. Today three disclosed mentions plus
+      three genuine comments all went live at the paced
+      interval, no removal or warning; engagement still
+      flat.
+    begin: 2026-12-15 11:09:00
+    duration: { minutes: 60 }
+
+  - summary: "Dec 14 remainders posted: Facebook, X, YouTube complete; Instagram capped"
+    description: |
+      After owner approval the Dec 14 Featured and
+      Elliott Wave remainders went live duplicate-
+      checked: fourteen of fourteen on Facebook, X and
+      YouTube. Instagram stopped at six of eighteen on
+      its daily limit; twelve remain, to resume Dec 16
+      after that day's daily posts.
+    begin: 2026-12-15 12:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Elliott Wave posting standard locked; SPX three counts posted"
+    description: |
+      The posting standard was documented and locked:
+      merge latest first, projections on with compact
+      space, square frames, script-counted text, final
+      layout shown before posting. The SPX three-count
+      set was then posted and verified on all four
+      channels, one post per count.
+    begin: 2026-12-15 14:00:00
+    duration: { minutes: 60 }
+
+  - summary: "VIX and Bitcoin Elliott Wave posted; hashtag rule approved"
+    description: |
+      Four VIX and Bitcoin wave-count carousels were
+      posted and verified on all four channels. The
+      owner approved a hashtag rule for every post type
+      and hashtag replies were added to all seven of
+      today's Elliott Wave posts on X.
+    begin: 2026-12-15 15:00:00
+    duration: { minutes: 60 }
+
+  - summary: "OnlySpx Featured revisits DASH and HON prepped, awaiting approval"
+    description: |
+      Week-1 and week-2 revisit drafts with charts were
+      presented to the owner; both calls are behind so
+      far. Nothing was posted pending approval.
+    begin: 2026-12-15 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx video-kit study and follower-growth plan delivered"
+    description: |
+      A study of the supplied video kit recommends a
+      weekly or on-demand adapted pilot, not daily
+      narrated posts; pilot go-ahead pending. A
+      follower-growth plan for all platforms except the
+      group and the blocked channel was created, owner
+      decisions pending.
+    begin: 2026-12-15 15:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab API token expired; reauth plan written"
+    description: |
+      A read-only check confirmed the Schwab API
+      refresh token has expired. A reauthorization plan
+      was written; owner re-approval is needed before
+      the archive top-up can recover.
+    begin: 2026-12-15 16:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran,
+      passed its verification checker with no failures,
+      and the script-emitted block was delivered in
+      chat only; nothing posted elsewhere.
+    begin: 2026-12-15 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran and flight checks unrecorded; deadlines pending"
+    description: |
+      No record today for the Damodaran channel monitor
+      (second day running) or the afternoon flight fare
+      and status checks. Also open: twelve Instagram
+      remainders, analytics access restoration, a
+      database security maintenance choice, a vendor
+      payment decision due Dec 16, and the doctoral
+      programme documents deadline reached with no
+      confirmed primary supervisor.
+    begin: 2026-12-15 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-15 evening wrap) ---
+  - summary: "Citestreak Short s04 publishes"
+    description: |
+      Short s04 verified scheduled, related to film 04,
+      at the standing release time.
+    begin: 2026-12-16 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Instagram: daily posts first, then resume 12 remainders"
+    description: |
+      Owner-chosen order for Dec 16: that day's daily
+      Instagram posts first, then the twelve blocked
+      Elliott Wave remainders, duplicate-checked.
+    begin: 2026-12-16 12:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak LinkedIn: five more beta invitations"
+    description: |
+      Five more personalised beta invitations, never
+      the ten already logged; drafts return for the
+      owner's approval before sending.
+    begin: 2026-12-16 09:10:00
+    duration: { minutes: 30 }
+
+  - summary: "Vendor payment decision due"
+    description: |
+      A vendor account faces suspension unless payment
+      is submitted before Dec 16; pay, let lapse, or
+      identify the caller is the owner's decision.
+    begin: 2026-12-16 09:00:00
+    duration: { minutes: 15 }
