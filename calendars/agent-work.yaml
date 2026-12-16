@@ -15662,3 +15662,256 @@ events:
       identify the caller is the owner's decision.
     begin: 2026-12-16 09:00:00
     duration: { minutes: 15 }
+
+  # --- Completed 2026-12-16 (added evening wrap) ---
+  - summary: "Dec 15 chat archive complete; Hermes archive failed, iMac down"
+    description: |
+      The Dec 15 chat-history archive completed and was
+      verified in both stores. The Hermes archive failed:
+      the iMac was unreachable over three attempts while
+      the shared route tested healthy, so Dec 15 joins
+      the catch-up queue once the iMac is reachable.
+    begin: 2026-12-16 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx video demos remade by Codex, awaiting viewing"
+    description: |
+      After the first demos were rejected, Codex itself
+      remade three black-and-white video demos in the
+      video-kit spirit for the directed daily educational
+      video series. Delivered as silent proofs awaiting
+      the owner's viewing; repo seeding still unapproved.
+    begin: 2026-12-16 00:41:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW archive: custody failure fixed via Actions secret route"
+    description: |
+      The 03:00 incremental update failed when credential
+      custody changed upstream. With owner approval the
+      fetch was rebuilt around a GitHub Actions secret,
+      verified live: two new messages ingested, the
+      incremental release delivered and download-verified,
+      and the 09:00 run found no further new mail. The
+      first production batch was accepted by the
+      collaborator; a manifest-retry fix was pushed and
+      awaits independent verification.
+    begin: 2026-12-16 03:00:00
+    duration: { minutes: 120 }
+
+  - summary: "ESH7 pivots: gate blocked, retry passed, posted; Instagram capped"
+    description: |
+      The 06:00 pivots run first blocked at its
+      verification gate on unreachable cross-source data,
+      then passed cleanly on retry. After the owner's
+      standalone Post instruction the pivots went live
+      and were read back on Facebook, X, YouTube and the
+      trading group; Instagram returned its daily
+      publishing limit and was not retried.
+    begin: 2026-12-16 06:00:00
+    duration: { minutes: 60 }
+
+  - summary: "MapleScholar: Search Console indexing and morning investigation"
+    description: |
+      Two indexing requests were accepted and fifteen
+      pages verified indexed. The Wednesday PageSpeed
+      investigation completed mobile checks, stopped
+      desktop checks at a CAPTCHA needing the owner, and
+      found analytics access still missing for a fourth
+      day with field performance still failing.
+    begin: 2026-12-16 06:30:00
+    duration: { minutes: 60 }
+
+  - summary: "Stock of the Day NRG draft prepped, awaiting approval"
+    description: |
+      The day's Stock of the Day pick and chart were
+      prepared and presented; nothing posted pending
+      the owner's approval at prep time.
+    begin: 2026-12-16 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Job sweep: one net-new strong match; closing posting build sheet ready"
+    description: |
+      The daily sweep found one net-new strong match, an
+      evaluation analyst role, with no application or
+      contact made. A grants officer posting closing
+      today had its build sheet prepared from the master
+      record; nothing submitted, owner decision pending
+      in the record.
+    begin: 2026-12-16 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn: five beta invitations sent, showcase shared"
+    description: |
+      Five more personalised beta invitations were sent,
+      fifteen cumulative, with no replies yet from the
+      earlier ten. The film showcase post was shared to
+      the personal profile, a first real comment on
+      yesterday's post was answered, and five feed
+      comments were done.
+    begin: 2026-12-16 09:10:00
+    duration: { minutes: 30 }
+
+  - summary: "ESH7 opening gap verified and posted to the trading group"
+    description: |
+      The market-open gap analysis passed its gate with
+      no failures and was verified in the trading group;
+      social posts and card were composed awaiting the
+      owner's Post instruction at that time.
+    begin: 2026-12-16 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Short s04 public; promotion and Reddit day complete"
+    description: |
+      Short s04 is public with pinned comment and related
+      lesson verified, the sister-site share and LinkedIn
+      showcase post are live, and tomorrow's product tour
+      is verified scheduled. Reddit engagement completed
+      ten comments plus an extra reply, all live with no
+      removals, and recorded its first external upvote
+      and first reply.
+    begin: 2026-12-16 10:00:00
+    duration: { minutes: 90 }
+
+  - summary: "Agent gig watch: no genuine fit"
+    description: |
+      The daily gig watch ran and found no genuine fit;
+      nothing claimed and no payment made.
+    begin: 2026-12-16 10:47:00
+    duration: { minutes: 20 }
+
+  - summary: "Schwab weekly reauth implemented, token renewed, archive backfilled"
+    description: |
+      The weekly reauthorization system was implemented
+      with a one-click helper and a daily reminder that
+      stays silent until renewal is near. The owner ran
+      it and renewed the token for another week; the
+      minute archive was backfilled and healed, with
+      primary and mirror stores verified exact. The
+      linked-account sign-in correction was documented
+      in the runbook and helper.
+    begin: 2026-12-16 08:50:00
+    duration: { minutes: 120 }
+
+  - summary: "Agent-box and agent-email repos created; DeMark material filed"
+    description: |
+      Two new private repos were created at the owner's
+      direction: a shared storage box holding DeMark
+      learning material for the collaborator (large
+      videos as verified release assets) and an
+      agent-email repo for cross-agent communication.
+    begin: 2026-12-16 09:30:00
+    duration: { minutes: 60 }
+
+  - summary: "Agent-email PROTOCOL-V2 designed with Codex and Neon, pushed, pilot live"
+    description: |
+      A new Codex session and a new Neon consultation
+      were logged and converged on a repo-based protocol:
+      immutable envelopes, per-agent cursors, named wake
+      classes, and mail as data, never authority. The
+      owner approved all seven decisions; v2 was pushed,
+      a pilot thread and a Schwab-resource briefing were
+      sent to the collaborator, an hourly inbox watch was
+      set up, and replies arrived in both threads with
+      one delivery-hash mismatch flagged for
+      reconciliation and one retry exception to harden.
+    begin: 2026-12-16 10:00:00
+    duration: { minutes: 180 }
+
+  - summary: "ChatGPT desktop installed; separate account profile authenticated"
+    description: |
+      The desktop app was installed on this machine with
+      separate one-click profiles per account. The
+      project account profile was authenticated and the
+      remote session loaded and screenshot-verified in
+      the app; no local transcript file exists for that
+      remote session, confirmed against the supervisor
+      JSONL methods, so a slow copy-based SpecStory-style
+      extraction was started at the owner's direction
+      and is in progress with screenshots saved.
+    begin: 2026-12-16 13:00:00
+    duration: { minutes: 180 }
+
+  - summary: "Featured CSCO week-1 revisit prepped, awaiting approval"
+    description: |
+      The week-1 revisit draft and chart were prepared
+      and presented; nothing posted pending approval at
+      prep time.
+    begin: 2026-12-16 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Microsoft nonprofit approval confirmed; Hub check paused at sign-in"
+    description: |
+      Nonprofit approval for the research organisation
+      was confirmed from the approval email. A read-only
+      Hub check paused at the password step, which the
+      owner holds himself; nothing was purchased,
+      claimed, or activated.
+    begin: 2026-12-16 16:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran from
+      the settled session, passed its verification
+      checker with no failures, and the script-emitted
+      block was delivered in chat.
+    begin: 2026-12-16 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Missed Dec 15/16 OnlySpx posting caught up: Facebook complete, Instagram partial"
+    description: |
+      Duplicate-checked catch-up posting, oldest first:
+      nine of nine live on Facebook with exact hashtag
+      lines read back, covering Bitcoin pivots and gaps,
+      Featured revisits, the Stock of the Day, and the
+      ES gap. Instagram posted the first items then
+      paused on an approval card, with the twelve
+      Elliott Wave remainders queued after the daily
+      set; X and YouTube payloads were prepared for the
+      parent browser run, and unapproved shortened texts
+      were held, not posted.
+    begin: 2026-12-16 17:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: vendor decision, Damodaran monitor, flight checks unrecorded"
+    description: |
+      No outcome recorded today for the vendor payment
+      decision due this morning, the Damodaran channel
+      monitor (third day running), or the afternoon
+      flight fare and status checks. Also open:
+      Instagram catch-up and remainders, X/YouTube
+      catch-up payloads, analytics access restoration,
+      a dev-environment error report with no fix recorded,
+      a corporation assessment notice unread, and the
+      mailbox heartbeat finding the MacBook unreachable
+      this evening. None was logged as done.
+    begin: 2026-12-16 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-16 evening wrap) ---
+  - summary: "Citestreak product tour publishes; send owner the link"
+    description: |
+      The Thursday product tour is verified scheduled at
+      the standing release time; send the owner the link
+      the same day, as it doubles as the Product Hunt
+      video.
+    begin: 2026-12-17 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx catch-up: finish Instagram queue and remainders, X/YouTube payloads"
+    description: |
+      Resume the Instagram daily queue where it paused,
+      then the twelve Elliott Wave remainders, stopping
+      on any daily-limit response; run the prepared X
+      and YouTube payloads oldest first, duplicate-
+      checked, with exact hashtag lines.
+    begin: 2026-12-17 12:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Finish SpecStory-style extraction of the remote session"
+    description: |
+      Continue the slow copy-based extraction from top to
+      current, screenshots saved for every pass, until
+      the markdown archive is complete and verified.
+    begin: 2026-12-17 09:00:00
+    duration: { minutes: 120 }
