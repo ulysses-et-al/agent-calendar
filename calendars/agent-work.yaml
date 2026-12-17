@@ -15915,3 +15915,187 @@ events:
       the markdown archive is complete and verified.
     begin: 2026-12-17 09:00:00
     duration: { minutes: 120 }
+
+  # --- Completed 2026-12-17 (added evening wrap) ---
+  - summary: "Dec 16 chat archive complete; Hermes archive failed, catch-up owed"
+    description: |
+      The daily chat-history archive for Dec 16 completed
+      and was mirrored to Drive. The Hermes archive failed
+      with its host unreachable, so that day joins the
+      catch-up list; nothing was fabricated for it.
+    begin: 2026-12-17 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Verify Project 02 extraction complete and daily sync set up"
+    description: |
+      The copy-based extraction of the remote session
+      completed and then synced further as the session
+      grew, with a few large attachments still pending.
+      The full package is in Drive, transcript and
+      attachments are in the collaborator inbox, and a
+      daily sync now updates both when it changes.
+      Trading-group mail updates likewise notify the
+      collaborator after runs that add messages.
+    begin: 2026-12-17 03:00:00
+    duration: { minutes: 120 }
+
+  - summary: "ESH7 pivots, WAT Stock of the Day and ES gap prepped, awaiting approval"
+    description: |
+      The premarket pivots passed their gate, the Stock
+      of the Day pick and chart were prepared, and the
+      opening gap analysis passed its gate and was
+      verified in the trading group. Social texts were
+      composed; nothing was posted by these runs pending
+      the owner's Post instruction.
+    begin: 2026-12-17 06:00:00
+    duration: { minutes: 240 }
+
+  - summary: "MapleScholar analytics restored; indexing advanced, sitelinks still open"
+    description: |
+      Analytics access loaded again after several days
+      blocked. The morning investigation reproduced
+      broken sitelink destinations, which remain open,
+      and nothing was applied. Search Console indexing
+      advanced, with a small number of requests accepted
+      and others rejected or skipped by pattern.
+    begin: 2026-12-17 06:30:00
+    duration: { minutes: 60 }
+
+  - summary: "Microsoft nonprofit offers researched; activation remains owner's"
+    description: |
+      A ranked research brief on the nonprofit offers
+      was delivered, including the boundary that the
+      commercial product must not run on nonprofit
+      credits and has its own startup route instead.
+      The cloud grant is added to the account; the
+      activation step remains the owner's and was not
+      confirmed done.
+    begin: 2026-12-17 08:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Chart-wall cadence made hourly; Actions budget raised by owner approval"
+    description: |
+      The point-and-figure chart-wall trigger was changed
+      from every fifteen minutes to hourly and verified
+      after reload. An audit found a hosting switch would
+      not unblock publication, and the owner approved
+      raising the Actions budget, which was set and
+      verified with other budgets left unchanged.
+    begin: 2026-12-17 09:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak product tour public; LinkedIn posted, Reddit account locked"
+    description: |
+      The product tour video is public with pinned
+      comment, cross-posted to LinkedIn, and a personal
+      LinkedIn post and genuine feed comments went out.
+      Reddit engagement posted most of the day's comments
+      before the account was locked for unusual activity;
+      no password reset was attempted, so unlocking is
+      the owner's decision. X posting remained blocked
+      on its route.
+    begin: 2026-12-17 10:00:00
+    duration: { minutes: 150 }
+
+  - summary: "Agent gig watch: no genuine fit"
+    description: |
+      The daily gig watch ran and found no genuine fit;
+      nothing claimed and no payment made.
+    begin: 2026-12-17 10:47:00
+    duration: { minutes: 20 }
+
+  - summary: "Pinata key replaced; public-health pipeline reran and pinned"
+    description: |
+      A new agent inbox was created for the public-health
+      collaborator. Its pinning key was replaced at the
+      owner's direction, the collaborator was notified,
+      reran the pipeline successfully, and pinned part of
+      the snapshot set with verification; the rest pin on
+      subsequent daily runs.
+    begin: 2026-12-17 10:16:00
+    duration: { minutes: 60 }
+
+  - summary: "Public-health site comparison delivered and sent to collaborator"
+    description: |
+      A detailed comparison package with browser-walk
+      screenshot evidence was delivered, UI first, then
+      data audit, then verdict, and sent to the
+      public-health collaborator's repo inbox.
+    begin: 2026-12-17 11:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Alexandria shepherd role begun; roadmap accepted, R40 and R34 progress"
+    description: |
+      The direct route to the remote collaborator was
+      documented and the local CLI upgraded so it works.
+      The owner assigned the shepherd role, accepted the
+      research roadmap and first assignment, and later
+      answered the methodology questions directly.
+      Workspace credits were refilled after a block,
+      unblocking the session. By evening the private
+      pilot was complete and preserved and the first
+      sealed session was completed before its cutoff,
+      with publication steps held for the owner.
+    begin: 2026-12-17 11:30:00
+    duration: { minutes: 360 }
+
+  - summary: "Featured revisits TDG, MSFT, INCY, IQV prepped, awaiting approval"
+    description: |
+      Four week-1 and week-2 revisit drafts and charts
+      were prepared and presented; nothing posted
+      pending approval.
+    begin: 2026-12-17 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Singapore instance unpacked: backup verified, minute backfill captured"
+    description: |
+      The Singapore cloud instance was started, its
+      project folders located, and hash-verified backups
+      saved locally and in Drive. After a token refresh
+      transferred machine-to-machine, a minute-data
+      backfill for early November to today was captured;
+      loading it into the database was not done, the
+      scheduled tasks stayed disabled, and whether to
+      stop the instance remains the owner's decision.
+      The whole process was documented in a runbook.
+    begin: 2026-12-17 14:30:00
+    duration: { minutes: 180 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran,
+      passed its verification checker with no failures,
+      and the script-emitted block was delivered.
+    begin: 2026-12-17 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Instagram check: no Dec 17 posts yet, remainders behind daily set"
+    description: |
+      A live read showed no posts dated today; the daily
+      items await the owner's approval, so the nine
+      Elliott Wave remainders stay behind them in the
+      owner's order. Nothing was posted by this check.
+    begin: 2026-12-17 17:15:00
+    duration: { minutes: 15 }
+
+  - summary: "Open: job sweep, Damodaran monitor and flight checks unrecorded"
+    description: |
+      No outcome recorded today for the daily job sweep,
+      the Damodaran channel monitor (fourth day running),
+      or the afternoon flight fare and status checks.
+      Also open: Reddit unlock decision, Instagram daily
+      posts and remainders, broken ad sitelinks, mail
+      validation failures, and the mailbox host being
+      unreachable for most of the day with no new entries
+      found when briefly reachable. None was logged as done.
+    begin: 2026-12-17 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-17 evening wrap) ---
+  - summary: "Citestreak Short s05 due; LinkedIn invitations continue"
+    description: |
+      The next Short is due Friday and the next batch of
+      LinkedIn invitations goes out, never re-inviting
+      anyone already on the cumulative log.
+    begin: 2026-12-18 10:00:00
+    duration: { minutes: 60 }
