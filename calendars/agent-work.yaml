@@ -16099,3 +16099,190 @@ events:
       anyone already on the cumulative log.
     begin: 2026-12-18 10:00:00
     duration: { minutes: 60 }
+
+  # --- Completed 2026-12-18 (added evening wrap) ---
+  - summary: "Dec 17 chat archive complete; Hermes archive failed, catch-up owed"
+    description: |
+      The daily chat-history archive for Dec 17 completed
+      and was mirrored to Drive with counts reconciled.
+      The Hermes archive failed with its host unreachable
+      on repeated attempts, so Dec 17 joins the catch-up
+      list; nothing was fabricated for it.
+    begin: 2026-12-18 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Alexandria overnight: usage restored, BrowserStack trial verified, R42 examinations complete"
+    description: |
+      Workspace usage was restored overnight and the
+      collaborator confirmed no work was lost. BrowserStack
+      access was verified as an extended trial with finite
+      unknown time, so no device session is to run without
+      the owner's specific approval. The first physical-device
+      examinations completed across phone and desktop form
+      factors, with two accessible-name corrections identified
+      and production unchanged. A follow-on implement, verify
+      and publish sequence was recommended and later accepted,
+      then paused when usage ran out again.
+    begin: 2026-12-18 00:30:00
+    duration: { minutes: 180 }
+
+  - summary: "Public-health smooth-earth Phase 3 merged and deployed"
+    description: |
+      The smooth-earth iteration was recreated after a restart
+      lost the first commit, fetched into the shared repo,
+      screenshot-verified on desktop and phone, and pushed.
+      Label defects were fixed, tests passed, and on the
+      owner's word it was merged and deployed. A live check
+      then established the smooth arcs appear on the event
+      view with Spread checked, not on the overview link,
+      which explains why no change was visible there.
+    begin: 2026-12-18 02:30:00
+    duration: { minutes: 120 }
+
+  - summary: "Trading-group mail updated; Verify Project 02 package synced with split archive"
+    description: |
+      The morning mail update added new messages and the
+      collaborator was notified; later updates added none.
+      The daily Verify Project 02 sync advanced the session
+      and attachments, updated the collaborator inbox, and
+      replaced loose Drive files with verification. The full
+      archive is present as two verified split parts because
+      the single-file replacement failed, so the single-file
+      copy remains the previous day's build.
+    begin: 2026-12-18 03:00:00
+    duration: { minutes: 60 }
+
+  - summary: "ESH7 pivots and IBKR Stock of the Day prepped; ES gap posted to trading group"
+    description: |
+      The premarket pivots passed their gate and the Stock
+      of the Day pick, chart and draft were prepared for
+      approval. The opening gap analysis passed its gate
+      and was posted to the trading group; social texts
+      were composed and await the owner's Post instruction.
+    begin: 2026-12-18 06:00:00
+    duration: { minutes: 240 }
+
+  - summary: "MapleScholar and Search Console blocked on stale session; Trends sweep complete"
+    description: |
+      The main signed-in session had gone stale, blocking
+      the analytics and ads sweep, and Search Console
+      indexing stopped at the owner's tap-to-approve step
+      with no requests submitted and nothing changed.
+      The Friday Trends sweep completed and nothing was
+      applied. Owner re-login was recommended.
+    begin: 2026-12-18 06:30:00
+    duration: { minutes: 60 }
+
+  - summary: "Job sweep: one net-new strong match and one urgent near-miss, no applications"
+    description: |
+      The daily sweep found one net-new strong match in
+      grant writing and funding coordination, with location
+      gaps noted, and flagged an urgent responsible-AI
+      near-miss with a same-day deadline. No application
+      or outreach was made for either.
+    begin: 2026-12-18 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab reauth check: status unverified, no reauth due"
+    description: |
+      Live status could not be verified for a second day
+      because the shared tunnel route closed at key
+      exchange to both machines. The recorded expiry is
+      still days away, so no reauthentication was due and
+      no owner prompt was sent.
+    begin: 2026-12-18 09:00:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak Short s05 public; LinkedIn invitations continue; Reddit still locked"
+    description: |
+      Short s05 is public and pinned with its related link
+      verified, cross-posted natively to LinkedIn, and
+      tomorrow's lesson is verified scheduled. Five more
+      LinkedIn beta invitations went out with no duplicate
+      invites and no new replies, the product-tour post
+      was shared, and genuine feed comments were made.
+      Reddit remains locked with no reset attempted, so
+      unlocking is still the owner's decision, and X
+      posting remains blocked on its route.
+    begin: 2026-12-18 09:11:00
+    duration: { minutes: 150 }
+
+  - summary: "Workspace seats moved to Standard; Premium licensed seat removal scheduled"
+    description: |
+      At the owner's direction the sole Premium seat was
+      switched to Standard effective at the next cycle,
+      the default seat type was changed to Standard, and
+      the Premium licensed seat was reduced to zero
+      scheduled at renewal, with no member removed.
+      Adding a Premium member before renewal would
+      cancel the removal.
+    begin: 2026-12-18 14:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Alexandria R42.8-R42.10 complete and deployed; R34 session 2 stopped on usage"
+    description: |
+      After the owner refilled workspace credits in the
+      afternoon, the implement, device-verify and publish
+      sequence completed, was merged and deployed, and
+      was reported by agent-email with device checks
+      passing and no sessions left active. Readiness
+      checks for the sealed session passed, the owner
+      manually initiated session 2, and it then stopped
+      when usage ran out again with its first stage open
+      and both market sources still stale. The usage
+      decision is the owner's; nothing was requested
+      or sent by the shepherd runs.
+    begin: 2026-12-18 15:00:00
+    duration: { minutes: 180 }
+
+  - summary: "Featured revisits MCK, TXN, DHI, DPZ prepped, awaiting approval"
+    description: |
+      Four revisit drafts and charts were prepared and
+      presented, including the final round of one series;
+      nothing was posted pending approval. The next
+      anniversaries fall on a market-closed day, so their
+      handling remains open.
+    begin: 2026-12-18 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Metro grocery run documented as a replicable process"
+    description: |
+      The receipt-evidence method was documented so it can
+      be replicated accurately: check for new receipts,
+      recount frequent purchases, match them to the current
+      flyer for the store scope the owner states, propose a
+      meal, and deliver a quantified list with verified
+      flyer-tile screenshots for each item. Today's Metro
+      list and sheets were delivered; no order was placed.
+    begin: 2026-12-18 16:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran from the
+      settled session, passed its verification checker with
+      no failures, and the script-emitted block was delivered.
+    begin: 2026-12-18 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran monitor and flight checks unrecorded; R34 usage decision"
+    description: |
+      No outcome recorded today for the Damodaran channel
+      monitor, fifth day running, or the afternoon flight
+      fare and status checks. Also open: the sealed
+      session's usage decision, Reddit unlock, X posting
+      backlog, Search Console re-login, the Hermes archive
+      catch-up, the split full-archive replacement, and
+      the mailbox host being unreachable for most of the
+      day. None was logged as done.
+    begin: 2026-12-18 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-18 evening wrap) ---
+  - summary: "Citestreak lesson 1.2 scheduled to publish"
+    description: |
+      The next lesson video is verified scheduled for
+      Saturday afternoon UTC; verify it went public and
+      cross-post per the daily promotion routine.
+    begin: 2026-12-19 10:00:00
+    duration: { minutes: 60 }
