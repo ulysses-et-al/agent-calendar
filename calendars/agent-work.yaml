@@ -16286,3 +16286,181 @@ events:
       cross-post per the daily promotion routine.
     begin: 2026-12-19 10:00:00
     duration: { minutes: 60 }
+
+  # --- Completed 2026-12-19 (added evening wrap) ---
+  - summary: "Dec 18 chat archive complete; Hermes archive failed, catch-up owed"
+    description: |
+      The daily chat-history archive for Dec 18 completed
+      and was mirrored to Drive with counts reconciled.
+      The Hermes archive failed with its host unreachable
+      on repeated attempts, and a mailbox diagnostic over
+      the same route also failed, so the catch-up list
+      grows; nothing was fabricated for it.
+    begin: 2026-12-19 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Trading-group mail updated; Verify Project 02 package synced with split archive"
+    description: |
+      The morning mail update added new messages and the
+      collaborator was notified; a later update added none.
+      The daily Verify Project 02 sync advanced the session
+      and attachments, updated the collaborator inbox, and
+      verified loose Drive files. The full archive is
+      present as two verified split parts because the
+      single-file replacement remains the previous build.
+    begin: 2026-12-19 03:00:00
+    duration: { minutes: 60 }
+
+  - summary: "MapleScholar and Search Console blocked on stale sessions, second day"
+    description: |
+      The main and Pro signed-in sessions remained stale,
+      blocking the in-product sweep, and Search Console
+      indexing stopped again at the owner's tap-to-approve
+      step with no requests submitted and nothing changed.
+      Broken site paths were re-reproduced. Owner re-login
+      is needed to unblock both.
+    begin: 2026-12-19 06:30:00
+    duration: { minutes: 60 }
+
+  - summary: "Job sweep: one net-new strong match, no applications"
+    description: |
+      The daily sweep found one net-new strong match in
+      quality assurance and program coordination for a
+      national apprenticeship initiative, mostly remote
+      in the Toronto area, with a Dec 24 deadline. No
+      application or outreach was made.
+    begin: 2026-12-19 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab reauth check unverified, none due; X Premium status verified"
+    description: |
+      Live Schwab status could not be verified for a third
+      day because the shared tunnel route closed at key
+      exchange; the recorded expiry is still days away, so
+      no reauthentication was due. A read-only check also
+      verified the OnlySpx account holds X Premium on a
+      special rate through late January, managed through
+      the mobile app store route, with a keep-or-cancel
+      reminder set before renewal. Nothing was changed.
+    begin: 2026-12-19 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak lesson 1.2 public and cross-posted; LinkedIn engagement; Reddit still locked"
+    description: |
+      Lesson 1.2 is public with its pinned comment, the
+      previous lesson now points to it, and the next Short
+      is verified scheduled for Sunday. The LinkedIn
+      cross-post is live; everyday engagement continued
+      with no new invitations, one beta decline answered
+      graciously, and the cumulative invitation count
+      unchanged. Reddit remains locked with no reset
+      attempted, so unlocking is still the owner's call.
+    begin: 2026-12-19 09:10:00
+    duration: { minutes: 150 }
+
+  - summary: "Public-health watch: new pending leads, none promoted"
+    description: |
+      The daily official-source watch and archive runs
+      added pending leads that remain unverified; nothing
+      was promoted. Coverage figures were recorded and
+      the owner's visual check of the live site is still
+      the next step.
+    begin: 2026-12-19 11:32:00
+    duration: { minutes: 60 }
+
+  - summary: "Claude Duet access opened up; survey app restored and back up"
+    description: |
+      Claude Desktop for Linux was installed in the agent
+      environment and Duet was signed in on the web. The
+      organization network settings were enabled with an
+      approved domain allowlist, and the Railway,
+      Cloudflare, Resend and BrowserStack connectors were
+      made available to members; Railway, Cloudflare and
+      BrowserStack connected for the target account, with
+      Resend still pending propagation on the member side
+      and no BrowserStack session used. Tested replacement
+      service keys were installed, a new Railway token was
+      created and stored, and the survey analysis app is
+      back up on both addresses with its status check
+      passing except one known failing check. The
+      admin-to-target access route was documented as a
+      reusable runbook, and the Duet thread was captured
+      like Verify Project 02.
+    begin: 2026-12-19 11:45:00
+    duration: { minutes: 180 }
+
+  - summary: "Duet survey-repo account delivered; coverage audit complete"
+    description: |
+      After a back-and-forth at the owner's direction,
+      Duet delivered a six-part mechanics-only account of
+      how the survey repo works, then answered follow-ups
+      and a question-type coverage audit: several types
+      are partial or not covered, with simulated-shape
+      evidence and tests passing, and the repo unchanged.
+      Heartbeats captured each stage; the owner's
+      front-end and back-end plan is still awaited before
+      real work starts.
+    begin: 2026-12-19 14:00:00
+    duration: { minutes: 120 }
+
+  - summary: "London-Bulawayo return flight check: no change"
+    description: |
+      The scheduled status check found the next return leg
+      unchanged from prior reads, below any alert
+      threshold. Monitoring continues daily and tightens
+      automatically as departure approaches.
+    begin: 2026-12-19 15:14:00
+    duration: { minutes: 15 }
+
+  - summary: "SurveyMonkey test builds completed both ways; neither collecting yet"
+    description: |
+      A free SurveyMonkey account was created and the
+      official SurveyMonkey connector was added to the
+      organization and connected. Two parallel all-in-one
+      coverage test surveys were built, one by Duet via
+      the connector and one by the agent via the browser,
+      to compare them and perfect the possibilities;
+      ground-truth designs were saved. Neither is
+      collecting responses yet: the browser build carries
+      paid features the free plan cannot send, and the
+      connector build's collector is open but unshared.
+    begin: 2026-12-19 15:45:00
+    duration: { minutes: 90 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran, passed
+      its verification checker with no failures, and the
+      script-emitted block was delivered.
+    begin: 2026-12-19 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran monitor unrecorded; Alexandria decision; Resend propagation"
+    description: |
+      No outcome recorded today for the Damodaran channel
+      monitor, sixth day running. Also open: the sealed
+      session's fresh-window versus close-and-reschedule
+      decision with usage restoration still unconfirmed,
+      Reddit unlock, Search Console re-login, the Hermes
+      archive catch-up, Resend connector propagation, and
+      the mailbox hosts unreachable for most of the day.
+      None was logged as done.
+    begin: 2026-12-19 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-19 evening wrap) ---
+  - summary: "Citestreak Short s07 scheduled to publish"
+    description: |
+      The next Short is verified scheduled for Sunday
+      afternoon UTC; verify it went public and cross-post
+      per the daily promotion routine.
+    begin: 2026-12-20 10:00:00
+    duration: { minutes: 60 }
+
+  - summary: "X Premium keep-or-cancel decision due before renewal"
+    description: |
+      Ask the owner for the keep-or-cancel decision on
+      the OnlySpx X Premium special rate before it
+      auto-renews in late January.
+    begin: 2027-01-23 09:00:00
+    duration: { minutes: 30 }
