@@ -16464,3 +16464,226 @@ events:
       auto-renews in late January.
     begin: 2027-01-23 09:00:00
     duration: { minutes: 30 }
+
+  # --- Completed 2026-12-20 (added evening wrap) ---
+  - summary: "Dec 19 chat archive complete; Hermes archive failed again, catch-up owed"
+    description: |
+      The daily chat-history archive for Dec 19 completed
+      and was mirrored to Drive with counts reconciled.
+      The Hermes archive failed with its host unreachable
+      on repeated attempts, so the catch-up now covers
+      Dec 10-19; nothing was fabricated for it.
+    begin: 2026-12-20 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "SurveyMonkey break-it test v2 complete, all responses checked"
+    description: |
+      The second, more adversarial SurveyMonkey test
+      survey was completed overnight: all entered
+      responses were read back and checked against the
+      answer key, with quirks in how the platform stores
+      dates, entities, look-alike characters and similar
+      edge cases recorded. Findings were filed for review.
+    begin: 2026-12-20 01:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Search Console inspection corrected; Bing verified for both sites"
+    description: |
+      A focused Search Console inspection corrected an
+      earlier same-day breakdown: site totals were
+      unchanged, the top article's position was far lower
+      than first reported and its impressions had stopped,
+      one named tool page does not exist, and no confirmed
+      technical fault was found. Indexing requests for
+      five pages still wait on the owner's tap-to-approve.
+      Separately, both Citestreak and MapleScholar were
+      imported and verified in Bing Webmaster Tools with
+      sitemaps submitted, closing a setup open since
+      late November.
+    begin: 2026-12-20 01:15:00
+    duration: { minutes: 60 }
+
+  - summary: "Reddit account unlocked; make-up runs rate-limited twice"
+    description: |
+      The owner reset the Citestreak Reddit password
+      himself and saved it securely; sign-in was verified
+      clean with no lock banner. Two make-up attempts for
+      the locked days each posted one genuine comment
+      before a rate limit stopped the run, with no brand
+      mentions or blog links posted; the remaining
+      make-up count and pacing are the owner's call.
+    begin: 2026-12-20 01:38:00
+    duration: { minutes: 30 }
+
+  - summary: "Separate .ca Duet opened; overnight MICE valuations reach 11 of 17 at owner-review"
+    description: |
+      A separate Claude Duet space was opened by email
+      sign-in only, keeping the existing session intact,
+      and connected to GitHub and the transcripts repo
+      with API access set up by name only. Overnight it
+      built the featured-stock life-cycle, story and
+      valuation template and completed eleven of the
+      seventeen queued names to owner-review, each with
+      confidence, justification and a bias and fallacy
+      log. Nothing was posted or merged; final layout
+      approval remains the owner's.
+    begin: 2026-12-20 02:00:00
+    duration: { minutes: 150 }
+
+  - summary: "Trading-group mail and Verify Project 02 sync: no change"
+    description: |
+      The trading-group mail updates added no new
+      messages, so no collaborator notification was sent.
+      The daily Verify Project 02 sync also found no
+      change: the thread and attachment counts are
+      unchanged and package hashes match, so nothing was
+      uploaded and no letter was sent.
+    begin: 2026-12-20 03:00:00
+    duration: { minutes: 60 }
+
+  - summary: "MapleScholar and Search Console blocked on stale sessions, third day"
+    description: |
+      No signed-in browser sessions were live, blocking
+      the in-product sweep for a third morning, and
+      Search Console indexing stopped again at the
+      owner's tap-to-approve step with nothing submitted.
+      Broken site paths were re-reproduced. A later
+      requested check found the MapleScholar site and
+      chat working, with only the analytics part parked
+      at the same approval step. Owner re-login unblocks
+      both.
+    begin: 2026-12-20 06:30:00
+    duration: { minutes: 60 }
+
+  - summary: "Job sweep: one net-new strong match, no applications"
+    description: |
+      The daily sweep found one net-new strong match, a
+      clinical research coordinator role in Vancouver
+      open until filled, with relocation and a temporary
+      term as the main gaps. No application or outreach
+      was made.
+    begin: 2026-12-20 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab reauth check unverified, none due; MacBook unreachable all day"
+    description: |
+      Live Schwab status could not be verified for a
+      fourth day because the shared tunnel route closed
+      at key exchange; the recorded expiry is still days
+      away, so no reauthentication was due. The MacBook
+      mailbox route was likewise unreachable on repeated
+      hourly checks, with its watermark unchanged.
+    begin: 2026-12-20 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Short s07 public and cross-posted; LinkedIn engagement; Reddit daily run complete"
+    description: |
+      Short s07 is public with its pinned comment and the
+      LinkedIn cross-post is live; nothing publishes
+      Monday and the next film is due Tuesday. Morning
+      LinkedIn engagement answered a beta-eligibility
+      question with the exact terms and shared the prior
+      lesson post. The Reddit daily run then completed
+      in full with disclosed brand mentions and genuine
+      comments all live and no rate limit, unlike the
+      morning make-up attempts.
+    begin: 2026-12-20 09:10:00
+    duration: { minutes: 220 }
+
+  - summary: "Public-health watch: new pending leads, none promoted"
+    description: |
+      The daily official-source watch added pending
+      early-warning leads that remain unverified and
+      nothing was promoted. A later archive run stopped
+      early with partial captures and a local fallback.
+      The owner's visual check of the live site is still
+      the next step.
+    begin: 2026-12-20 11:32:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak outreach cadence increased; first six-hourly LinkedIn run sent five invitations"
+    description: |
+      At the owner's direction, LinkedIn outreach to
+      qualified company owners and senior people now
+      runs every six hours and Reddit every twelve hours
+      with rotating blog links where rules allow. The
+      first six-hourly LinkedIn run sent five qualified
+      invitations, shared the s07 post and started a
+      qualified email list; email sending stays paused
+      pending the owner's permission.
+    begin: 2026-12-20 14:26:00
+    duration: { minutes: 30 }
+
+  - summary: "London-Bulawayo return flight check: no change"
+    description: |
+      The scheduled status check found the next return
+      leg unchanged from prior reads, below any alert
+      threshold. Monitoring continues daily and tightens
+      automatically as departure approaches.
+    begin: 2026-12-20 15:14:00
+    duration: { minutes: 15 }
+
+  - summary: "MICE 356-course program approved and restarted under process; 11 of 356 graded by evening"
+    description: |
+      The owner judged the overnight valuations a gloss
+      and approved a weeks-long program converting each
+      of the 356 lessons into a named course with
+      prerequisites, harvested quizzes and parked answers,
+      graded blind one lesson at a time, after which the
+      featured valuations are redone citing the courses.
+      The first pilot courses were excluded and the work
+      restarted properly under the registered Project 05
+      process, renamed to finance adaptive learning
+      courses, with a visible channel created and the
+      separate sign-in restored by email only. By evening
+      eleven of 356 lessons were graded and closed, with
+      the cycle directed to keep going.
+    begin: 2026-12-20 15:30:00
+    duration: { minutes: 135 }
+
+  - summary: "SurveyMonkey export plan drafted and held; VPN route blocked on this machine"
+    description: |
+      Because the free SurveyMonkey account cannot export,
+      a transfer-to-a-paid-owner plan was worked out and
+      an Upwork job draft prepared, then held until both
+      advanced-feature surveys exist; the Duet approval
+      card to create its survey remained unanswered and
+      nothing was posted or shared. Testing also showed
+      the VPN cannot complete its handshake from this
+      machine's egress route, so varied-location responses
+      wait on the owner's MacBook being turned on.
+    begin: 2026-12-20 16:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran from
+      the constructed weekend session, passed its
+      verification checker with no failures, and the
+      script-emitted block was delivered.
+    begin: 2026-12-20 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran monitor unrecorded; Alexandria workspace notice; payment triage decision"
+    description: |
+      No outcome recorded today for the Damodaran channel
+      monitor, seventh day running. Also open: the sealed
+      session still incomplete with a new workspace
+      deactivation notice needing the owner's payment
+      call, a payment-failure triage presented with
+      nothing paid or swapped and the order his to decide,
+      Search Console tap-to-approve, the Hermes archive
+      catch-up, the MacBook route, the Reddit make-up
+      remainder, and the SurveyMonkey approval card.
+      None was logged as done.
+    begin: 2026-12-20 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-20 evening wrap) ---
+  - summary: "Citestreak film 07 scheduled to publish"
+    description: |
+      Nothing publishes Monday; verify film 07 went
+      public Tuesday and cross-post per the daily
+      promotion routine.
+    begin: 2026-12-22 10:00:00
+    duration: { minutes: 60 }
