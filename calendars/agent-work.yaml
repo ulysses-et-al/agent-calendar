@@ -16687,3 +16687,396 @@ events:
       promotion routine.
     begin: 2026-12-22 10:00:00
     duration: { minutes: 60 }
+
+  # --- Completed 2026-12-21 (added evening wrap) ---
+  - summary: "Alexandria comprehensive reassessment completed and published; follow-on examinations opened"
+    description: |
+      The owner accepted a comprehensive analyst
+      reassessment of every series and timeframe, with
+      each prior count treated as a hypothesis the new
+      session may challenge. After a usage stop, the
+      reassessment completed and published with live
+      verification, production rules and the sealed
+      session unchanged. Follow-on work examined the
+      unresolved timeframe combinations and potential
+      false negatives, then interpretation persistence
+      across editions, before a life-cycle study halted
+      on the usage limit. A workspace deactivation
+      notice remains for the owner's payment call.
+    begin: 2026-12-21 00:24:00
+    duration: { minutes: 90 }
+
+  - summary: "SurveyMonkey export job made public on Upwork; contractor offer awaiting reply"
+    description: |
+      The owner-approved message to the historical-data
+      contractor was sent and verified, offering a
+      partial payment for the claimed completed firms'
+      list and data for review, with no payment released
+      and no contract closed. The SurveyMonkey transfer
+      and export job was then made public at the owner's
+      direction with no wording or budget change; a
+      later recheck confirmed it public with no
+      proposals yet.
+    begin: 2026-12-21 00:29:00
+    duration: { minutes: 30 }
+
+  - summary: "Dec 20 chat archive complete; Hermes archive failed again, catch-up owed"
+    description: |
+      The daily chat-history archive for Dec 20 completed
+      with counts reconciled and was mirrored to Drive.
+      The Hermes archive failed with its host unreachable
+      while a diagnostic to another host succeeded, so
+      the catch-up now covers Dec 10-20; nothing was
+      fabricated for it.
+    begin: 2026-12-21 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit overnight run complete, ten of ten live"
+    description: |
+      The twelve-hour Reddit run posted all ten items
+      live, answered reply-backs, and drew no rate
+      limit, removal or warning. A small make-up
+      remainder from the locked days was still owed
+      after this run.
+    begin: 2026-12-21 01:00:00
+    duration: { minutes: 45 }
+
+  - summary: "Citestreak LinkedIn outreach confirmed on personal profile; five invitations sent"
+    description: |
+      The owner confirmed six-hourly LinkedIn outreach
+      keeps running from his personal profile, since a
+      company page cannot message individuals. The
+      overnight run sent five verified connection notes
+      with no new replies or applications; email sending
+      stays paused pending his permission.
+    begin: 2026-12-21 02:26:00
+    duration: { minutes: 30 }
+
+  - summary: "Trading-group mail unchanged; Verify Project 02 sync captured new messages"
+    description: |
+      The trading-group mail updates added no new
+      messages, so no collaborator notification was
+      sent. The daily Verify Project 02 sync captured a
+      new block of messages and attachments, replaced
+      the Drive archive with hash verification, and sent
+      the update letter; a few attachments remain
+      pending and the collaborator later verified both
+      digests exactly.
+    begin: 2026-12-21 03:00:00
+    duration: { minutes: 120 }
+
+  - summary: "MICE finance courses resume in correct .ca session; lessons close to 22 of 356 by late morning"
+    description: |
+      The separate .ca Duet seat was signed back in by
+      the owner's supplied link and the correct course
+      session identified, keeping the other seat intact.
+      Under the audit-first, blind-quiz, journal-before-
+      next process, the equity valuation, option
+      valuation and inflation lessons were reviewed,
+      quizzed blind and closed in turn, reaching 22 of
+      356. A relayed grade from a wrong session was
+      refused and the quiz properly re-sat in the
+      correct session, with full answer options required
+      from then on.
+    begin: 2026-12-21 04:39:00
+    duration: { minutes: 380 }
+
+  - summary: "OnlySpx Monday pivots prepared, awaiting owner Post"
+    description: |
+      The scheduled pivots production for Monday passed
+      its verification gate and the card was blind-
+      passed. Nothing was posted; the block awaits the
+      owner's Post.
+    begin: 2026-12-21 06:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar and Search Console blocked fourth day; Monday rotation brief fetch failed"
+    description: |
+      No signed-in browser sessions were live for a
+      fourth morning, blocking the in-product sweep and
+      Monday deep check, and Search Console indexing
+      stopped again at the owner's tap-to-approve step
+      with nothing submitted. Broken site paths were
+      re-reproduced. The Monday rotation brief could not
+      be fetched because the tracing service's plan is
+      inactive, so no brief was emailed and nothing was
+      applied to ads. Owner re-login and tap-to-approve
+      unblock these.
+    begin: 2026-12-21 06:30:00
+    duration: { minutes: 60 }
+
+  - summary: "OnlySpx Stock of the Day prep: AMZN draft awaiting approval"
+    description: |
+      The morning prep selected AMZN on a trend-change
+      break with analyst support noted, and presented
+      the draft text and chart for approval. Nothing
+      was posted.
+    begin: 2026-12-21 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn run stopped on monthly profile-search limit"
+    description: |
+      Four of five connection notes were verified before
+      LinkedIn's monthly profile-search limit stopped
+      the run, with no route switch made. No new replies
+      or applications arrived; whether to use a paid
+      tier or a slower route is the owner's call.
+    begin: 2026-12-21 08:26:00
+    duration: { minutes: 30 }
+
+  - summary: "Alexandria concussion-protocol resume delivered; bounded research block concluded"
+    description: |
+      After the usage reset, the concussion-protocol
+      resume was delivered with the owner's screenshot
+      and no credits purchased. Her recovery report put
+      the interruption at about seven hours with the
+      private study hash-verified, no deadline missed,
+      and the sealed session left unopened for the
+      owner's manual start. She then concluded the
+      bounded research block to preserve capacity, with
+      the next investigation held until after the sealed
+      session or the owner's word.
+    begin: 2026-12-21 08:59:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token verified live again; renewal prompt due tomorrow"
+    description: |
+      The tunnel route worked again after several days
+      of failures and live status showed the token
+      healthy with expiry on Dec 23, above the reminder
+      threshold, so no reminder was sent. Tomorrow's
+      check must prompt renewal.
+    begin: 2026-12-21 09:00:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak X loads in cloud browser; adding the account stopped for owner choice"
+    description: |
+      The Citestreak X account loaded fully in the cloud
+      browser with no block, superseding the earlier
+      Chrome-only route. Adding it alongside the signed-
+      in OnlySpx account stopped before submitting
+      because no saved login exists for it; nothing was
+      logged out or posted. The owner chooses between
+      signing in himself in that browser or a secure
+      card replacing the saved login, with account
+      verification before every post either way.
+    begin: 2026-12-21 09:15:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx market-open gap posted to trading group and verified"
+    description: |
+      Monday's gap production passed its gate and the
+      plain block was posted to the trading group and
+      verified at both post-checks. The social card and
+      texts were composed for the owner's Post and not
+      posted by the run.
+    begin: 2026-12-21 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Corporation tax balance traced to arbitrary assessments; reassessments in progress"
+    description: |
+      Research into the December assessment notice and
+      a read-only account inspection traced the carried
+      balance to arbitrary assessments issued when no
+      returns had been filed, plus penalties and
+      interest. The filed returns and cover letter were
+      received and reassessment requests are in progress
+      with a March target; if accepted as filed, the
+      expected balance is nil, with interest accruing
+      until then. Nothing was paid or submitted.
+    begin: 2026-12-21 10:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Citestreak daily promotion: weekly report read, nothing published Monday"
+    description: |
+      The weekly video report showed one Short carrying
+      nearly all views through the Shorts feed, with
+      the late-December schedule verified banked and
+      nothing publishing Monday. No external comments
+      needed answers; the X backlog still awaits the
+      owner's sign-in choice.
+    begin: 2026-12-21 11:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit midday run complete; make-up remainder cleared"
+    description: |
+      The twelve-hour Reddit run posted all ten items
+      live with linked mentions where rules allow and
+      answered a reply; one collaboration reply was
+      removed by a moderator before it could be
+      answered. The make-up remainder from the locked
+      days is now cleared.
+    begin: 2026-12-21 11:31:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak content report and January production pack delivered"
+    description: |
+      The requested report tied together which existing
+      videos worked, proposed January tutorials,
+      promotional videos and Shorts, and the trending
+      topics they can attach to, refined through the
+      standing copy thread with facts checked and one
+      unverified attribution corrected. A commission-
+      ready pack for the first six January pieces
+      followed, with data collection to start first and
+      both beta endings to be filmed pending the owner's
+      decision on whether beta stays open after launch.
+    begin: 2026-12-21 13:30:00
+    duration: { minutes: 60 }
+
+  - summary: "MICE courses accelerate in VM browser; lessons close to 29 of 356, thirtieth graded"
+    description: |
+      The .ca seat was signed into the VM browser at the
+      owner's direction, ending dependence on phone
+      messages, and the course loop sped up with
+      continuous checks and pre-harvesting of the next
+      test while the current lesson builds, purity
+      unchanged. Interest-rates, currency, statistics
+      preview, introduction, sampling and descriptive
+      statistics lessons closed in turn to 29 of 356
+      verified. The thirtieth lesson's blind quiz hit a
+      dataset missing at its source; it was marked
+      inaccessible, graded on method with no invented
+      numbers, and its close instruction sent. Progress
+      is now reported package by package.
+    begin: 2026-12-21 14:04:00
+    duration: { minutes: 210 }
+
+  - summary: "Citestreak LinkedIn corrected to strangers only; five invitations sent"
+    description: |
+      The owner corrected outreach to qualified people he
+      does not know only, never existing connections,
+      coworkers or family. The schedule was fixed before
+      the next run, which sent five verified second- or
+      third-degree invitations by a route avoiding the
+      search limit, with no new replies.
+    begin: 2026-12-21 14:26:00
+    duration: { minutes: 30 }
+
+  - summary: "Ulysses Switchboard upgraded on Neon design; offline prep and evidence gates built"
+    description: |
+      A Neon consult in AI Studio found the Switchboard
+      cannot run as a fully headless loop under the
+      browser, approval and account-isolation limits,
+      and proposed a persisted batch state machine with
+      offline prep, window locks, escalation cards and a
+      five-point close-out verifier. The owner authorized
+      building it as an upgrade keeping the existing
+      registry and records; the state machine, command
+      tool, tests, atomic writes, send-auth hash gate and
+      ops instrumentation were built and pushed, truthfully
+      showing no scheduler ticks yet. Evidence of working
+      means scheduled, real-time operation, not code alone.
+    begin: 2026-12-21 14:30:00
+    duration: { minutes: 90 }
+
+  - summary: "SurveyMonkey job posted live on Fiverr via Mira; three matches, none contacted"
+    description: |
+      After the owner signed in manually, the same
+      SurveyMonkey request was posted on the hire side
+      through Fiverr's Mira flow with the exact body
+      text and no identifying details. It showed live
+      and in progress, later with three matches; nobody
+      was contacted, shortlisted or hired, and a vetting
+      pack was prepared for the owner's decision.
+    begin: 2026-12-21 15:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured revisits: six drafts prepared, awaiting approval"
+    description: |
+      Six revisit drafts were prepared with charts,
+      covering names that followed through, stalled,
+      broke down or reversed, including the AVGO week-one
+      revisit. Nothing was posted; all six await the
+      owner's Post or skip.
+    begin: 2026-12-21 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Switchboard Duet .com batch harvested and captured, awaiting send authorization"
+    description: |
+      The overdue Duet .com batch was harvested in its
+      planned window with the account verified, no sends
+      or edits made, and the capture sealed by hash. The
+      batch letter draft awaits the owner's standalone
+      exact send instruction; the verifier truthfully
+      reports it not closeable until then.
+    begin: 2026-12-21 16:37:00
+    duration: { minutes: 30 }
+
+  - summary: "Alexandria sealed session started late by owner, receipts in before freeze, secure"
+    description: |
+      Read-only check-ins ran through the afternoon
+      without initiating anything. The owner started the
+      sealed session late, all stage receipts arrived
+      before the freeze, and the session closed secure:
+      today's repair qualified mechanically but was
+      excluded under the repetition rule with no duplicate
+      score, and the missed session stayed unchanged. The
+      comprehensive reassessment, chartbook update and
+      first shadow observation follow at the evening
+      review.
+    begin: 2026-12-21 16:54:00
+    duration: { minutes: 45 }
+
+  - summary: "Bitcoin evening pivots delivered, checker passed"
+    description: |
+      The scheduled Bitcoin pivots production ran, passed
+      its verification checker with no failures, and the
+      script-emitted block for Tuesday was delivered.
+    begin: 2026-12-21 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Concussion protocol moved into Switchboard as canonical stage one"
+    description: |
+      The owner corrected the concussion protocol's home:
+      it governs all stopped processes through the
+      Switchboard, not one agent's notes. On Neon's
+      design, stage one was implemented in the Switchboard
+      repository as the canonical versioned protocol with
+      schema and an honest acknowledgment registry; leases,
+      clock-gap detection, interlocks and the verifier are
+      the next stage.
+    begin: 2026-12-21 17:40:00
+    duration: { minutes: 15 }
+
+  - summary: "Open: Damodaran monitor unrecorded eighth day; several daily checks without record"
+    description: |
+      No outcome recorded today for the Damodaran channel
+      monitor, eighth day running, and no record was found
+      for today's job sweep, agent gig watch, return-flight
+      check or public-health watch. Also open: Search
+      Console tap-to-approve, the Hermes archive catch-up,
+      the Citestreak X sign-in choice, the Switchboard
+      send authorization, the evening reassessment and
+      shadow observation, the payment triage order, and
+      the workspace deactivation notice. None was logged
+      as done.
+    begin: 2026-12-21 17:47:00
+    duration: { minutes: 15 }
+
+  # --- Planned (added 2026-12-21 evening wrap) ---
+  - summary: "Schwab renewal prompt due before Dec 23 expiry"
+    description: |
+      The morning check must prompt the owner to renew
+      the Schwab token before its Dec 23 expiry, using
+      the linked account route on record.
+    begin: 2026-12-22 09:00:00
+    duration: { minutes: 15 }
+
+  - summary: "Upwork read-only check: contractor reply and SurveyMonkey proposals"
+    description: |
+      Check whether the historical-data contractor has
+      replied to the partial-payment offer and how many
+      proposals the live SurveyMonkey job has received.
+      No sends, payments, closures or hires on this check.
+    begin: 2026-12-22 10:47:00
+    duration: { minutes: 15 }
+
+  - summary: "Corporation tax reassessment check before pay-by date"
+    description: |
+      Read-only check whether the reassessment requests
+      are still in progress and whether any decision is
+      needed before the pay-by date. Nothing will be
+      paid, submitted or sent on this check.
+    begin: 2027-01-04 09:00:00
+    duration: { minutes: 30 }
