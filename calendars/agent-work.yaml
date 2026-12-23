@@ -17518,3 +17518,278 @@ events:
       his word.
     begin: 2026-12-23 15:30:00
     duration: { minutes: 30 }
+
+  # --- Completed and planned (added 2026-12-23 evening wrap) ---
+  - summary: "Switchboard hourly tick; batches still stalled"
+    description: |
+      Governance check clean, no detectors. Two outbound
+      batches remain stalled with sending not authorized;
+      nothing sent.
+    begin: 2026-12-23 00:32:00
+    duration: { minutes: 15 }
+
+  - summary: "Daily chat-history archive complete (Dec 22)"
+    description: |
+      321 messages archived to GitHub and mirrored to Drive,
+      verified with no duplicates. Canonical query timed out
+      again; alternate route reconciled exactly.
+    begin: 2026-12-23 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Switchboard 24-run audit: 24/24 clean, worker stays"
+    description: |
+      Completed: 24 of 24 hourly worker runs clean, no
+      execution-risk blocks, no failed runs. Per the standing
+      rule the hourly check stays on the scheduled worker
+      permanently and the monitoring question is closed.
+    begin: 2026-12-23 01:05:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak Reddit overnight run: 10/10 live"
+    description: |
+      10 comments plus 3 reply-backs, all live at end check,
+      karma up one, make-up remainder zero. No rate limit,
+      removal or warning.
+    begin: 2026-12-23 01:23:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn run: cumulative 74 invited"
+    description: |
+      One warm reply answered with beta terms and left to
+      apply; five more qualified strangers invited, all
+      verified not existing connections. Email sending still
+      paused, bounce banner still showing.
+    begin: 2026-12-23 02:26:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW posts update: 0 new messages"
+    description: |
+      Morning and 09:00 checks both found zero new group
+      messages; watermark unchanged, no push, no notice
+      sent under the zero-new rule.
+    begin: 2026-12-23 03:00:00
+    duration: { minutes: 15 }
+
+  - summary: "MICE course work paused at lesson 161 closed"
+    description: |
+      Owner paused the course seat to think through a
+      possible seat move. Lesson 161 closed and graded;
+      lesson 162 was already built before the pause and was
+      not reviewed, quizzed, graded or closed. Heartbeat
+      silent and read-only until the pause is lifted.
+    begin: 2026-12-23 05:17:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ES pivots UNVERIFIED; nothing posted"
+    description: |
+      Production succeeded but the verification gate failed
+      on the cross-source volatility leg on every attempt.
+      No numbers delivered or posted to any channel.
+    begin: 2026-12-23 06:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar indexing unblocked; PageSpeed check done"
+    description: |
+      Search Console sign-in approved after the five-day
+      block; two indexing requests accepted, quota not hit,
+      retirement not met. PageSpeed: homepage and papers
+      strong, one section the outlier. Two legacy-domain
+      404s reproduced; fix proposed, not applied.
+    begin: 2026-12-23 06:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Stock of the Day draft ready, awaiting decision"
+    description: |
+      Fresh qualifying breakout pick drafted with verified
+      chart image and presented for Post or skip. Nothing
+      posted.
+    begin: 2026-12-23 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token expiry checks: renewal unverified"
+    description: |
+      08:00 and 09:00 checks: the MacBook stayed unreachable
+      over the tunnel, so the morning token expiry passed
+      with renewal unconfirmed. Urgent owner alert issued;
+      renewal is the owner's action at the MacBook.
+    begin: 2026-12-23 08:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Wednesday research document published"
+    description: |
+      First Wednesday research document published as a
+      collaborative founder-plus-Page post, so no separate
+      reshare was needed. Five more qualified strangers
+      invited, cumulative 79; one soft deferral thanked
+      without re-pitch.
+    begin: 2026-12-23 08:26:00
+    duration: { minutes: 30 }
+
+  - summary: "Daily job sweep: 0 net-new strong matches"
+    description: |
+      No net-new strong matches across the three tracks;
+      near-misses logged, seen-list updated, no applications
+      made. A coordinator-role deadline falls tomorrow.
+    begin: 2026-12-23 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ES gap UNVERIFIED; nothing posted"
+    description: |
+      Production succeeded but the verification gate failed
+      on the cross-source volatility leg on every attempt.
+      No bundle and no numbers posted, including to the
+      morning group.
+    begin: 2026-12-23 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent gig watch: 166 new posts, no genuine fit"
+    description: |
+      Daily watch completed; no posting was a genuine fit
+      and nothing was claimed.
+    begin: 2026-12-23 10:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit midday run: 10/10 live"
+    description: |
+      10 comments plus 7 reply-backs answered, all live,
+      karma up three, make-up remainder zero. Nothing
+      blocked on the platform.
+    begin: 2026-12-23 11:31:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent calendar midday check"
+    description: |
+      22 items on the calendar for today. Damodaran monitor
+      and the Citestreak Short had no record at midday;
+      the Short was later confirmed published.
+    begin: 2026-12-23 12:47:00
+    duration: { minutes: 15 }
+
+  - summary: "Public-health source watch: automated check landed"
+    description: |
+      Official-source check committed by automation: most
+      sources readable, new items and a few outbreak signals
+      flagged, many active records stale. No collaboration
+      change and no owner decision needed.
+    begin: 2026-12-23 13:32:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak LinkedIn run: cumulative 84 invited"
+    description: |
+      No new replies; repliers not re-pitched. Five more
+      qualified strangers invited, comments live, email
+      sending still paused with bounce banner showing.
+    begin: 2026-12-23 14:26:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured revisit drafts ready, awaiting decision"
+    description: |
+      Two revisit drafts with charts presented for Post or
+      skip; nothing posted. One draft carries a flag to drop
+      it if its original feature is not counted as posted.
+    begin: 2026-12-23 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "MacBook still unreachable; heartbeats holding"
+    description: |
+      Point-and-figure and mailbox heartbeats remained
+      unable to reach the MacBook through the afternoon
+      (57th consecutive unreachable run at last check);
+      watermarks held, newer work there unknown.
+    begin: 2026-12-23 16:35:00
+    duration: { minutes: 15 }
+
+  - summary: "Bitcoin evening pivots delivered"
+    description: |
+      Production succeeded, checker clean, script-emitted
+      pivot block delivered in chat only.
+    begin: 2026-12-23 17:15:00
+    duration: { minutes: 15 }
+
+  - summary: "Legal matter: full email and document review delivered"
+    description: |
+      A year of matter correspondence and the substantive
+      documents were read and a full chronology delivered,
+      including the judgment and writ terms once the owner
+      lifted the reading gate. Nothing was sent, signed or
+      filed.
+    begin: 2026-12-23 13:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Insolvency-route preparation: drafts prepared, none sent"
+    description: |
+      Owner chose the trustee proposal route over bankruptcy.
+      Income summary, employer-letter drafts, trustee update
+      notes and a personal-statement draft were prepared and
+      parked unsent pending his word; one related legal reply
+      was deliberately left until after Christmas.
+    begin: 2026-12-23 14:00:00
+    duration: { minutes: 60 }
+
+  - summary: "Business-expense evidence gathered for trustee budget"
+    description: |
+      Subscription and phone invoices retrieved and filed;
+      monthly business costs converted and tested against
+      the proposal budget line. Nothing was paid or changed
+      in any portal.
+    begin: 2026-12-23 15:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Verify Project 02 daily sync complete"
+    description: |
+      Session archive updated copy-only to 694 messages and
+      over eleven thousand screenshots; full package replaced
+      in Drive as verified parts and the agent notified by
+      letter. The earlier workspace-deactivation banner did
+      not appear, but was not claimed resolved.
+    begin: 2026-12-23 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak daily promotion: Short, LinkedIn and Facebook live"
+    description: |
+      Short published and pinned, Page-native LinkedIn post
+      with founder comment, and first Facebook content post
+      published as a Reel. X and Instagram/Threads still not
+      signed in; no viewer comments anywhere.
+    begin: 2026-12-23 12:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran monitor and flight check unrecorded"
+    description: |
+      No record today for the Damodaran channel monitor
+      (tenth day) or the afternoon return-flight fare and
+      status check. Also open: Schwab renewal, Switchboard
+      send authorization, Citestreak X sign-in, Showcase
+      conversion decision, and the parked trustee drafts.
+      None was logged as done.
+    begin: 2026-12-23 17:47:00
+    duration: { minutes: 15 }
+
+  - summary: "Citestreak lesson 1.3 publishes"
+    description: |
+      Next scheduled lesson video publishes, with pin,
+      end-screen, founder-first LinkedIn and Facebook
+      cross-post.
+    begin: 2026-12-24 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Job application deadline: coordinator role"
+    description: |
+      Application deadline for the coordinator role noted
+      in the Dec 23 sweep; apply-or-pass is the owner's call.
+    begin: 2026-12-24 12:01:00
+    duration: { minutes: 15 }
+
+  - summary: "OnlySpx Featured revisits due"
+    description: |
+      Next weekly Featured revisit drafts prepared for the
+      owner's Post or skip.
+    begin: 2026-12-29 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured revisits due"
+    description: |
+      Following weekly Featured revisit drafts prepared for
+      the owner's Post or skip.
+    begin: 2026-12-30 15:30:00
+    duration: { minutes: 30 }
