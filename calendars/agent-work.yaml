@@ -17793,3 +17793,177 @@ events:
       the owner's Post or skip.
     begin: 2026-12-30 15:30:00
     duration: { minutes: 30 }
+
+  - summary: "Daily chat archive complete; Hermes archive failed"
+    description: |
+      Dec 23 chat history archived complete and mirrored. The Hermes archive failed with the iMac unreachable; catch-up still needed, nothing claimed archived.
+    begin: 2026-12-24 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit and LinkedIn overnight runs"
+    description: |
+      Reddit overnight run completed with all posts live and replies answered. LinkedIn outreach continued to qualified strangers only, with a positive reply thanked without re-pitching.
+    begin: 2026-12-24 02:26:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW archive update"
+    description: |
+      New OEW messages archived to the 2026 repository and Alexandria notified; a second update later in the morning brought the archive current.
+    begin: 2026-12-24 03:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ES pivots verified"
+    description: |
+      Thursday ES pivots verified against the full gate and card rendered; nothing posted, awaiting the owner's Post.
+    begin: 2026-12-24 06:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar indexing and morning investigation"
+    description: |
+      Search Console indexing requests: four accepted, three rejected, quota not hit. Morning investigation found analytics permissions missing again and disapproved ads on broken destinations; no fixes applied, decisions flagged.
+    begin: 2026-12-24 06:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Stock of the Day draft prepared"
+    description: |
+      Thursday Stock of the Day draft prepared with chart; nothing posted, awaiting Post or skip.
+    begin: 2026-12-24 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent calendar morning brief"
+    description: |
+      Twenty items on the calendar for today: daily recurring queues plus the Citestreak lesson and a job application deadline.
+    begin: 2026-12-24 07:47:00
+    duration: { minutes: 30 }
+
+  - summary: "MacBook reachable again; Schwab expiry verified"
+    description: |
+      MacBook reachable again after a long unreachable streak, mailbox unchanged. The Schwab token was verified live as expired; renewal remains the owner's action.
+    begin: 2026-12-24 08:14:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn Thursday post live"
+    description: |
+      Thursday research post published from the founder profile and later reshared by the Showcase Page; outreach to qualified strangers continued, cumulative invitations passed one hundred.
+    begin: 2026-12-24 08:26:00
+    duration: { minutes: 30 }
+
+  - summary: "Daily job sweep: no new strong matches"
+    description: |
+      Fifteen-domain job sweep completed with no net-new strong matches; the noon coordinator-role deadline remained the owner's apply-or-pass call.
+    begin: 2026-12-24 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Reference-email inbox watch set up"
+    description: |
+      Hourly watch set up for an expected reference email that had not arrived in the connected inboxes; it stops after reporting arrival.
+    begin: 2026-12-24 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ES gap verified and posted to OEW"
+    description: |
+      Thursday ES gap verified against the full gate, card rendered, and the New Morning OEW reply posted and read back exact; social texts await the owner's Post.
+    begin: 2026-12-24 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "thinkorswim backfill and revised sentiment vintage"
+    description: |
+      The missing Dec 23 thinkorswim row was backfilled and the sentiment figure revised as a separate vintage, original preserved; Alexandria recorded the revision without retrospective credit.
+    begin: 2026-12-24 09:50:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak lesson 1.3 published"
+    description: |
+      Lesson 1.3 video public and pinned, end-screen linked, Page-first LinkedIn post and Facebook Reel published. X and Instagram/Threads sign-in limits unchanged.
+    begin: 2026-12-24 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "thinkorswim Mac proxy made permanent"
+    description: |
+      Owner-approved permanent proxy installed on the MacBook with auto-start at login and respawn proven; a stale comment in the script was later fixed on approval and the new hash relayed.
+    begin: 2026-12-24 10:24:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent gig watch: no genuine fits"
+    description: |
+      Daily gig watch evaluated new posts with no genuine fits; nothing applied to, claimed or committed.
+    begin: 2026-12-24 10:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Verify Project 02 daily sync complete"
+    description: |
+      Session archive updated copy-only, full package replaced in Drive as verified parts, and Alexandria notified; she remains on hold for the Dec 24 examination.
+    begin: 2026-12-24 11:04:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit midday run"
+    description: |
+      Midday Reddit run completed with all posts live and replies answered; no make-up remainder.
+    begin: 2026-12-24 11:31:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent calendar midday check"
+    description: |
+      Twelve of today's twenty items due by midday were logged, except the Damodaran channel monitor, still unrecorded, and the noon job deadline, past with no apply-or-pass recorded.
+    begin: 2026-12-24 12:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Alexandria examination trigger refused: out of credits"
+    description: |
+      The Dec 24 early-close examination trigger was refused undelivered, workspace out of credits, and re-sent as a late continuation several times through the afternoon; examination not started, the scheduled point preserved as missed, refill the owner's decision.
+    begin: 2026-12-24 13:04:00
+    duration: { minutes: 30 }
+
+  - summary: "Public-health watch update"
+    description: |
+      Automated public-health watch updated its source set and leads; no collaboration activity to report.
+    begin: 2026-12-24 13:32:00
+    duration: { minutes: 30 }
+
+  - summary: "Legal and tax documentation package prepared"
+    description: |
+      Tax records retrieved read-only, expense and invoice evidence filed, and an updated documentation package and draft update email prepared for the owner's approval; nothing sent, signed or paid.
+    begin: 2026-12-24 14:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Facebook first three-hourly run"
+    description: |
+      First run of the new Facebook schedule: post copy ready but not published pending an approval card; group rules read, all bar self-promotion, none joined, nobody contacted.
+    begin: 2026-12-24 15:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured revisit drafts prepared"
+    description: |
+      Featured revisit drafts prepared for the owner's approval, nothing posted; charts need re-cutting on current closes before posting.
+    begin: 2026-12-24 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Bitcoin evening pivots prepared"
+    description: |
+      Evening Bitcoin pivots computed and checker-passed; the script-emitted block delivered in chat only.
+    begin: 2026-12-24 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran monitor and flight check unrecorded"
+    description: |
+      No record today for the Damodaran channel monitor or the afternoon return-flight fare and status check. Also open: Schwab renewal, Alexandria workspace refill, Citestreak X sign-in, Showcase conversion decision, and the parked trustee drafts. None was logged as done.
+    begin: 2026-12-24 17:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak next short scheduled"
+    description: |
+      Next scheduled Citestreak short with related-video link to lesson 1.3.
+    begin: 2026-12-25 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Insurance audit deadline"
+    description: |
+      Business insurance audit must be completed by this date to avoid an estimated final bill.
+    begin: 2027-01-12 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Survey-platform lead deadline"
+    description: |
+      Municipal online survey tool and panel-host lead tracked for fit assessment after Christmas; submission deadline today, nothing submitted yet.
+    begin: 2027-02-01 17:00:00
+    duration: { minutes: 30 }
