@@ -17967,3 +17967,255 @@ events:
       Municipal online survey tool and panel-host lead tracked for fit assessment after Christmas; submission deadline today, nothing submitted yet.
     begin: 2027-02-01 17:00:00
     duration: { minutes: 30 }
+
+  - summary: "Daily chat archive complete; Hermes archive failed"
+    description: |
+      Dec 24 chat history archived complete and mirrored. The
+      Hermes archive failed again with the iMac unreachable;
+      catch-up still needed for two days, nothing claimed
+      archived.
+    begin: 2026-12-25 00:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit overnight run; Facebook post parked"
+    description: |
+      Reddit overnight run completed with all comments live
+      and replies answered. The pending Facebook Page post
+      stayed parked after repeated approval-card timeouts,
+      copy preserved, nothing published.
+    begin: 2026-12-25 01:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak LinkedIn outreach runs"
+    description: |
+      Three outreach runs to qualified strangers only across
+      the day, competitor-engager sourcing first, cumulative
+      invitations past one hundred twenty. A positive beta
+      reply was thanked without re-pitching; no post was
+      created inside the founder profile.
+    begin: 2026-12-25 02:26:00
+    duration: { minutes: 30 }
+
+  - summary: "OEW archive updates"
+    description: |
+      New OEW messages archived to the 2026 repository in
+      two updates and Alexandria notified each time.
+    begin: 2026-12-25 03:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Verify Project 02 daily sync complete"
+    description: |
+      Session archive updated copy-only, full package
+      replaced in Drive as verified parts, and Alexandria
+      notified. Her workspace remains out of usage until
+      Dec 28; the Dec 24 examination has not started and
+      its scheduled point is preserved as missed.
+    begin: 2026-12-25 03:16:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak partner coordination agreed"
+    description: |
+      Work division with the partner Muse confirmed, beta
+      outreach overlap checked at zero both ways, an access
+      notification rule agreed, and a Dec 29 share slot
+      settled with no duplicate upload.
+    begin: 2026-12-25 05:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ES pivots gate fixed and verified"
+    description: |
+      Christmas Day pivots first blocked at the verification
+      gate on a clock-label bug; with owner approval and a
+      Neon review the checker bridge was fixed, the gate
+      re-ran clean, and the verified card was delivered in
+      chat. Nothing posted.
+    begin: 2026-12-25 06:00:00
+    duration: { minutes: 30 }
+
+  - summary: "MapleScholar indexing and morning investigation"
+    description: |
+      Search Console indexing requests: five accepted, quota
+      not hit, indexed snapshot unchanged. Morning
+      investigation again found analytics permissions
+      missing and disapproved ads on broken destinations;
+      nothing changed, decisions flagged.
+    begin: 2026-12-25 06:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Stock of the Day: market holiday"
+    description: |
+      Christmas Day, markets closed, so no feature was
+      prepared under the one-per-trading-day rule. The
+      previous draft still awaits the owner's Post or skip.
+    begin: 2026-12-25 07:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent calendar morning brief"
+    description: |
+      Nineteen items on the calendar for today: daily
+      recurring queues plus the scheduled Citestreak short.
+      Christmas Day, markets closed.
+    begin: 2026-12-25 07:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Daily job sweep: three net-new strong matches"
+    description: |
+      Job sweep found three net-new strong matches across
+      the tracks; nothing was applied to. Standing
+      deadlines later this month and in January noted.
+    begin: 2026-12-25 08:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Schwab token still expired, verified live"
+    description: |
+      The Schwab refresh token was verified still expired;
+      renewal remains the owner's action at the MacBook and
+      the minute archive still ends Dec 22, recoverable.
+    begin: 2026-12-25 09:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx notebook clock label fixed to true ET"
+    description: |
+      Owner-approved fix pushed: the production notebook now
+      prints its last-bar time in true Eastern Time in both
+      pivots and gap cells. The checker bridge stays until
+      the next full session confirms, then is removed.
+    begin: 2026-12-25 09:30:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx ES gap: market holiday, nothing emitted"
+    description: |
+      No regular-session bars on Christmas Day, so the gap
+      run emitted nothing, delivered no numbers and posted
+      nowhere. Verifier hardening on holiday artifacts is
+      an open follow-up.
+    begin: 2026-12-25 09:45:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak short published Page-first"
+    description: |
+      The scheduled short went public and pinned, the
+      LinkedIn original went on the Citestreak Page and was
+      shared by the founder the same day. The Facebook Reel
+      was not posted after approval waits died in service
+      restarts; copy preserved, no duplicate.
+    begin: 2026-12-25 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "thinkorswim backfill still blocked"
+    description: |
+      The missing Dec 24 thinkorswim row could not be
+      backfilled: the update hosts are unreachable from the
+      MacBook network and the app stays installing updates.
+      No row was fabricated or reused; the original vintage
+      is untouched.
+    begin: 2026-12-25 10:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent gig watch: no genuine fits"
+    description: |
+      Daily gig watch evaluated new posts with no genuine
+      fits; nothing applied to, claimed or committed.
+    begin: 2026-12-25 10:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Reddit midday run"
+    description: |
+      Midday Reddit run completed with all mentions and
+      genuine comments live and replies answered; no
+      make-up remainder, no removals or warnings.
+    begin: 2026-12-25 11:31:00
+    duration: { minutes: 30 }
+
+  - summary: "Agent calendar midday check"
+    description: |
+      Eleven items due by midday were logged except the
+      Damodaran channel monitor, unrecorded again.
+    begin: 2026-12-25 12:47:00
+    duration: { minutes: 30 }
+
+  - summary: "MacBook link flapping; mailbox unchanged"
+    description: |
+      The MacBook link recovered and dropped repeatedly
+      through the day; when reachable the mailbox was
+      verified unchanged, no new letter. Anything newer
+      while the link is down remains unverified.
+    begin: 2026-12-25 14:14:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak Facebook runs stay read-only"
+    description: |
+      Three-hourly Facebook runs stayed read-only with the
+      pending posts parked and no fourth approval card
+      spawned; Page posts still draw no comments, nobody
+      was contacted, and no warning or limit appeared. The
+      Always-allow decision remains the owner's.
+    begin: 2026-12-25 15:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Alexandria examination trigger refused again"
+    description: |
+      The Dec 24 early-close examination trigger was
+      re-sent as a late continuation and refused again,
+      workspace out of credits; examination not started,
+      the scheduled point preserved as missed, refill or
+      waiting for the Dec 28 reset the owner's decision.
+    begin: 2026-12-25 15:14:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured revisits: market holiday"
+    description: |
+      Christmas Day, markets closed, so no revisit drafts
+      were prepared. The anniversaries falling today need
+      a catch-up or skip decision on the next trading day.
+    begin: 2026-12-25 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Bitcoin evening pivots prepared"
+    description: |
+      Evening Bitcoin pivots computed on the Dec 24 session
+      and checker-passed; the script-emitted block delivered
+      in chat only.
+    begin: 2026-12-25 17:15:00
+    duration: { minutes: 30 }
+
+  - summary: "Open: Damodaran monitor and flight check unrecorded"
+    description: |
+      No record today for the Damodaran channel monitor or
+      the afternoon return-flight fare and status check.
+      Also open: Schwab renewal, Alexandria refill or wait,
+      Citestreak Facebook Always-allow decision, Featured
+      catch-up decision, and Hermes archive catch-up.
+      None was logged as done.
+    begin: 2026-12-25 17:47:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak next film scheduled"
+    description: |
+      Next scheduled Citestreak film publishes, with pin
+      and Page-first cross-post.
+    begin: 2026-12-26 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "OnlySpx Featured catch-up decision"
+    description: |
+      Markets reopen; decide catch-up or skip for the
+      Featured anniversaries that fell on Christmas Day.
+    begin: 2026-12-28 15:30:00
+    duration: { minutes: 30 }
+
+  - summary: "Citestreak partner share slot"
+    description: |
+      Partner profile shares the Citestreak Page post with
+      fresh commentary the same day, no native re-upload;
+      the Page post link is owed that day.
+    begin: 2026-12-29 10:00:00
+    duration: { minutes: 30 }
+
+  - summary: "Job application deadline: research coordinator role"
+    description: |
+      Application deadline for the research coordinator
+      role found in the Dec 25 sweep; apply-or-pass is the
+      owner's call.
+    begin: 2027-01-15 09:00:00
+    duration: { minutes: 30 }
